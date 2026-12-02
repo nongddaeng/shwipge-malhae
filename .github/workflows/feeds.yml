@@ -1,0 +1,36 @@
+name: 아침판용 RSS 미리 받기
+
+# 매일 새벽(한국시간 05:07쯤) 언론사 RSS 목록을 feeds/latest.json 에 저장합니다.
+# Claude 아침판 예약 작업은 이 파일을 git 으로 읽어서 웹 페이지 승인 없이 뉴스를 고를 수 있어요.
+on:
+  schedule:
+    - cron: "7 20 * * *"   # UTC 20:07 = KST 05:07
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: feeds
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "feedparser>=6.0"
+      - run: python -m scraper.collect_feeds
+      - name: 결과 커밋
+        run: |
+          git config user.name "쉽게말해 RSS"
+          git config user.email "nongddaeng@users.noreply.github.com"
+          git add feeds/latest.json
+          git diff --cached --quiet && exit 0
+          git commit -m "RSS 목록 $(TZ=Asia/Seoul date +%F)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push && exit 0; sleep 5; done
+          exit 1
