@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-08T05:52+09:00",
+ "fetched_at": "2026-12-08T05:58+09:00",
  "lookback_hours": 30,
  "report": {
   "economy/연합뉴스": 120,
   "economy/한국경제": 50,
   "economy/경향신문": 44,
   "economy/한겨레": 30,
-  "economy/동아일보": 50,
+  "economy/동아일보": "실패: IncompleteRead(0 bytes read)",
   "economy/SBS": 29,
   "society/연합뉴스": 120,
   "society/한국경제": 50,
@@ -38,7 +38,7 @@
    "source": "한겨레",
    "title": "일본 난카이에 초대형 지진 나면, 우리나라도 ‘안내 문자’ 발송",
    "link": "https://www.hani.co.kr/arti/science/science_general/1289704.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -46,7 +46,7 @@
    "source": "한겨레",
    "title": "낮 최고기온 20도 ‘포근한 화요일’…내일 아침부터 다시 기온 ‘뚝’",
    "link": "https://www.hani.co.kr/arti/science/science_general/1289869.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -54,7 +54,7 @@
    "source": "한겨레",
    "title": "전기빗으로 탈모 치료? 생쥐 실험선 거의 100% 효과",
    "link": "https://www.hani.co.kr/arti/science/science_general/1289888.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -62,7 +62,7 @@
    "source": "한겨레",
    "title": "곤충 닮은 초소형 로봇…센서 탑재에 무선 비행까지",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290023.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -70,7 +70,7 @@
    "source": "한겨레",
    "title": "출근길 기온 최저 -2도…밤부터 수도권·강원도에 비",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290093.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -78,7 +78,7 @@
    "source": "한겨레",
    "title": "‘불활성’ 플라스틱의 배신…물 닿자 적혈구 찢는 ‘활성산소’ 뿜었다",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290108.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -86,7 +86,7 @@
    "source": "한겨레",
    "title": "한국, ‘인간개발’은 최상위권…‘자연관계’는 128위 하위권",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290182.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -94,7 +94,7 @@
    "source": "한겨레",
    "title": "대만처럼 탈원전 폐지하라고?… 현지 전문가들 생각은 달랐다",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290206.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -102,7 +102,7 @@
    "source": "한겨레",
    "title": "도시에서 저문 가을은 어디로 갈까…따로 담은 낙엽의 행방은",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290227.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -110,7 +110,7 @@
    "source": "한겨레",
    "title": "전국에 내리는 겨울비, 낮에는 그쳐요…한낮 최고 21도 ‘포근’",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290297.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -118,7 +118,7 @@
    "source": "한겨레",
    "title": "‘분홍 소음’, 치매 환자 기억력 높였다…단어 기억 19%↑",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290300.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -126,7 +126,7 @@
    "source": "한겨레",
    "title": "더웠다가 추웠다가…전후반 표정 달랐던 올가을",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290308.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -134,7 +134,7 @@
    "source": "한겨레",
    "title": "기후변화로 ‘슈퍼 엘니뇨’ 발생 가능성 6.5배 높아졌다",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290360.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -142,7 +142,7 @@
    "source": "한겨레",
    "title": "밖에선 강하고, 안에선 약한…알껍데기 ‘모순의 비밀’ 풀었다",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290506.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -150,7 +150,7 @@
    "source": "한겨레",
    "title": "보름 넘게 ‘2도 선 넘은’ 지구…세계 폭염·폭우 속출",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290583.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -158,7 +158,7 @@
    "source": "한겨레",
    "title": "12월 첫 주말 ‘한겨울 장대비’…강원·제주 산지 120㎜ 넘는 곳도",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290613.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -166,7 +166,7 @@
    "source": "한겨레",
    "title": "주말 시간당 20㎜ 강한 비…우산 써도 신발 젖을 ‘겨울 호우’",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290644.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -174,7 +174,7 @@
    "source": "한겨레",
    "title": "코로나19 변이 바이러스, 북미서 확산… “전파력 높아”",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290648.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -182,7 +182,7 @@
    "source": "한겨레",
    "title": "계란프라이 협곡, 파충류 비늘 서리…화성 궤도서 본 20년 기록들 [놀라운 우주]",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290661.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -190,7 +190,7 @@
    "source": "한겨레",
    "title": "주말 거센 빗줄기…내주 목요일까지 오락가락 ‘겨울비’ 이어진다",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290662.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -198,7 +198,7 @@
    "source": "한겨레",
    "title": "S급 짝퉁도 가려낼 숨은 지문…명품에 열 가하면 ‘스윽’",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290666.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -206,7 +206,7 @@
    "source": "한겨레",
    "title": "일요일도 ‘겨울장마’ 계속…남부지방엔 거센 비",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290680.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -214,7 +214,7 @@
    "source": "한겨레",
    "title": "중국, 지구 준위성 소행성 표본 채취 세계 첫 성공",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290709.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -222,7 +222,7 @@
    "source": "한겨레",
    "title": "유엔 특별보고관 “올해 엄청난 실망”…‘다수결 투표’ 도입 등 기후총회 개혁 촉구",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290718.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -230,7 +230,7 @@
    "source": "한겨레",
    "title": "10일까지 ‘겨울 장마’ 이어진다…역대 최고 엘니뇨 영향",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290733.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -238,7 +238,7 @@
    "source": "한겨레",
    "title": "‘대설’인데 전국에 겨울비…남부지방 천둥 동반 강한 비",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290793.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -246,7 +246,7 @@
    "source": "한겨레",
    "title": "“결론은 사람”…행복 연구 석학들이 꼽은 가장 중요한 법칙",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290803.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -254,7 +254,7 @@
    "source": "한겨레",
    "title": "선발시험이 된 자격시험…수능 본질로 돌아가자",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290813.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -262,7 +262,7 @@
    "source": "한겨레",
    "title": "“가스발전이 친환경” 발전5사 광고, 그린워싱 논란… 공정위 신고",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290832.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -270,7 +270,7 @@
    "source": "한겨레",
    "title": "“정말 두렵다”…최악 엘니뇨, 뱃속 텅 빈 해양동물 2만마리 줄폐사",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290880.html",
-   "published": "2026-12-08T05:52+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -278,7 +278,7 @@
    "source": "한겨레",
    "title": "‘초대박 게임’ GTA6에 대만 깃발 등장…발끈한 중국, 불매 운동",
    "link": "https://www.hani.co.kr/arti/international/china/1290710.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -286,7 +286,7 @@
    "source": "한겨레",
    "title": "‘도쿄 대학 정원 동결’ 8년째…규제 연장 두고 일본도 딜레마",
    "link": "https://www.hani.co.kr/arti/international/international_general/1290715.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -294,7 +294,7 @@
    "source": "한겨레",
    "title": "2030 여성·외국인 홀린 일본 ‘가챠’, 미국 시장 공략나선다",
    "link": "https://www.hani.co.kr/arti/international/international_general/1290726.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -302,7 +302,7 @@
    "source": "한겨레",
    "title": "워런 버핏 ‘스러플’ 관계였다…공식 석상엔 아내, 집에선 아내 친구",
    "link": "https://www.hani.co.kr/arti/international/america/1290746.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -310,7 +310,7 @@
    "source": "한겨레",
    "title": "중, 에어쇼서 ‘미래전력’ 과시한다…로봇 병사·스텔스 무인기까지",
    "link": "https://www.hani.co.kr/arti/international/china/1290757.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -318,7 +318,7 @@
    "source": "한겨레",
    "title": "중국 해경, 필리핀 경비정에 ‘초근접 물대포’…남중국해 갈등 확산",
    "link": "https://www.hani.co.kr/arti/international/china/1290759.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -326,7 +326,7 @@
    "source": "한겨레",
    "title": "트럼프, 일본 ‘GDP 3.5%’ 방위비 압박에…한국도 부담감",
    "link": "https://www.hani.co.kr/arti/international/international_general/1290768.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -334,7 +334,7 @@
    "source": "한겨레",
    "title": "호르무즈서 추락한 미 F-16…‘아군 오인 사격’에 피격 추정",
    "link": "https://www.hani.co.kr/arti/international/arabafrica/1290771.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -342,7 +342,7 @@
    "source": "한겨레",
    "title": "“극우 르펜, 프랑스 대선 결선서 우파 후보 만나면 접전 예상”",
    "link": "https://www.hani.co.kr/arti/international/europe/1290778.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -350,7 +350,7 @@
    "source": "한겨레",
    "title": "나이지리아서 무장괴한들이 여러 마을 총격…최소 72명 숨져",
    "link": "https://www.hani.co.kr/arti/international/arabafrica/1290781.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -358,7 +358,7 @@
    "source": "한겨레",
    "title": "“쿠팡, 미 무역정책 무기화해 한국 압박”…워싱턴서 유일하게 쓴소리 낸 미 단체 [인터뷰]",
    "link": "https://www.hani.co.kr/arti/international/america/1290785.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -366,7 +366,7 @@
    "source": "한겨레",
    "title": "‘가자지구서 아들 전사’ 아이젠코트 연정 구성…네타냐후 퇴진 눈앞",
    "link": "https://www.hani.co.kr/arti/international/america/1290789.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -374,7 +374,7 @@
    "source": "한겨레",
    "title": "척 슈머, 상원 원내대표 선출 닷새 만에 정계 은퇴 예고 “차세대에 바통 넘긴다”",
    "link": "https://www.hani.co.kr/arti/international/international_general/1290794.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -382,7 +382,7 @@
    "source": "한겨레",
    "title": "결국 여성 오토바이 라이더에 굴복…이란, 면허 발급키로",
    "link": "https://www.hani.co.kr/arti/international/international_general/1290804.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -390,7 +390,7 @@
    "source": "한겨레",
    "title": "암호학 거장 “비트코인 붕괴 가능성 낮아...한국 2031년 전환 목표, 늦어” [인터뷰]",
    "link": "https://www.hani.co.kr/arti/international/america/1290825.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -398,7 +398,7 @@
    "source": "한겨레",
    "title": "“연산량 투입시 AI로 암호 풀 수 있다”…미 NSA, 민간 연구규제 검토",
    "link": "https://www.hani.co.kr/arti/international/america/1290826.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -406,7 +406,7 @@
    "source": "한겨레",
    "title": "트럼프 “금리 정말 너무 높다” 거듭 인하 촉구에도…연준 ‘베이비 스텝’ 전망",
    "link": "https://www.hani.co.kr/arti/international/international_general/1290864.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -414,7 +414,7 @@
    "source": "한겨레",
    "title": "르펜, 멜로니 만나 ‘프·독’ 대신 ‘라틴 연대’로 EU 개혁 제안",
    "link": "https://www.hani.co.kr/arti/international/international_general/1290877.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -422,7 +422,7 @@
    "source": "한겨레",
    "title": "“젠슨 황 혼외관계, 엔비디아에 회계 악몽 돼”…‘특수관계자 거래’ 쟁점으로",
    "link": "https://www.hani.co.kr/arti/international/globaleconomy/1290878.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -430,7 +430,7 @@
    "source": "한겨레",
    "title": "고이즈미 방위상 아내, 슈퍼마켓 주차장서 급가속 사고…경비원 중상",
    "link": "https://www.hani.co.kr/arti/international/international_general/1290882.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -438,7 +438,7 @@
    "source": "한겨레",
    "title": "부패 관료 잡던 중국 ‘여우사냥’ 책임자, 퇴임 6년 반 만에 ‘사냥감’ 됐다",
    "link": "https://www.hani.co.kr/arti/international/china/1290885.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -446,7 +446,7 @@
    "source": "한겨레",
    "title": "“보물선이다” 해변에 몰려든 쿠바 주민…건진 건 ‘금화 초콜릿’",
    "link": "https://www.hani.co.kr/arti/international/america/1290890.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -454,7 +454,7 @@
    "source": "한겨레",
    "title": "미국 등 13개국 “중국 초국경 탄압 심화”…중국, 북한·이란 포함 공동성명 ‘맞대응’",
    "link": "https://www.hani.co.kr/arti/international/china/1290892.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -462,7 +462,7 @@
    "source": "한겨레",
    "title": "아이젠코트, 새 정부 구성 선언…네타냐후 ‘19년 집권’ 끝낼까",
    "link": "https://www.hani.co.kr/arti/international/arabafrica/1290922.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -470,7 +470,7 @@
    "source": "한겨레",
    "title": "후티 반군, 사우디 ‘상징’ 정조준…이번은 리야드 최초 마천루 드론 공격",
    "link": "https://www.hani.co.kr/arti/international/international_general/1290928.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -478,7 +478,7 @@
    "source": "한겨레",
    "title": "일, 돈 없어 ‘안보 3문서’ 미룰 판…미 “방위비 더 써라” 압박에 진퇴양난",
    "link": "https://www.hani.co.kr/arti/international/international_general/1290933.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -486,7 +486,7 @@
    "source": "한겨레",
    "title": "테슬라·스페이스엑스 ‘사상 최대 합병’ 결렬…몸값 이견 못 좁혀",
    "link": "https://www.hani.co.kr/arti/international/america/1290951.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -494,7 +494,7 @@
    "source": "한겨레",
    "title": "면회 온 15살 딸과 옷 바꿔 입고 유유히…벨기에 살인범 교도소 탈옥",
    "link": "https://www.hani.co.kr/arti/international/europe/1290953.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -502,7 +502,7 @@
    "source": "한겨레",
    "title": "트럼프 “셧다운 발생하면 아시아·유럽서 미군 철수”…민주당 압박",
    "link": "https://www.hani.co.kr/arti/international/america/1290959.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -510,7 +510,7 @@
    "source": "한겨레",
    "title": "전동차·드론경비·욕조센서…일 ‘어르신 안부’ 묻는 주거실험",
    "link": "https://www.hani.co.kr/arti/international/international_general/1290967.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:58+09:00",
    "description": ""
   },
   {
@@ -518,7 +518,7 @@
    "source": "한겨레",
    "title": "이 대통령 “직주일치, 일할 시간 더 확보돼 기뻐”…청와대 관저 입주",
    "link": "https://www.hani.co.kr/arti/politics/bluehouse/1290760.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -526,7 +526,7 @@
    "source": "한겨레",
    "title": "강금실 “국가보안법 폐지, 안보 지형상 현명한 선택 아냐”",
    "link": "https://www.hani.co.kr/arti/politics/defense/1290770.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -534,7 +534,7 @@
    "source": "한겨레",
    "title": "조국 “내란격퇴연합 와해 중…민생·복지 대연합 만들어야”",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1290772.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -542,7 +542,7 @@
    "source": "한겨레",
    "title": "정청래, 김민석 체제에 반기 “무능한 정당 된 민주당 쇄신”",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1290774.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -550,7 +550,7 @@
    "source": "한겨레",
    "title": "민주 “사퇴 사안 아니다” 선 긋지만…‘한준호 불안감’ 적잖아",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1290775.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -558,7 +558,7 @@
    "source": "한겨레",
    "title": "한준호 학력누락·허위이력 논란, 인사청문회 최대 쟁점으로",
    "link": "https://www.hani.co.kr/arti/politics/assembly/1290776.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -566,7 +566,7 @@
    "source": "한겨레",
    "title": "‘비주류 수장’ 자처한 정청래…여당 내홍 격화 불가피",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1290777.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -574,7 +574,7 @@
    "source": "한겨레",
    "title": "장동혁 ‘단식 만류’ 방문 예고에…개혁신당은 ‘이 답변’ 기다린다",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1290780.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -582,7 +582,7 @@
    "source": "한겨레",
    "title": "“인류의 미래, 빅테크에만 맡길 수 없다”…AI 국제 공동청문회 개최",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1290795.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -590,7 +590,7 @@
    "source": "한겨레",
    "title": "[뷰리핑] 정청래, 김민석 체제에 ‘공개 반기’",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1290798.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -598,7 +598,7 @@
    "source": "한겨레",
    "title": "[포토] 관저에서 첫 출근하는 이재명 대통령",
    "link": "https://www.hani.co.kr/arti/politics/bluehouse/1290805.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -606,7 +606,7 @@
    "source": "한겨레",
    "title": "“평양택견 뿌리 둔 정통무도” 북한, 태권도 유네스코 단독 등재 보도",
    "link": "https://www.hani.co.kr/arti/politics/defense/1290807.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -614,7 +614,7 @@
    "source": "한겨레",
    "title": "김민석, 한준호 향해 “잘못 사과하고, 의혹은 청문회서 소명해야”",
    "link": "https://www.hani.co.kr/arti/politics/assembly/1290808.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -622,7 +622,7 @@
    "source": "한겨레",
    "title": "청와대 관저서 첫 출근한 이 대통령…“이사·보수공사에 51억”",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1290810.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -630,7 +630,7 @@
    "source": "한겨레",
    "title": "러시아 방문 북 김덕훈 귀국…통일부 “활동 보도 없어, 동향 파악 중”",
    "link": "https://www.hani.co.kr/arti/politics/defense/1290827.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -638,7 +638,7 @@
    "source": "한겨레",
    "title": "청와대 “한·미 정보 공유 제한, 상당 부분 해제…인사 교체와는 무관”",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1290828.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -646,7 +646,7 @@
    "source": "한겨레",
    "title": "[뉴스 다이브] 한준호, 청문회 돌파할까",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1290855.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -654,7 +654,7 @@
    "source": "한겨레",
    "title": "주한영국대사 “북-미 대화 단기간 재개 어려워…유인이 없다”",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1290861.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -662,7 +662,7 @@
    "source": "한겨레",
    "title": "이 대통령 “바가지 택시, 세계에 나라 망신…세 번 걸리면 면허 취소하자”",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1290870.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -670,7 +670,7 @@
    "source": "한겨레",
    "title": "이 대통령 부부, 주민들에 ‘이사떡’ 전달…“이웃사촌 돼 기쁘다”",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1290874.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -678,7 +678,7 @@
    "source": "한겨레",
    "title": "이 대통령 “광장시장 바가지 논란, 한번 더 생기면 재기 불능”",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1290886.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -686,7 +686,7 @@
    "source": "한겨레",
    "title": "민주, 조희대 탄핵안 처리 초읽기…9일 본회의 전 발의 목표",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1290893.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -694,7 +694,7 @@
    "source": "한겨레",
    "title": "부지 먼저 넘길 수 있게…국방위, ‘광주 군공항법’ 여당 주도 통과",
    "link": "https://www.hani.co.kr/arti/politics/defense/1290898.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -702,7 +702,7 @@
    "source": "한겨레",
    "title": "정청래 ‘3무 지도부’ 직격에…김민석 “특별한 것 없지 않나”",
    "link": "https://www.hani.co.kr/arti/politics/assembly/1290908.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -710,7 +710,7 @@
    "source": "한겨레",
    "title": "민주 “가정폭력 넘어 모든 ‘관계성 범죄’ 반의사불벌 폐지해야”",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1290921.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -718,7 +718,7 @@
    "source": "한겨레",
    "title": "국힘 “한준호, 의원직도 내려놔야…학벌사회가 전문대 졸업 숨기랬나” 맹공",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1290923.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -726,7 +726,7 @@
    "source": "한겨레",
    "title": "후원자 자녀 보좌진 뽑고, 이력 말바꾸고…고개 숙인 한준호",
    "link": "https://www.hani.co.kr/arti/politics/assembly/1290936.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -734,7 +734,7 @@
    "source": "한겨레",
    "title": "위치추적·반려동물 위해도 스토킹…처벌법 개정안 법사위 소위 통과",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1290948.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -742,7 +742,7 @@
    "source": "한겨레",
    "title": "광장시장 빈대떡 상인 “대표 시장 먹칠 송구”…이 대통령 “막는 것도 행정 책임”",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1290950.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -750,7 +750,7 @@
    "source": "한겨레",
    "title": "이 대통령, 김민석·정청래 6시간 ‘중재 만찬’…김 “신천지 오해 사과”",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1290958.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -758,7 +758,7 @@
    "source": "한겨레",
    "title": "학교에 경찰 출동 ‘비상벨’ 설치된다",
    "link": "https://www.hani.co.kr/arti/society/society_general/1290839.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -766,7 +766,7 @@
    "source": "한겨레",
    "title": "‘스토킹 가해자’ 학교 접근 막는다…전자발찌 부착 적극 신청",
    "link": "https://www.hani.co.kr/arti/society/schooling/1290841.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -774,7 +774,7 @@
    "source": "한겨레",
    "title": "서울중앙지법 단독판사회의 종료…부장판사들도 연쇄 회의",
    "link": "https://www.hani.co.kr/arti/society/society_general/1290846.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -782,7 +782,7 @@
    "source": "한겨레",
    "title": "서울중앙지법 단독판사회의 “탄핵 반대…재판독립 흔드는 정치적 시도”",
    "link": "https://www.hani.co.kr/arti/society/society_general/1290849.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -790,7 +790,7 @@
    "source": "한겨레",
    "title": "내일부터 지방노동감독관 활동…서울 등 5개 지역서 332곳 감독",
    "link": "https://www.hani.co.kr/arti/society/labor/1290852.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -798,7 +798,7 @@
    "source": "한겨레",
    "title": "내년 경찰 예산 15조460억원…민간 ‘안심순찰대 1500명’ 첫 도입",
    "link": "https://www.hani.co.kr/arti/society/society_general/1290859.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -806,7 +806,7 @@
    "source": "한겨레",
    "title": "국민 84% “백신, 감염병 대응에 가장 효과적”…31%만 “반드시 접종”",
    "link": "https://www.hani.co.kr/arti/society/health/1290866.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -814,7 +814,7 @@
    "source": "한겨레",
    "title": "입 옆에 얼굴보다 큰 종양…“한국으로 오세요” 새 삶 찾은 미얀마 환자",
    "link": "https://www.hani.co.kr/arti/society/society_general/1290868.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -822,7 +822,7 @@
    "source": "한겨레",
    "title": "12월8일 궂긴소식",
    "link": "https://www.hani.co.kr/arti/society/obituary/1290895.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -830,7 +830,7 @@
    "source": "한겨레",
    "title": "12월8일 인사",
    "link": "https://www.hani.co.kr/arti/society/society_general/1290896.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -838,7 +838,7 @@
    "source": "한겨레",
    "title": "12월8일 알림",
    "link": "https://www.hani.co.kr/arti/society/ngo/1290897.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -846,7 +846,7 @@
    "source": "한겨레",
    "title": "경찰 국수본, ‘LG엔솔 사이버 공격’ 조사…국정원도 조사 착수",
    "link": "https://www.hani.co.kr/arti/society/society_general/1290901.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -854,7 +854,7 @@
    "source": "한겨레",
    "title": "경찰, 시험 부정행위 47건 수사…“공범·배후까지 엄정 수사”",
    "link": "https://www.hani.co.kr/arti/society/society_general/1290907.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -862,7 +862,7 @@
    "source": "한겨레",
    "title": "전체로 엮인 ‘온생명’ 안에 있는 삶과 죽음",
    "link": "https://www.hani.co.kr/arti/society/society_general/1290910.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -870,7 +870,7 @@
    "source": "한겨레",
    "title": "중수청, ‘서울역 부동산 개발’ 현대건설 압수수색…금융자문 수수료 의혹",
    "link": "https://www.hani.co.kr/arti/society/society_general/1290911.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -878,7 +878,7 @@
    "source": "한겨레",
    "title": "스토킹 가해자, 학교 출입 막는다…전자발찌·접근금지 명령 활용",
    "link": "https://www.hani.co.kr/arti/society/schooling/1290913.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -886,7 +886,7 @@
    "source": "한겨레",
    "title": "김영민 한빛센터장 “드라마 촬영 ‘주 52시간’ 큰 성과지만, 갈 길 멀어요”",
    "link": "https://www.hani.co.kr/arti/society/labor/1290914.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -894,7 +894,7 @@
    "source": "한겨레",
    "title": "‘소득 따라 차등지급’ 기초연금법 개정안, 국회 복지위 통과",
    "link": "https://www.hani.co.kr/arti/society/rights/1290915.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -902,7 +902,7 @@
    "source": "한겨레",
    "title": "에이스침대·궤도 ‘유튜브 콘텐츠’ 공개",
    "link": "https://www.hani.co.kr/arti/society/ngo/1290917.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -910,7 +910,7 @@
    "source": "한겨레",
    "title": "언덕 오르고, 그물 건너고… 아이가 놀이를 만드는 놀이터",
    "link": "https://www.hani.co.kr/arti/society/schooling/1290919.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -918,7 +918,7 @@
    "source": "한겨레",
    "title": "12월은 새해의 서곡",
    "link": "https://www.hani.co.kr/arti/society/schooling/1290920.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -926,7 +926,7 @@
    "source": "한겨레",
    "title": "‘미래 BTS’ 키우는 K-영유아 교육, 그 뿌리는 홍익인간",
    "link": "https://www.hani.co.kr/arti/society/schooling/1290925.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -934,7 +934,7 @@
    "source": "한겨레",
    "title": "“한국인은 못 참지~” 패딩 10인방, 폭설에 빠진 외국인 차 에워싸더니 [영상]",
    "link": "https://www.hani.co.kr/arti/society/society_general/1290926.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -942,7 +942,7 @@
    "source": "한겨레",
    "title": "“수학 배워 어디 쓰나요?” 묻는 아이에게 들려줄 포물선과 타원의 마법",
    "link": "https://www.hani.co.kr/arti/society/schooling/1290929.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -950,7 +950,7 @@
    "source": "한겨레",
    "title": "서울중앙지법 단독·부장판사도 ‘조희대 탄핵 반대’…일선 법원 확산",
    "link": "https://www.hani.co.kr/arti/society/society_general/1290947.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -958,7 +958,7 @@
    "source": "한겨레",
    "title": "올해의 사자성어 ‘무치지치’…“부끄러움 없음을 부끄러워해야”",
    "link": "https://www.hani.co.kr/arti/society/society_general/1290957.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -966,7 +966,7 @@
    "source": "한겨레",
    "title": "‘100년 후 보물’이라더니…서울미래유산 발굴도 수리 예산도 3년째 끊겨",
    "link": "https://www.hani.co.kr/arti/society/society_general/1290960.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -974,7 +974,7 @@
    "source": "한겨레",
    "title": "30가지 넘는 완경기 증상…안전하게 일할 권리 보장하려면",
    "link": "https://www.hani.co.kr/arti/society/society_general/1290962.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -982,7 +982,7 @@
    "source": "한겨레",
    "title": "4050 여성들의 완경기 노동…모두 겪지만 홀로 삭인다",
    "link": "https://www.hani.co.kr/arti/society/society_general/1290963.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -990,7 +990,7 @@
    "source": "한겨레",
    "title": "인생네컷, 골목 걷기 뒤 최종선택은?…소개팅 대신 ‘연프팅’ 향하는 청년들",
    "link": "https://www.hani.co.kr/arti/society/society_general/1290964.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:57+09:00",
    "description": ""
   },
   {
@@ -998,7 +998,7 @@
    "source": "한겨레",
    "title": "롯데, 사회복지공동모금회에 이웃사랑 성금 70억원 기탁",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1290811.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1006,7 +1006,7 @@
    "source": "한겨레",
    "title": "박홍근, 국회 예산심사 관행 비판…“스스로 만든 법 버젓이 어겨”",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1290812.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1014,7 +1014,7 @@
    "source": "한겨레",
    "title": "LG엔솔, 사이버 공격에 전 세계 생산 전면중단…피해 규모 미공개",
    "link": "https://www.hani.co.kr/arti/economy/marketing/1290816.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1022,7 +1022,7 @@
    "source": "한겨레",
    "title": "서울 아파트 상승거래 5개월 연속 하락…강남3구는 이미 ‘하락 우위’",
    "link": "https://www.hani.co.kr/arti/economy/property/1290817.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1030,7 +1030,7 @@
    "source": "한겨레",
    "title": "LG엔솔 ‘사이버 공격’ 국가핵심기술 노렸나?…랜섬웨어 가능성도 거론",
    "link": "https://www.hani.co.kr/arti/economy/marketing/1290835.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1038,7 +1038,7 @@
    "source": "한겨레",
    "title": "KDI “주 52시간제 완화보다…유연근로제 개선 우선해야”",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1290838.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1046,7 +1046,7 @@
    "source": "한겨레",
    "title": "참깨 수입업자 관세 4499억원 체납…개인 최고액",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1290843.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1054,7 +1054,7 @@
    "source": "한겨레",
    "title": "한은 첫 점도표 21개 모두 빗나가…금통위원 “양날의 검”",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1290853.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1062,7 +1062,7 @@
    "source": "한겨레",
    "title": "‘이 차는 이제 제 겁니다’…태블릿으로 핸들 꺾는 해커, 막아서는 연구원들 [현장]",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1290854.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1070,7 +1070,7 @@
    "source": "한겨레",
    "title": "[단독] 삼성 휴머노이드에 전고체 배터리…로봇서 먼저 ‘꿈의 배터리’ 한-중 경쟁",
    "link": "https://www.hani.co.kr/arti/economy/marketing/1290858.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1078,7 +1078,7 @@
    "source": "한겨레",
    "title": "노동의 몫 삼키는 AI, ‘22세기 자본’…불평등 어떻게 넘나",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1290860.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1086,7 +1086,7 @@
    "source": "한겨레",
    "title": "광주 국가 AI 데이터센터 해킹…GPU 드라이버 취약점 뚫렸다",
    "link": "https://www.hani.co.kr/arti/economy/it/1290862.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1094,7 +1094,7 @@
    "source": "한겨레",
    "title": "서울 전세값 폭등 풍선 효과…하남·구리 등 ‘전세 고점’ 돌파",
    "link": "https://www.hani.co.kr/arti/economy/property/1290863.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1102,7 +1102,7 @@
    "source": "한겨레",
    "title": "배터리 세계 3위 LG엔솔, 초유의 글로벌 셧다운…‘랜섬웨어 추정’ 공격",
    "link": "https://www.hani.co.kr/arti/economy/marketing/1290867.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1110,7 +1110,7 @@
    "source": "한겨레",
    "title": "서울 아파트 경매 열기도 식나…지난달 낙찰가율 1년9개월 만에 최저",
    "link": "https://www.hani.co.kr/arti/economy/property/1290869.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1118,7 +1118,7 @@
    "source": "한겨레",
    "title": "소비자원 “AI 비서가 전화하면 사건 진행 상황 안내 안 해”",
    "link": "https://www.hani.co.kr/arti/economy/it/1290871.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1126,7 +1126,7 @@
    "source": "한겨레",
    "title": "서울 주택 매수 48%가 ‘생애 처음’, 역대 최고…노원구는 65%",
    "link": "https://www.hani.co.kr/arti/economy/property/1290875.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1134,7 +1134,7 @@
    "source": "한겨레",
    "title": "코스피·코스닥 등락 끝 하락…사이버 공격 우려에 보안주 혼자 튀었다",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1290879.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1142,7 +1142,7 @@
    "source": "한겨레",
    "title": "자본시장위, 다올 매각에 “주주 불평등 막겠다”…금융위와 온도차",
    "link": "https://www.hani.co.kr/arti/economy/finance/1290889.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1150,7 +1150,7 @@
    "source": "한겨레",
    "title": "LG 엔솔 이어 LG CNS ‘사이버 공격’ 의심 정황…주요 계열사도 비상",
    "link": "https://www.hani.co.kr/arti/economy/it/1290891.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1158,7 +1158,7 @@
    "source": "한겨레",
    "title": "공공기관 시험장에 금속탐지기…‘AI 부정 방지’ 성과 기관장 평가에 반영",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1290894.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1166,7 +1166,7 @@
    "source": "한겨레",
    "title": "‘불닭볶음면 성공처럼’…한진 조현민 사장 “K브랜드와 함께 물류 성장”",
    "link": "https://www.hani.co.kr/arti/economy/marketing/1290900.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1174,7 +1174,7 @@
    "source": "한겨레",
    "title": "공정위, 신세계면세점 현장조사…총수 친척 업체 부당지원 의혹",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1290916.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1182,7 +1182,7 @@
    "source": "한겨레",
    "title": "송경희 개인정보위 위원장 “개인정보 유출, 새 위협 아닌 미뤄둔 숙제”",
    "link": "https://www.hani.co.kr/arti/economy/it/1290918.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1190,7 +1190,7 @@
    "source": "한겨레",
    "title": "‘LG엔솔 이차전지 국가전략기술 유출됐나’…산업부·국정원도 조사",
    "link": "https://www.hani.co.kr/arti/economy/it/1290931.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1198,7 +1198,7 @@
    "source": "한겨레",
    "title": "랜섬웨어 공포에 멈춘 LG엔솔…39시간 만에 라인 10곳 재가동",
    "link": "https://www.hani.co.kr/arti/economy/marketing/1290932.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1206,7 +1206,7 @@
    "source": "한겨레",
    "title": "미 ‘공장 지으라’, 중국 공장 장비 제한, 호남 ‘과잉생산’ 지적…한국 반도체 3중고",
    "link": "https://www.hani.co.kr/arti/economy/marketing/1290937.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1214,7 +1214,7 @@
    "source": "한겨레",
    "title": "“월 토큰 사용 5천억개 돌파”…AI 업계는 KT 보도자료가 왜 황당할까 [테크 자잘자잘]",
    "link": "https://www.hani.co.kr/arti/economy/it/1290939.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1222,7 +1222,7 @@
    "source": "한겨레",
    "title": "“외롭게 걷던 길 이젠 함께…재벌개혁은 여전히 중요”",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1290965.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
   },
   {
@@ -1230,8 +1230,16 @@
    "source": "한겨레",
    "title": "‘재벌’ 견제 끈질긴 잽으로…경제개혁연대 20년의 길",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1290968.html",
-   "published": "2026-12-08T05:51+09:00",
+   "published": "2026-12-08T05:56+09:00",
    "description": ""
+  },
+  {
+   "category": "society",
+   "source": "연합뉴스",
+   "title": "[샷!] \"관장님, 퇴근길에 데리러 와주세요\"…성인 태권도에 관심 후끈",
+   "link": "https://www.yna.co.kr/view/AKR20261207146400505",
+   "published": "2026-12-08T05:50+09:00",
+   "description": "(서울=연합뉴스) 서효주 인턴기자 = \"과자도 주시나요? 과자 파티 언제 해요?\"(noe****)"
   },
   {
    "category": "world",
@@ -1338,310 +1346,6 @@
    "description": "(샌프란시스코=연합뉴스) 권영전 특파원 = 젠슨 황 최고경영자(CEO)의 사생활 추문과 대(對)중국 칩 유출 등 파문으로 홍역을 치른 엔비디아가..."
   },
   {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "사이버 테러, 대기업 공장까지 멈춰세웠다",
-   "link": "https://www.donga.com/news/Economy/article/all/20261208/135159252/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "국내 1위 배터리 기업 LG에너지솔루션이 외부 사이버 공격을 받아 국내외 15개 공장 가동을 일제히 중단했다. 국내 대기업이 해킹 여파로 글로벌 생산라인 전체를 멈춰 세운 것은 사상 처음이다. 사이버 공격이 개인정보 유출을 넘어 제조 핵심 현장까지 덮치면서 산업계 전반에 ‘셧다운 공포’가 번지고 있다. 7일 LG에너지솔루션은 전날 새벽 외부 사이버 공격을 확인하고 피해 확산을 막으려 네트워크를 선제 차단하면서 전 세계 생산시설의 가동을 중단했다고 공시했다. 지난해 SK텔레콤, KT, 롯데카드 등을 덮친 해킹이 개인정보 유출을 불러왔"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "“공개키 노출된 비트코인 690만개, 암호 뚫리면 다 털릴수도”",
-   "link": "https://www.donga.com/news/Economy/article/all/20261208/135159248/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "미국 국가안보국(NSA)이 인공지능(AI) 활용 암호 연구를 통제하는 방안을 검토하는 등 AI발 암호 위기가 안보 문제로 확대되고 있다. 양자컴퓨터 개발에 앞서 AI가 현행 암호의 약점을 찾아내기 시작하자 위기감이 커진 데다, 중국으로 이 같은 연구 결과가 유출되면 국가 안보에 치명적이라는 우려도 반영된 것으로 보인다. 6일(현지 시간) 로이터통신은 복수의 소식통을 인용해 NSA가 민감한 암호 기술을 연구하는 민간 AI 기업 연구원에게 국가기밀 취급 인가(security clearance)를 의무화하는 방안을 검토 중이라고 보도했다"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "2년 8개월만에 72홀 완주… 우즈 “하나씩 나아가는중”",
-   "link": "https://www.donga.com/news/Sports/article/all/20261208/135158752/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "‘골프 황제’ 타이거 우즈(51·미국·사진)는 대회 최종일 붉은색 티셔츠를 입고 있었다. 미국프로골프(PGA)투어에서 거둔 통산 82승 가운데 79승을 안겨준 붉은 셔츠였다. 하지만 7일 바하마 뉴프로비던스의 올버니 골프코스(파72)에서 열린 PGA투어 이벤트 대회 히어로 월드 챌린지 최종 라운드의 주인공은 우즈가 아니었다. 우즈는 이날 버디 3개와 보기 4개, 더블보기 1개를 묶어 3오버파 75타를 쳤다. 최종 스코어는 12오버파 300타. AP뉴스에 따르면 우즈가 72홀 대회에서 300타 이상을 친 건 선수 생활을 통틀어 이번이"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "韓 암호체계 전환 4년 앞당긴다지만… 민간기업 도입 ‘걸음마’",
-   "link": "https://www.donga.com/news/Economy/article/all/20261208/135158971/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "인공지능(AI)과 양자컴퓨터의 발전으로 인해 기존 암호체계가 무력화되는 시점이 빨라질 수 있다는 우려가 커지면서 한국의 대비 상황에 관심이 쏠리고 있다. 정부는 국가 기밀과 국가기반시설을 보호하는 암호의 양자내성암호(PQC) 전환 시점을 최근 2031년으로 기존 2035년 대비 4년 앞당겼다. 하지만 아직 본격적인 준비는 미흡하고 민간기업의 PQC 도입을 강제할 방법이 없다는 지적이 나온다. 국가정보원은 지난달 16일 국가 안보와 직결된 암호의 교체 일정을 앞당기면서 국가보안기술연구소와 함께 ‘암호 안전성 기준’과 ‘양자내성암호 전"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "생산현장 덮친 ‘해킹 공포’… 확산 막으려 전산망 끊고 공장 셧다운",
-   "link": "https://www.donga.com/news/Economy/article/all/20261208/135159240/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "사이버 공격으로 LG에너지솔루션의 글로벌 배터리 생산이 일제히 중단되는 초유의 사태에 산업계가 비상이 걸렸다. 국가 핵심 기술로 지정된 배터리 제조 공장이 사이버 공격의 대상이 된 데다 실질적인 생산 차질까지 빚어졌기 때문이다. 각 생산공장이 촘촘한 전산망으로 이어지는 스마트팩토리 도입으로 한 곳이 뚫리면 전체 생산라인이 마비될 수 있다는 우려도 제기된다.● ‘인질’ 잡아 몸값 요구하는 랜섬웨어 추정 7일 오전 LG에너지솔루션은 전날 ‘랜섬웨어’로 추정되는 사이버 공격에 대응해 오창 1·2공장을 포함한 15개 국내외 생산 공장 가동"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "소비자원, AI비서 활용에 제동 “법적 대리인 인정 안해”",
-   "link": "https://www.donga.com/news/Economy/article/all/20261208/135159242/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "인공지능(AI)이 사람을 대신해 식당 예약부터 상품 구매·취소, 고객센터 상담까지 수행하는 ‘AI 비서’가 확산하면서 기업과 공공기관 곳곳에서 갈등이 빚어지고 있다. 이와 관련해 7일 분쟁 조정 업무를 담당하는 한국소비자원이 AI 비서를 법적 대리인으로 인정하지 않겠다는 방침을 밝혔다. AI 비서의 권한과 사고 발생 시 책임 소재를 둘러싼 사회적 논쟁이 뜨거운 가운데 AI 비서의 권리 제한을 명확히 한 것이다. 이날 한국소비자원은 ‘AI 비서 민원전화 대응 가이드라인’을 마련해 발표했다. 최근 AI 비서가 사람을 대신해 피해구제 사"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "남촌재단, 이대에 5억원 기부",
-   "link": "https://www.donga.com/news/People/article/all/20261208/135158933/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "이화여대가 재단법인 남촌재단으로부터 5억 원을 기부받았다고 7일 밝혔다. 지난달 25일 서울 서대문구 이화여대 교내 아령당에서 열린 기금전달식에는 이주영 남촌재단 고문과 이향숙 이화여대 총장 등이 참석했다. 남촌재단은 허창수 GS그룹 명예회장이 개인 재산으로 2006년 설립한 재단으로, 교육과 의료·복지 등 분야에서 지원 활동을 이어 오고 있다. 2008년부터 이화여대에 매년 장학금을 후원했으며 누적 후원액은 21억 원이 넘는다. 이번 기금 중 1억 원은 학생 장학 지원에, 4억 원은 이화첨단학술정보관 건립에 쓰일 예정이다."
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "롯데, 이웃사랑 성금 70억 기탁",
-   "link": "https://www.donga.com/news/People/article/all/20261208/135158918/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "롯데가 7일 사회복지공동모금회의 ‘희망 2027 나눔 캠페인’에 이웃사랑 성금 70억 원을 전달했다고 밝혔다. 롯데는 1999년부터 올해까지 28년간 캠페인에 참여해 총 1328억 원의 성금을 기탁했다. 이번 성금은 저소득층의 생활 안정과 장애인, 자립준비청년의 사회 정착을 돕는 데 쓰일 예정이다. 롯데는 2017년 이후 100억 원 이상의 재난구호금을 기부하는 등 사회공헌 사업을 펼쳐 왔다. 올해는 저출생 극복과 보육 환경 개선을 위해 5억 원을 기부하고 해군 독도함에 병영도서관 ‘청춘책방’을 여는 등 아동과 청년을 위한 사업을 "
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "KDI “주52시간 도입후 제조업 매출 14%-정규직 고용 8% 감소”",
-   "link": "https://www.donga.com/news/Economy/article/all/20261208/135159238/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "호남권 반도체 클러스터 같은 대규모 제조업은 경직적 근로시간 규제로 인한 고용과 생산 감소가 뚜렷하다는 국책연구기관 분석이 나왔다. 주 52시간제 기본 틀은 유지하되 산업별 특성에 맞춰 근로시간을 유연하게 운영해야 한다는 취지다. 초광역특구(메가특구) 내 주 52시간제 예외 적용을 놓고 경영계와 노동계의 줄다리기가 이어지는 가운데 탄력적, 선택적 근로시간제 등 기존 유연근무제를 개선하고 활용도를 높이는 방안을 먼저 검토해야 한다는 분석을 내놓은 것이다.● 52시간제 도입 후 제조 대기업 매출 13.7%↓7일 한국개발연구원(KDI)이"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "李 지시로 시장개혁 전권 쥔 김용범號… 공적권한 민간 위임 논란",
-   "link": "https://www.donga.com/news/Economy/article/all/20261208/135159179/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "김용범 메리츠금융지주 부회장이 위원장을 맡은 자본시장대전환위원회(자대위)가 출범 나흘 만에 특정 기업의 인수합병(M&A) 과정을 공개적으로 문제 삼았다. 대주주 지분만 시장가보다 높게 사들이기로 해 일반 주주를 소외시켰다는 것이다. 김 위원장은 단독 위원장으로 자대위 전원을 민간인으로 꾸리며 이재명 대통령에게 자본시장 개혁 관련 상황을 직보할 권한을 받았다. 시장을 아는 경영인에게 자본시장 개혁을 맡겼다는 평가와 함께, 공적 권한을 민간인에게 위임하는 게 적절한지 물음도 따라붙는다.● 전권 쥔 자대위, 개별 M&A 비판 메시지자대위"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "인천 5개 핵심 철도사업, 정부 계획에 반영",
-   "link": "https://www.donga.com/news/Society/article/all/20261208/135158053/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "인천에서 서울 주요 지점까지 30∼40분대에 이동할 수 있는 핵심 철도사업이 정부 국가철도망 구축계획에 반영돼 기대감을 키우고 있다. 인천시는 최근 국토교통부가 공개한 제5차 국가철도망 구축계획(2026∼2035)에 수도권광역급행철도(GTX)-D ‘Y자 노선’과 GTX-E, 인천발 KTX 인천국제공항 연장 사업 등이 반영됐다고 7일 밝혔다. 이들 3개 사업은 신규 사업으로 반영됐고, 대장홍대선 청라 연장 사업과 인천신항선 등 2개 사업이 추가 검토 사업으로 이번 계획에 담겼다. GTX-D Y자 노선과 GTX-E 사업은 광역교통 기반"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "李 “바가지요금 소문나 망해” 시장 상인 “굉장히 송구”",
-   "link": "https://www.donga.com/news/Economy/article/all/20261208/135159177/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "정부가 김해, 대구, 청주, 양양, 무안공항 등 5개 지방국제공항을 거점으로 하는 ‘5대 골든루트 관광권’을 활성화하고 2028년까지 지방 관광객을 1000만 명까지 늘리기로 했다. 이를 위해 지역 5성급 호텔 3곳의 건립을 지원하고 지방 공항 국제선을 확대하는 등 지방 교통편 확대에 나선다. 정부는 7일 인천국제공항에서 이재명 대통령 주재로 제12차 국가관광전략회의를 열고 ‘지역관광으로 완성하는 방한객 3000만 시대’ 대책과 ‘세계와 지역관광을 잇는 K교통전략’을 발표했다. 이 대통령은 “대한민국 수도권만으로는 전 세계의 관광 "
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "정부, 2030년까지 신공항 개발에 12.8조 투입",
-   "link": "https://www.donga.com/news/Economy/article/all/20261208/135159174/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "정부가 2030년까지 신공항 개발과 기존 공항 시설 확장에 16조4000억 원을 투입한다. 이 중 80%에 가까운 12조8000억 원이 신공항 개발에 투입된다. 국토교통부는 7일 이 같은 내용을 중심으로 제7차 공항개발 종합계획(2026∼2030년) 공청회를 열었다고 같은 날 밝혔다. 공항개발 종합계획은 5년마다 공항 정책 방향과 공항별 개발 방향을 제시하는 공항 분야의 최상위 법정 계획이다. 이번 5년간 계획에 투입되는 예산은 16조4000억 원으로 제6차 계획 투자 규모(8조7000억 원)의 약 1.9배다. 신공항 개발에 12조"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "또 사퇴 위기 몰린 러트닉… 공화당서도 “수출통제권 박탈해야”",
-   "link": "https://www.donga.com/news/Inter/article/all/20261208/135159193/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "젠슨 황 엔비디아 최고경영자(CEO)의 중국 스파이 불륜 의혹이 하워드 러트닉 미 상무장관 해임론으로 확산되고 있다. 엔비디아의 첨단 인공지능(AI) 반도체의 중국 밀반출 과정에 러트닉 장관과 상무부의 책임이 크다는 이유에서다. 급기야 집권 공화당 의원들까지 나서 러트닉 장관 경질과 수출 통제권 박탈을 공개적으로 요구하고 나섰다.● 액시오스 “트럼프가 여당의 러트닉 비판 자초” 6일(현지 시간) 공화당 소속 존 케네디 상원의원(루이지애나)은 CNN 인터뷰에서 “러트닉 장관은 해명해야 할 게 있다”며 “충분히 해명하지 못한다면 의회는"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "테슬라-스페이스X 3조4000억달러 합병 협상 결렬",
-   "link": "https://www.donga.com/news/Economy/article/all/20261208/135159188/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "일론 머스크(사진)가 이끄는 전기차 업체 테슬라와 우주기업 스페이스X의 합병 협상이 결렬됐다. 사상 최대 규모의 기업 인수합병(M&A)이 될 것으로 기대를 모았으나 양사의 기업 가치를 둘러싼 이견을 좁히지 못한 것으로 보인다. 테슬라는 7일(현지 시간) 미국 증권거래위원회(SEC) 공시를 통해 “양사 특별위원회가 합병 조건을 협의해 왔으나 기업 가치 평가 등을 놓고 합의에 이르지 못했다”고 밝혔다. 테슬라는 협상을 종료하고 합병 논의를 위해 구성했던 특별위원회를 해산했다. 위원회 자문단과의 계약도 종료했다고 밝혔다. 같은 날 스페이"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "서울 아파트값 상승거래 비중 5개월 연속 줄어",
-   "link": "https://www.donga.com/news/Economy/article/all/20261208/135159190/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "지난달 서울 아파트 매매시장에서 직전 거래보다 가격이 1% 이상 오른 ‘상승 거래’ 비중이 6개월 만에 절반 아래로 떨어졌다. 강남3구(강남·서초·송파구)에서는 두 달 연속 하락 거래가 상승 거래보다 많았다. 경매시장의 열기도 식으면서 서울 아파트 경매의 응찰자 수가 물건당 평균 4명으로 4년 만에 가장 적었다. 7일 부동산 플랫폼 직방이 국토교통부 실거래가 자료를 분석한 결과, 이달 1일까지 신고된 11월 서울 아파트 매매거래 중 48.9%가 직전 거래와 비교해 가격이 오른 거래였다. 6월 56.9%에서 5개월 연속 낮아졌고 10"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "“스마트안경 촬영때 찰칵 소리-빛나게”… 개보위, 제조 단계서 AI커닝 방지 추진",
-   "link": "https://www.donga.com/news/Society/article/all/20261208/135158897/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "개인정보보호위원회가 인공지능(AI) 확산에 따른 개인정보 보호 체계를 마련하기 위해 이달 중 스마트안경 관련 가이드라인을 발표한다. 최근 대학수학능력시험 등 각종 시험에서 스마트안경을 이용한 부정행위 우려가 커지고, 공공장소에서 사생활 침해 논란이 불거지자 대응에 나선 것이다. 송경희 개인정보보호위원장은 7일 서울 중구 한국프레스센터에서 열린 기자 간담회에서 “소형 카메라가 달린 스마트안경은 주변 사람이 촬영 사실을 알아차리기 어려워 개인정보 침해 우려가 크다”며 “제조 단계에서부터 소리나 불빛 등을 통해 상대방이 촬영 사실을 알아"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "‘지방 주도 성장’의 미래… 청주서 지방시대 엑스포",
-   "link": "https://www.donga.com/news/Society/article/all/20261208/135158037/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "대한민국의 지방분권과 균형발전 정책의 비전과 성과를 나누는 국내 최대 규모 지역 정책박람회인 ‘2026 대한민국 지방시대 엑스포(K-BALANCE 2026)’가 10∼12일 충북 청주 오스코(OSCO)에서 열린다. ‘지방을 활력 있게, 지역을 매력 있게’라는 주제로 열리는 이 엑스포는 개최지인 충북을 비롯한 15개 시도와 12개 시도 교육청, 중앙부처 등 모두 48개 기관이 참여한다. 대통령 직속 지방시대위원회(위원장 박정현)와 충북도, 행정안전부, 산업통상부가 공동으로 주최한다. 엑스포에서는 전국 지역마다 저마다의 강점을 살려 발"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "‘돈 들어온다’ 속설에 은행 달력 품귀",
-   "link": "https://www.donga.com/news/Society/article/all/20261208/135158899/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "7일 인천의 한 은행 지점 출입문에 달력 소진 안내문이 붙어 있다. 5대 은행(KB국민·신한·하나·우리·NH농협)이 제작한 내년 달력은 총 606만 부로 작년보다 2만7000부가량 늘었지만, ‘은행 달력을 두면 돈이 들어온다’는 속설이 퍼지며 해마다 인기를 더해 품귀 현상이 벌어지고 있다."
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "중수청, 힐튼 부지 개발 의혹 현대건설 등 압수수색",
-   "link": "https://www.donga.com/news/Society/article/all/20261207/135158891/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "서울 중구 서울역 인근 옛 밀레니엄 힐튼호텔 부지 복합개발사업과 관련한 금융자문 수수료 의혹을 수사 중인 서울중대범죄수사청(서울중수청)이 시공사인 현대건설에 대한 강제수사에 나섰다. 7일 서울중수청과 서울지방국세청 등에 따르면 서울중수청 조세범죄수사과는 4일 힐튼호텔 부지 개발사업 ‘이오타 원’의 시공사인 현대건설과 사업 시행자인 ‘와이디427피에프브이(PFV)’ 등에 대해 압수수색을 벌였다. 같은 날 PFV의 또 다른 주주인 이지스자산운용도 압수수색해 자문 여부를 확인할 수 있는 자료 등을 확보한 것으로 전해졌다. 압수수색 영장에"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "대전 바이오 기술 수출 6조4000억 ‘역대 최대’",
-   "link": "https://www.donga.com/news/Society/article/all/20261207/135158027/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "대전시는 지역 바이오산업 성과를 공유하고 산업 학계 연구 병원의 협력 강화를 위한 ‘2026년 바이오인의 밤’을 개최했다고 8일 밝혔다. 올해로 12회째를 맞은 이번 행사에는 지역 바이오기업과 대학, 병원, 정부출연연구기관 관계자 등 100여 명이 참석했다. 행사는 유공자 표창, 기업 우수사례 발표, 홍보영상 상영, 네트워크 교류 등으로 진행됐다. 올해 대전 바이오기업의 기술 수출 계약 규모는 6조4000억 원으로 역대 최대를 기록했다. 2019년 이후 누적 계약 규모는 31조7000억 원이다. 기업 투자도 이어졌다. 글로벌 바이오"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "“광주 군공항 부지, 재정투자로 개발해야”",
-   "link": "https://www.donga.com/news/Society/article/all/20261207/135157999/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "호남권 반도체 클러스터 조성사업은 전라도 1008년 역사에서 경제도약과 산업구조 전환을 이끌 최대 발전 기회라는 평가를 받는다. 삼성전자와 SK하이닉스를 중심으로 약 800조 원이 투자되는 호남 반도체 클러스터는 광주 군공항 부지 250만 평에 반도체 팹(Fab·제조공장) 등이 들어설 예정이다. 각계에서 2030년 6월 첫 호남 반도체 생산을 목표로 다양한 준비와 노력을 하고 있다. 호남 반도체 클러스터 조성에 힘쓰는 인물인 ‘호남 반도체인’을 만나 이야기를 들어본다. 한상원 광주상공회의소 회장(72)은 2024년 3월 25대 회장"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "호남 반도체 클러스터에 삼전-SK하이닉스 출신 전문가",
-   "link": "https://www.donga.com/news/Society/article/all/20261207/135157995/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "전남광주통합특별시가 호남권 반도체 클러스터 조성 사업에서 삼성전자와 SK하이닉스와 소통하고 각종 업무를 총괄할 공직자 2명을 선임했다. 광주특별시는 7일 주은기 반도체산업지원실장(64), 전용주 과학기술수석(64)을 선임했다. 주 실장은 삼성전자에서 40여 년 동안 일하며 스마트공장지원센터 관장, 상생협력센터장, 대외협력부사장 등을 역임한 반도체 업무 전문가다. 주 실장은 기업 협력과 산업 생태계 조성에 풍부한 경험과 탁월한 역량을 갖췄다고 평가받고 있다. 주 실장은 “대한민국 산업 지도를 완전히 바꿀 호남 반도체 클러스터에 합류돼"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "중고교생 희망 직업, 의사 제친 뷰티디자이너",
-   "link": "https://www.donga.com/news/Society/article/all/20261207/135158883/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "헤어 디자이너, 메이크업 아티스트 같은 ‘뷰티 디자이너’가 의사를 제치고 중고등학생들이 희망하는 직업 3위로 껑충 뛰어올랐다. K뷰티 열풍으로 직업 위상이 높아진 데다 인공지능(AI) 시대에도 고숙련의 손기술로 살아남을 수 있는 직종이라는 인식이 커진 덕분으로 풀이된다. 또 반도체 산업 호황과 고연봉 기대감 속에 ‘전기·전자 연구원’이 고등학생이 희망하는 직업 10위권에 새로 진입했다. 교육부와 한국직업능력연구원은 7일 이 같은 내용의 ‘2026년 초·중등 진로교육 현황 조사’를 발표했다. 이번 조사는 올 6, 7월 초중고교 120"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "울산 AI 데이터센터에 ‘SK가스 에너지 공급시설’ 활용",
-   "link": "https://www.donga.com/news/Society/article/all/20261207/135157981/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "울산시와 SK그룹이 기존 에너지·석유화학 산업 기반을 활용해 인공지능(AI) 산업 육성에 나선다. 에너지 공급시설을 AI 데이터센터와 연계하고, 석유화학 공장을 AI 기술의 실증 무대로 활용하는 등 기존 주력 산업과 첨단산업의 접점을 넓힌다는 구상이다. 김상욱 울산시장은 7일 시청에서 SK그룹 주요 계열사 사장단과 만나 지역 투자사업 추진 현황을 점검하고 신산업 분야 협력 방안을 논의했다. 이날 면담에는 윤병석 SK디스커버리 사장, 강동수 SK이노베이션·SK에너지 사장, 송경열 SK가스 사장 등이 참석했다. 주요 협력사업은 울산·미"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "밀양, 청년 농업인에 ‘집-농장’ 빌려준다",
-   "link": "https://www.donga.com/news/Society/article/all/20261207/135157986/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "경남 밀양시는 청년 농업인이 안정적으로 정착하고 창업할 수 있도록 ‘청년 농촌 보금자리’와 지역특화 임대형 스마트팜을 본격 운영한다고 7일 밝혔다. 청년 농촌 보금자리에는 총 95억 원을 들여 임대주택 29호와 커뮤니티센터가 들어섰다. 가족형 14호와 청년형 15호 등 29호에 50명이 입주했다. 지역특화 임대형 스마트팜은 240억 원을 투입해 4ha(헥타르) 규모 온실 2개 동을 조성했다. 현재 청년 농업인 5개 팀 15명이 토마토와 파프리카를 재배하면서 스마트팜 운영 경험을 쌓고 영농 창업을 준비 중이다. 시는 이 두 곳을 거점"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "“AI시대 승자는 실무경험 갖춘 베테랑”… 최근 1년간 美 신규채용 85% 경력직",
-   "link": "https://www.donga.com/news/Inter/article/all/20261207/135158948/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "인공지능(AI) 열풍이 불러온 고용시장 양극화가 미국 사회를 점점 더 승자와 패자로 나누고 있다고 월스트리트저널(WSJ)이 5일 진단했다. 주요 기업이 과거 신입 사원들이 담당했던 간단한 업무를 AI로 대체하는 와중에 AI의 업무를 감독할 숙련 인력 확보에는 소극적으로 대처하면서 대다수 청년이 노동시장 진입 기회를 잃고 있다고 지적했다. 일자리에서도 ‘부익부 빈익빈’ 현상이 가속화하고 있는 것이다. WSJ에 따르면 미국 구인구직 플랫폼 인디드에서 최근 1년간 고위 경력직 채용 공고는 18% 증가했다. 반면 신입급 채용 공고는 소폭 "
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "취역 앞둔 中 ‘드론 항모’",
-   "link": "https://www.donga.com/news/Inter/article/all/20261207/135158955/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "무인기(드론) 운용에 특화돼 ‘드론 항모’라고 불리는 중국의 차세대 강습상륙함 ‘쓰촨(四川)함’이 정박한 모습. 제16회 중국 국제항공우주박람회(주하이 에어쇼)를 하루 앞둔 6일 중국 해군은 쓰촨함이 조만간 정식 취역해 임무에 투입될 예정이라고 밝혔다. 앞서 중국 관영매체는 올 10월 스텔스 무인기인 GJ-21이 쓰촨함에서 처음 이착륙했다고 보도했다."
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "국산 소구경 화기 제조 강자, 무인전술차량까지 선보인다",
-   "link": "https://www.donga.com/news/Economy/article/all/20261207/135145763/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "글로벌 소구경 화기 제조업체 SNT모티브가 오늘(8일)부터 11일까지 경기 고양시 일산 킨텍스 제2전시장에서 열리는 ‘K-DEX 2026’에 참가한다. SNT모티브는 ‘특수작전용 기관단총 1형 사업’에 최종 선정돼 올해부터 대한민국 국군이 전력화 중인 K17 5.56mm 기관단총을 선보인다. K17은 약 45년간 우리 군이 운용해 온 K1A 기관단총을 대체하기 위해 도입된 신형 개인화기다. 시가전 및 공수 강하 등 현대 전장 환경에 맞춰 무게와 총열 길이를 최적화하고 총열 내구성을 대폭 강화해 사격 신뢰성을 높였다. 또한 상부 레일"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "해상-지상 방산기술 융합해 미래형 ‘다중방어체계’ 개척",
-   "link": "https://www.donga.com/news/Economy/article/all/20261207/135145755/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "국내 유일의 궤도차량용 자동변속기 및 중구경 총포류 전문 방산기술기업 SNT다이내믹스와 ‘글로벌 소구경 화기 통합 솔루션 전문기업 SNT모티브가 오늘(8일)부터 11일까지 경기 고양시 일산 킨텍스 제2전시장에서 열리는 ‘K-DEX 2026(대한민국 국제지상군방위산업전)’에 참가한다. SNT다이내믹스는 이번 전시회에 △다중방어체계(K-MDS)와 △차륜형 120mm 박격포체계 △전동화 차축(e-Axle) 등 미래형 무기체계들을 선보인다. 이 중 ‘다중방어체계(K-MDS)’는 SNT다이내믹스가 개념설계 중인 방어 시스템으로 ‘함정용 근접"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "K2 전차 기술력에 무인로봇까지… ‘미래 지상전’ 선도한다",
-   "link": "https://www.donga.com/news/Economy/article/all/20261207/135145752/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "현대로템이 미래 전장에 최적화된 차세대 지상 무기 로드맵을 전면 공개한다. 현대로템은 오늘(8일)부터 11일까지 경기 고양시 킨텍스 제2전시장에서 열리는 ‘제1회 대한민국 국제지상군방위산업전(K-DEX 2026)’에 참가한다. 현대로템과 현대위아, 기아는 합동으로 전시회 내 최대 규모의 현대자동차그룹 통합 부스를 꾸려 그룹사 방산 부문 간 시너지를 강조했다. 현대로템과 현대위아는 크게 3가지(기동무기체계관, 미래무기체계관, 부체계관) 주제로 방산 기술력을 선보인다. 우선 기동무기체계관에는 능동방호체계(APS)와 원격사격통제체계(RC"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "22대 드론이 하나의 팀처럼… 독자 기술로 ‘군집비행’ 성공",
-   "link": "https://www.donga.com/news/Economy/article/all/20261207/135145780/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "대한항공은 자사가 독자적으로 개발한 인공지능(AI) 기반 무인기(이하 AI 드론) 군집 비행을 성공적으로 시연했다. 대한항공은 9월 16일 국방부가 경기 포천 승진훈련장에서 개최한 ‘2026 국방 드론 기술전’에 참가해 이 같은 기술을 선보였다. 대한항공이 선보인 기술은 AI 드론의 군집 비행 및 타격이다. 자율 군집 제어 기술로 22대의 드론이 충돌 없이 동시에 비행하며 임무를 완수했다. 이날 참가한 기업 중 국내에서 독자적으로 개발한 AI 드론 기술로 시연에 성공한 곳은 대한항공이 유일하다. 우선 정찰 임무를 수행하는 선두 드론"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "탐지부터 지휘-타격까지 하나로… 드론 잡는 ‘한국형 방패’ 세운다",
-   "link": "https://www.donga.com/news/Economy/article/all/20261207/135145784/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "현대 전장의 게임 체인저는 단연 ‘드론’이다. 수십만 원짜리 상용 드론부터 떼 지어 공격하는 군집 드론, 정찰·타격이 가능한 중형 무인기까지 고도와 크기를 넘나드는 드론 위협은 기존 방공망의 사각지대를 파고들며 전 세계 국방의 최대 난제로 떠올랐다. 이에 따라 적 드론을 무력화하는 ‘대드론 체계(Counter-UAS)’ 확보가 국가 안보의 핵심 과제로 부상했다. 지난 반세기 동안 대한민국 영공과 전장을 지켜온 LIG 디펜스&에어로스페이스(LIG D&A)가 대한민국 국제지상군방위산업전(K-DEX)에서 해법을 제시한다. ‘LIG 통합 "
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "아파치급 무장에 가격은 절반… 차세대 상륙공격헬기가 뜬다",
-   "link": "https://www.donga.com/news/Economy/article/all/20261207/135145788/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "강력한 기동력과 화력 지원 등 지상전에서 회전익 전력의 중요성이 커지는 가운데 상륙공격헬기 MAH가 육군 항공 전력을 강화할 유망 기종으로 떠오르고 있다. MAH는 원래 해병대 상륙작전을 위해 개발됐지만 지상·상륙작전의 공중 엄호와 근접항공지원뿐 아니라 미래 유무인 전장의 핵심 전력으로 주목받고 있다. MAH는 대한민국 육군에서 검증된 수리온 계열 플랫폼을 기반으로 압도적인 무장과 생존 능력을 갖춰 미국의 공격헬기 아파치와도 비교될 만큼 공격헬기로서 활용 가능성과 수출 경쟁력에 큰 기대를 모은다. 한국항공우주산업(KAI)은 ‘K-D"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "‘50도 사막’ 4000km 완주… 50년 특수車 기술력으로 세계 누빈다",
-   "link": "https://www.donga.com/news/Economy/article/all/20261207/135145737/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "극한의 지형과 기후를 견뎌야 하는 군용차량에는 일반 차량과 다른 기준의 성능과 신뢰성이 요구된다. 험로 주행 능력은 물론 혹서·혹한 환경에서의 구동계와 냉각 성능, 병력과 물자의 안전한 수송 능력까지 종합적으로 검증돼야 한다. 기아는 50년 이상의 특수차량 개발 경험을 바탕으로 경형부터 대형까지 아우르는 군용차량 라인업을 확대하고 있다. 최근에는 타스만 기반 군용 지휘차와 소형전술차 파생 모델을 유럽 방산전시회에서 선보이는 한편 중형표준차의 중동 혹서기 시험평가를 성공적으로 마치며 특수차량의 경쟁력을 알리고 있다.유럽 방산전시회서 "
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "세계 누비는 K함정… 무인함정도 공략",
-   "link": "https://www.donga.com/news/Economy/article/all/20261207/135145746/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "HD현대가 세계 최고 수준의 함정 기술력으로 글로벌 무대에서 K방산의 위상을 높이고 있다.글로벌 방산 사업 선도 HD현대중공업은 1987년 뉴질랜드 군수지원함 ‘엔데버함’을 시작으로 베네수엘라, 필리핀 등 세계 각국에 함정을 수출했다. 지금까지 해외에서 수주한 함정은 총 20척이며 이 중 10척은 인도가 완료됐다. 현재 필리핀 원해경비함(OPV)과 3200t급 호위함, 페루 호위함·원해경비함·상륙함 등 10척을 건조 중이다. 글로벌 방산 시장에서 차별화된 경쟁력을 확보하기 위해 HD현대중공업은 해외 거점별 파트너십 체결, 현지 건조"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "2040년까지 우주-AI에 55조 원 투자",
-   "link": "https://www.donga.com/news/Economy/article/all/20261207/135145741/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "한화에어로스페이스가 우주 발사체와 국방 인공지능(AI)을 축으로 미래 전장 패러다임 전환에 속도를 내고 있다. K9 자주포와 다연장로켓 ‘천무’로 글로벌 방산 시장에서 입지를 굳힌 데 이어 위성이 수집한 전장 데이터를 AI가 실시간 분석하고 무인체계가 작전을 수행하는 ‘초연결 통합 솔루션’으로 사업 외연을 넓히는 전략이다. 한화그룹은 지난 7월 2040년까지 우주항공과 AI 산업에 총 55조 원을 투입하는 ‘AI 우주강국’ 중장기 로드맵을 발표했다. 우주 발사체에 약 23조 원, 위성에 약 20조 원, 국방 AI 데이터센터에 10조"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "AI-로봇-무인체계 총출동… ‘미래 전장’ 한눈에 본다",
-   "link": "https://www.donga.com/news/Economy/article/all/20261207/135145805/2",
-   "published": "2026-12-08T04:30+09:00",
-   "description": "대한민국 지상군 방위산업의 기술과 미래를 조망하는 ‘K-DEX 2026(대한민국 국제지상군방위산업전)’이 오늘(8일)부터 11일까지 나흘간 경기 고양시 킨텍스 제2전시장 6·7·8·9B홀에서 열린다. K-DEX 2026은 기존 ‘KADEX’와 ‘DX KOREA’가 통합된 이후 처음 개최하는 국제 지상군 방위산업 전시회다. 한국방위산업진흥회, 대한민국육군협회, 한국방위산업MICE협회가 공동 주최하며 국방부, 방위사업청, 합동참모본부, 육군 등 20개 정부기관과 군이 후원한다. 이번 전시회는 지상군 방산전시회 역대 최대 규모로 개최된다"
-  },
-  {
    "category": "society",
    "source": "동아일보",
    "title": "슈퍼 엘니뇨… 지구촌 기후 뒤집혔다",
@@ -1692,6 +1396,14 @@
   {
    "category": "society",
    "source": "동아일보",
+   "title": "남촌재단, 이대에 5억원 기부",
+   "link": "https://www.donga.com/news/People/article/all/20261208/135158933/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "이화여대가 재단법인 남촌재단으로부터 5억 원을 기부받았다고 7일 밝혔다. 지난달 25일 서울 서대문구 이화여대 교내 아령당에서 열린 기금전달식에는 이주영 남촌재단 고문과 이향숙 이화여대 총장 등이 참석했다. 남촌재단은 허창수 GS그룹 명예회장이 개인 재산으로 2006년 설립한 재단으로, 교육과 의료·복지 등 분야에서 지원 활동을 이어 오고 있다. 2008년부터 이화여대에 매년 장학금을 후원했으며 누적 후원액은 21억 원이 넘는다. 이번 기금 중 1억 원은 학생 장학 지원에, 4억 원은 이화첨단학술정보관 건립에 쓰일 예정이다."
+  },
+  {
+   "category": "society",
+   "source": "동아일보",
    "title": "與, 의총 앞당겨 오늘 ‘曺 탄핵안’ 보고… 10일 본회의 의결 가능성",
    "link": "https://www.donga.com/news/Politics/article/all/20261208/135159181/2",
    "published": "2026-12-08T04:30+09:00",
@@ -1732,6 +1444,22 @@
   {
    "category": "society",
    "source": "동아일보",
+   "title": "롯데, 이웃사랑 성금 70억 기탁",
+   "link": "https://www.donga.com/news/People/article/all/20261208/135158918/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "롯데가 7일 사회복지공동모금회의 ‘희망 2027 나눔 캠페인’에 이웃사랑 성금 70억 원을 전달했다고 밝혔다. 롯데는 1999년부터 올해까지 28년간 캠페인에 참여해 총 1328억 원의 성금을 기탁했다. 이번 성금은 저소득층의 생활 안정과 장애인, 자립준비청년의 사회 정착을 돕는 데 쓰일 예정이다. 롯데는 2017년 이후 100억 원 이상의 재난구호금을 기부하는 등 사회공헌 사업을 펼쳐 왔다. 올해는 저출생 극복과 보육 환경 개선을 위해 5억 원을 기부하고 해군 독도함에 병영도서관 ‘청춘책방’을 여는 등 아동과 청년을 위한 사업을 "
+  },
+  {
+   "category": "society",
+   "source": "동아일보",
+   "title": "KDI “주52시간 도입후 제조업 매출 14%-정규직 고용 8% 감소”",
+   "link": "https://www.donga.com/news/Economy/article/all/20261208/135159238/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "호남권 반도체 클러스터 같은 대규모 제조업은 경직적 근로시간 규제로 인한 고용과 생산 감소가 뚜렷하다는 국책연구기관 분석이 나왔다. 주 52시간제 기본 틀은 유지하되 산업별 특성에 맞춰 근로시간을 유연하게 운영해야 한다는 취지다. 초광역특구(메가특구) 내 주 52시간제 예외 적용을 놓고 경영계와 노동계의 줄다리기가 이어지는 가운데 탄력적, 선택적 근로시간제 등 기존 유연근무제를 개선하고 활용도를 높이는 방안을 먼저 검토해야 한다는 분석을 내놓은 것이다.● 52시간제 도입 후 제조 대기업 매출 13.7%↓7일 한국개발연구원(KDI)이"
+  },
+  {
+   "category": "society",
+   "source": "동아일보",
    "title": "靑 “관저 보수-이사에 51억” 野 “이주비 내역 공개를”",
    "link": "https://www.donga.com/news/Politics/article/all/20261208/135159236/2",
    "published": "2026-12-08T04:30+09:00",
@@ -1740,10 +1468,42 @@
   {
    "category": "society",
    "source": "동아일보",
+   "title": "李 지시로 시장개혁 전권 쥔 김용범號… 공적권한 민간 위임 논란",
+   "link": "https://www.donga.com/news/Economy/article/all/20261208/135159179/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "김용범 메리츠금융지주 부회장이 위원장을 맡은 자본시장대전환위원회(자대위)가 출범 나흘 만에 특정 기업의 인수합병(M&A) 과정을 공개적으로 문제 삼았다. 대주주 지분만 시장가보다 높게 사들이기로 해 일반 주주를 소외시켰다는 것이다. 김 위원장은 단독 위원장으로 자대위 전원을 민간인으로 꾸리며 이재명 대통령에게 자본시장 개혁 관련 상황을 직보할 권한을 받았다. 시장을 아는 경영인에게 자본시장 개혁을 맡겼다는 평가와 함께, 공적 권한을 민간인에게 위임하는 게 적절한지 물음도 따라붙는다.● 전권 쥔 자대위, 개별 M&A 비판 메시지자대위"
+  },
+  {
+   "category": "society",
+   "source": "동아일보",
+   "title": "인천 5개 핵심 철도사업, 정부 계획에 반영",
+   "link": "https://www.donga.com/news/Society/article/all/20261208/135158053/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "인천에서 서울 주요 지점까지 30∼40분대에 이동할 수 있는 핵심 철도사업이 정부 국가철도망 구축계획에 반영돼 기대감을 키우고 있다. 인천시는 최근 국토교통부가 공개한 제5차 국가철도망 구축계획(2026∼2035)에 수도권광역급행철도(GTX)-D ‘Y자 노선’과 GTX-E, 인천발 KTX 인천국제공항 연장 사업 등이 반영됐다고 7일 밝혔다. 이들 3개 사업은 신규 사업으로 반영됐고, 대장홍대선 청라 연장 사업과 인천신항선 등 2개 사업이 추가 검토 사업으로 이번 계획에 담겼다. GTX-D Y자 노선과 GTX-E 사업은 광역교통 기반"
+  },
+  {
+   "category": "society",
+   "source": "동아일보",
+   "title": "李 “바가지요금 소문나 망해” 시장 상인 “굉장히 송구”",
+   "link": "https://www.donga.com/news/Economy/article/all/20261208/135159177/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "정부가 김해, 대구, 청주, 양양, 무안공항 등 5개 지방국제공항을 거점으로 하는 ‘5대 골든루트 관광권’을 활성화하고 2028년까지 지방 관광객을 1000만 명까지 늘리기로 했다. 이를 위해 지역 5성급 호텔 3곳의 건립을 지원하고 지방 공항 국제선을 확대하는 등 지방 교통편 확대에 나선다. 정부는 7일 인천국제공항에서 이재명 대통령 주재로 제12차 국가관광전략회의를 열고 ‘지역관광으로 완성하는 방한객 3000만 시대’ 대책과 ‘세계와 지역관광을 잇는 K교통전략’을 발표했다. 이 대통령은 “대한민국 수도권만으로는 전 세계의 관광 "
+  },
+  {
+   "category": "society",
+   "source": "동아일보",
    "title": "인천 화재 원인 규명 빨라진다… 자체 감정기관 추진",
    "link": "https://www.donga.com/news/Society/article/all/20261208/135158050/2",
    "published": "2026-12-08T04:30+09:00",
    "description": "인천에서 발생하는 화재의 원인을 규명하는 시간이 단축될 것으로 보인다. 인천소방본부가 내년 6월부터 화재 원인을 자체적으로 규명하는 전문 감정기관을 설립하는 방안을 추진하고 있어서다. 7일 인천소방본부에 따르면 첨단 인프라를 갖춘 화재 감정기관을 구축하는 사업을 추진하고 있다. 우선 서해구 심곡동 인천소방학교 제2캠퍼스 별관에 화재실험실과 증거물 보관실을 만들 계획이다. 또 본부에 설치된 화재감정분석실과 인천소방학교 제1캠퍼스의 실화재 훈련시설을 연계해 화재 감정기관으로 활용할 계획이다. 이와 함께 화재조사에 관한 법률에 맞춘 첨단"
+  },
+  {
+   "category": "society",
+   "source": "동아일보",
+   "title": "정부, 2030년까지 신공항 개발에 12.8조 투입",
+   "link": "https://www.donga.com/news/Economy/article/all/20261208/135159174/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "정부가 2030년까지 신공항 개발과 기존 공항 시설 확장에 16조4000억 원을 투입한다. 이 중 80%에 가까운 12조8000억 원이 신공항 개발에 투입된다. 국토교통부는 7일 이 같은 내용을 중심으로 제7차 공항개발 종합계획(2026∼2030년) 공청회를 열었다고 같은 날 밝혔다. 공항개발 종합계획은 5년마다 공항 정책 방향과 공항별 개발 방향을 제시하는 공항 분야의 최상위 법정 계획이다. 이번 5년간 계획에 투입되는 예산은 16조4000억 원으로 제6차 계획 투자 규모(8조7000억 원)의 약 1.9배다. 신공항 개발에 12조"
   },
   {
    "category": "society",
@@ -1780,6 +1540,30 @@
   {
    "category": "society",
    "source": "동아일보",
+   "title": "“스마트안경 촬영때 찰칵 소리-빛나게”… 개보위, 제조 단계서 AI커닝 방지 추진",
+   "link": "https://www.donga.com/news/Society/article/all/20261208/135158897/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "개인정보보호위원회가 인공지능(AI) 확산에 따른 개인정보 보호 체계를 마련하기 위해 이달 중 스마트안경 관련 가이드라인을 발표한다. 최근 대학수학능력시험 등 각종 시험에서 스마트안경을 이용한 부정행위 우려가 커지고, 공공장소에서 사생활 침해 논란이 불거지자 대응에 나선 것이다. 송경희 개인정보보호위원장은 7일 서울 중구 한국프레스센터에서 열린 기자 간담회에서 “소형 카메라가 달린 스마트안경은 주변 사람이 촬영 사실을 알아차리기 어려워 개인정보 침해 우려가 크다”며 “제조 단계에서부터 소리나 불빛 등을 통해 상대방이 촬영 사실을 알아"
+  },
+  {
+   "category": "society",
+   "source": "동아일보",
+   "title": "‘지방 주도 성장’의 미래… 청주서 지방시대 엑스포",
+   "link": "https://www.donga.com/news/Society/article/all/20261208/135158037/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "대한민국의 지방분권과 균형발전 정책의 비전과 성과를 나누는 국내 최대 규모 지역 정책박람회인 ‘2026 대한민국 지방시대 엑스포(K-BALANCE 2026)’가 10∼12일 충북 청주 오스코(OSCO)에서 열린다. ‘지방을 활력 있게, 지역을 매력 있게’라는 주제로 열리는 이 엑스포는 개최지인 충북을 비롯한 15개 시도와 12개 시도 교육청, 중앙부처 등 모두 48개 기관이 참여한다. 대통령 직속 지방시대위원회(위원장 박정현)와 충북도, 행정안전부, 산업통상부가 공동으로 주최한다. 엑스포에서는 전국 지역마다 저마다의 강점을 살려 발"
+  },
+  {
+   "category": "society",
+   "source": "동아일보",
+   "title": "‘돈 들어온다’ 속설에 은행 달력 품귀",
+   "link": "https://www.donga.com/news/Society/article/all/20261208/135158899/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "7일 인천의 한 은행 지점 출입문에 달력 소진 안내문이 붙어 있다. 5대 은행(KB국민·신한·하나·우리·NH농협)이 제작한 내년 달력은 총 606만 부로 작년보다 2만7000부가량 늘었지만, ‘은행 달력을 두면 돈이 들어온다’는 속설이 퍼지며 해마다 인기를 더해 품귀 현상이 벌어지고 있다."
+  },
+  {
+   "category": "society",
+   "source": "동아일보",
    "title": "보안전문인력 2030년까지 모든 학교에 1명 이상 배치",
    "link": "https://www.donga.com/news/Society/article/all/20261208/135158893/2",
    "published": "2026-12-08T04:30+09:00",
@@ -1812,6 +1596,14 @@
   {
    "category": "society",
    "source": "동아일보",
+   "title": "중수청, 힐튼 부지 개발 의혹 현대건설 등 압수수색",
+   "link": "https://www.donga.com/news/Society/article/all/20261207/135158891/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "서울 중구 서울역 인근 옛 밀레니엄 힐튼호텔 부지 복합개발사업과 관련한 금융자문 수수료 의혹을 수사 중인 서울중대범죄수사청(서울중수청)이 시공사인 현대건설에 대한 강제수사에 나섰다. 7일 서울중수청과 서울지방국세청 등에 따르면 서울중수청 조세범죄수사과는 4일 힐튼호텔 부지 개발사업 ‘이오타 원’의 시공사인 현대건설과 사업 시행자인 ‘와이디427피에프브이(PFV)’ 등에 대해 압수수색을 벌였다. 같은 날 PFV의 또 다른 주주인 이지스자산운용도 압수수색해 자문 여부를 확인할 수 있는 자료 등을 확보한 것으로 전해졌다. 압수수색 영장에"
+  },
+  {
+   "category": "society",
+   "source": "동아일보",
    "title": "설악산 절경에 천년 사찰… BBC도 반한 강원도 매력",
    "link": "https://www.donga.com/news/Society/article/all/20261207/135158025/2",
    "published": "2026-12-08T04:30+09:00",
@@ -1820,10 +1612,34 @@
   {
    "category": "society",
    "source": "동아일보",
+   "title": "대전 바이오 기술 수출 6조4000억 ‘역대 최대’",
+   "link": "https://www.donga.com/news/Society/article/all/20261207/135158027/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "대전시는 지역 바이오산업 성과를 공유하고 산업 학계 연구 병원의 협력 강화를 위한 ‘2026년 바이오인의 밤’을 개최했다고 8일 밝혔다. 올해로 12회째를 맞은 이번 행사에는 지역 바이오기업과 대학, 병원, 정부출연연구기관 관계자 등 100여 명이 참석했다. 행사는 유공자 표창, 기업 우수사례 발표, 홍보영상 상영, 네트워크 교류 등으로 진행됐다. 올해 대전 바이오기업의 기술 수출 계약 규모는 6조4000억 원으로 역대 최대를 기록했다. 2019년 이후 누적 계약 규모는 31조7000억 원이다. 기업 투자도 이어졌다. 글로벌 바이오"
+  },
+  {
+   "category": "society",
+   "source": "동아일보",
+   "title": "“광주 군공항 부지, 재정투자로 개발해야”",
+   "link": "https://www.donga.com/news/Society/article/all/20261207/135157999/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "호남권 반도체 클러스터 조성사업은 전라도 1008년 역사에서 경제도약과 산업구조 전환을 이끌 최대 발전 기회라는 평가를 받는다. 삼성전자와 SK하이닉스를 중심으로 약 800조 원이 투자되는 호남 반도체 클러스터는 광주 군공항 부지 250만 평에 반도체 팹(Fab·제조공장) 등이 들어설 예정이다. 각계에서 2030년 6월 첫 호남 반도체 생산을 목표로 다양한 준비와 노력을 하고 있다. 호남 반도체 클러스터 조성에 힘쓰는 인물인 ‘호남 반도체인’을 만나 이야기를 들어본다. 한상원 광주상공회의소 회장(72)은 2024년 3월 25대 회장"
+  },
+  {
+   "category": "society",
+   "source": "동아일보",
    "title": "“난임시술 지원 확대를” vs “실효성 의문”",
    "link": "https://www.donga.com/news/Society/article/all/20261207/135158886/2",
    "published": "2026-12-08T04:30+09:00",
    "description": "“벌써 다섯 번째 체외수정인데 횟수가 늘어날수록 임신이 안 되면 어쩌나 불안한 마음이 커져요.” 서울 구로구에 사는 김수지(가명·35) 씨는 결혼 후 5년째 자연 임신이 되지 않아 올 1월부터 난임 시술을 받고 있다. 난임은 1년 이상 임신을 시도했지만 아이가 생기지 않는 경우를 뜻한다. 국내 난임 시술 환자는 지난해 약 19만 명에 이른다. 정부는 아이가 간절한 난임 부부를 위해 현재 임신당 최대 25회인 건강보험 지원 횟수를 폐지하는 방안을 검토하고 있다. 그러나 의료계에서는 현재도 다른 국가에 비해 지원 폭이 넓은 데다 여성 "
+  },
+  {
+   "category": "society",
+   "source": "동아일보",
+   "title": "호남 반도체 클러스터에 삼전-SK하이닉스 출신 전문가",
+   "link": "https://www.donga.com/news/Society/article/all/20261207/135157995/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "전남광주통합특별시가 호남권 반도체 클러스터 조성 사업에서 삼성전자와 SK하이닉스와 소통하고 각종 업무를 총괄할 공직자 2명을 선임했다. 광주특별시는 7일 주은기 반도체산업지원실장(64), 전용주 과학기술수석(64)을 선임했다. 주 실장은 삼성전자에서 40여 년 동안 일하며 스마트공장지원센터 관장, 상생협력센터장, 대외협력부사장 등을 역임한 반도체 업무 전문가다. 주 실장은 기업 협력과 산업 생태계 조성에 풍부한 경험과 탁월한 역량을 갖췄다고 평가받고 있다. 주 실장은 “대한민국 산업 지도를 완전히 바꿀 호남 반도체 클러스터에 합류돼"
   },
   {
    "category": "society",
@@ -1840,6 +1656,14 @@
    "link": "https://www.donga.com/news/Society/article/all/20261207/135158005/2",
    "published": "2026-12-08T04:30+09:00",
    "description": "전북대는 7일 방위사업청과 국방기술진흥연구소가 주관하는 전북·전주 방산혁신클러스터의 극한 환경 내열 소재·부품 시험평가 장비 구축 사업 수행기관으로 선정됐다고 밝혔다. 이 사업은 2030년까지 국비 등 79억 원을 투입해 국방 첨단소재·부품의 시험평가 기반을 구축하는 것으로, 전북대 고온플라즈마응용연구센터가 수행하고 송문원 첨단방위산업학과 교수가 총괄한다. 방산혁신클러스터는 방위사업청이 지역의 특화산업을 방위산업과 연결해 기술 개발부터 시험평가·인증, 무기체계 적용, 양산·수출까지 전(全)주기 기업 지원체계를 구축하는 것이다. 전북"
+  },
+  {
+   "category": "society",
+   "source": "동아일보",
+   "title": "중고교생 희망 직업, 의사 제친 뷰티디자이너",
+   "link": "https://www.donga.com/news/Society/article/all/20261207/135158883/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "헤어 디자이너, 메이크업 아티스트 같은 ‘뷰티 디자이너’가 의사를 제치고 중고등학생들이 희망하는 직업 3위로 껑충 뛰어올랐다. K뷰티 열풍으로 직업 위상이 높아진 데다 인공지능(AI) 시대에도 고숙련의 손기술로 살아남을 수 있는 직종이라는 인식이 커진 덕분으로 풀이된다. 또 반도체 산업 호황과 고연봉 기대감 속에 ‘전기·전자 연구원’이 고등학생이 희망하는 직업 10위권에 새로 진입했다. 교육부와 한국직업능력연구원은 7일 이 같은 내용의 ‘2026년 초·중등 진로교육 현황 조사’를 발표했다. 이번 조사는 올 6, 7월 초중고교 120"
   },
   {
    "category": "society",
@@ -1900,10 +1724,58 @@
   {
    "category": "society",
    "source": "동아일보",
+   "title": "울산 AI 데이터센터에 ‘SK가스 에너지 공급시설’ 활용",
+   "link": "https://www.donga.com/news/Society/article/all/20261207/135157981/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "울산시와 SK그룹이 기존 에너지·석유화학 산업 기반을 활용해 인공지능(AI) 산업 육성에 나선다. 에너지 공급시설을 AI 데이터센터와 연계하고, 석유화학 공장을 AI 기술의 실증 무대로 활용하는 등 기존 주력 산업과 첨단산업의 접점을 넓힌다는 구상이다. 김상욱 울산시장은 7일 시청에서 SK그룹 주요 계열사 사장단과 만나 지역 투자사업 추진 현황을 점검하고 신산업 분야 협력 방안을 논의했다. 이날 면담에는 윤병석 SK디스커버리 사장, 강동수 SK이노베이션·SK에너지 사장, 송경열 SK가스 사장 등이 참석했다. 주요 협력사업은 울산·미"
+  },
+  {
+   "category": "society",
+   "source": "동아일보",
    "title": "성남 ‘종량제봉투 디자인’… 시흥에서도 그대로 쓴다",
    "link": "https://www.donga.com/news/Society/article/all/20261207/135158823/2",
    "published": "2026-12-08T04:30+09:00",
    "description": "경기 성남시는 시흥시에 종량제봉투 디자인을 무상으로 제공하기로 했다고 7일 밝혔다. 이에 따라 시흥시는 성남시 디자인을 적용한 종량제봉투를 생산·판매할 수 있게 됐다. 성남시는 2022년 2월 소각용·음식물용·재사용용·공공용 종량제봉투 4종의 디자인권을 확보했다. 봉투 규격별 이산화탄소(CO₂) 배출량을 수치로 표시하고, 그림문자로 배출금지 품목을 안내하는 것이 특징이다. 손잡이 형태도 개선하고 영어와 중국어를 함께 표기해 외국인도 쉽게 이해할 수 있도록 했다. 성남시가 이 디자인을 다른 지자체에 제공하는 것은 이번이 다섯 번째다."
+  },
+  {
+   "category": "society",
+   "source": "동아일보",
+   "title": "밀양, 청년 농업인에 ‘집-농장’ 빌려준다",
+   "link": "https://www.donga.com/news/Society/article/all/20261207/135157986/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "경남 밀양시는 청년 농업인이 안정적으로 정착하고 창업할 수 있도록 ‘청년 농촌 보금자리’와 지역특화 임대형 스마트팜을 본격 운영한다고 7일 밝혔다. 청년 농촌 보금자리에는 총 95억 원을 들여 임대주택 29호와 커뮤니티센터가 들어섰다. 가족형 14호와 청년형 15호 등 29호에 50명이 입주했다. 지역특화 임대형 스마트팜은 240억 원을 투입해 4ha(헥타르) 규모 온실 2개 동을 조성했다. 현재 청년 농업인 5개 팀 15명이 토마토와 파프리카를 재배하면서 스마트팜 운영 경험을 쌓고 영농 창업을 준비 중이다. 시는 이 두 곳을 거점"
+  },
+  {
+   "category": "politics",
+   "source": "동아일보",
+   "title": "국산 소구경 화기 제조 강자, 무인전술차량까지 선보인다",
+   "link": "https://www.donga.com/news/Economy/article/all/20261207/135145763/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "글로벌 소구경 화기 제조업체 SNT모티브가 오늘(8일)부터 11일까지 경기 고양시 일산 킨텍스 제2전시장에서 열리는 ‘K-DEX 2026’에 참가한다. SNT모티브는 ‘특수작전용 기관단총 1형 사업’에 최종 선정돼 올해부터 대한민국 국군이 전력화 중인 K17 5.56mm 기관단총을 선보인다. K17은 약 45년간 우리 군이 운용해 온 K1A 기관단총을 대체하기 위해 도입된 신형 개인화기다. 시가전 및 공수 강하 등 현대 전장 환경에 맞춰 무게와 총열 길이를 최적화하고 총열 내구성을 대폭 강화해 사격 신뢰성을 높였다. 또한 상부 레일"
+  },
+  {
+   "category": "politics",
+   "source": "동아일보",
+   "title": "해상-지상 방산기술 융합해 미래형 ‘다중방어체계’ 개척",
+   "link": "https://www.donga.com/news/Economy/article/all/20261207/135145755/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "국내 유일의 궤도차량용 자동변속기 및 중구경 총포류 전문 방산기술기업 SNT다이내믹스와 ‘글로벌 소구경 화기 통합 솔루션 전문기업 SNT모티브가 오늘(8일)부터 11일까지 경기 고양시 일산 킨텍스 제2전시장에서 열리는 ‘K-DEX 2026(대한민국 국제지상군방위산업전)’에 참가한다. SNT다이내믹스는 이번 전시회에 △다중방어체계(K-MDS)와 △차륜형 120mm 박격포체계 △전동화 차축(e-Axle) 등 미래형 무기체계들을 선보인다. 이 중 ‘다중방어체계(K-MDS)’는 SNT다이내믹스가 개념설계 중인 방어 시스템으로 ‘함정용 근접"
+  },
+  {
+   "category": "politics",
+   "source": "동아일보",
+   "title": "2040년까지 우주-AI에 55조 원 투자",
+   "link": "https://www.donga.com/news/Economy/article/all/20261207/135145741/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "한화에어로스페이스가 우주 발사체와 국방 인공지능(AI)을 축으로 미래 전장 패러다임 전환에 속도를 내고 있다. K9 자주포와 다연장로켓 ‘천무’로 글로벌 방산 시장에서 입지를 굳힌 데 이어 위성이 수집한 전장 데이터를 AI가 실시간 분석하고 무인체계가 작전을 수행하는 ‘초연결 통합 솔루션’으로 사업 외연을 넓히는 전략이다. 한화그룹은 지난 7월 2040년까지 우주항공과 AI 산업에 총 55조 원을 투입하는 ‘AI 우주강국’ 중장기 로드맵을 발표했다. 우주 발사체에 약 23조 원, 위성에 약 20조 원, 국방 AI 데이터센터에 10조"
+  },
+  {
+   "category": "politics",
+   "source": "동아일보",
+   "title": "AI-로봇-무인체계 총출동… ‘미래 전장’ 한눈에 본다",
+   "link": "https://www.donga.com/news/Economy/article/all/20261207/135145805/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "대한민국 지상군 방위산업의 기술과 미래를 조망하는 ‘K-DEX 2026(대한민국 국제지상군방위산업전)’이 오늘(8일)부터 11일까지 나흘간 경기 고양시 킨텍스 제2전시장 6·7·8·9B홀에서 열린다. K-DEX 2026은 기존 ‘KADEX’와 ‘DX KOREA’가 통합된 이후 처음 개최하는 국제 지상군 방위산업 전시회다. 한국방위산업진흥회, 대한민국육군협회, 한국방위산업MICE협회가 공동 주최하며 국방부, 방위사업청, 합동참모본부, 육군 등 20개 정부기관과 군이 후원한다. 이번 전시회는 지상군 방산전시회 역대 최대 규모로 개최된다"
   },
   {
    "category": "world",
@@ -1916,6 +1788,14 @@
   {
    "category": "world",
    "source": "동아일보",
+   "title": "“공개키 노출된 비트코인 690만개, 암호 뚫리면 다 털릴수도”",
+   "link": "https://www.donga.com/news/Economy/article/all/20261208/135159248/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "미국 국가안보국(NSA)이 인공지능(AI) 활용 암호 연구를 통제하는 방안을 검토하는 등 AI발 암호 위기가 안보 문제로 확대되고 있다. 양자컴퓨터 개발에 앞서 AI가 현행 암호의 약점을 찾아내기 시작하자 위기감이 커진 데다, 중국으로 이 같은 연구 결과가 유출되면 국가 안보에 치명적이라는 우려도 반영된 것으로 보인다. 6일(현지 시간) 로이터통신은 복수의 소식통을 인용해 NSA가 민감한 암호 기술을 연구하는 민간 AI 기업 연구원에게 국가기밀 취급 인가(security clearance)를 의무화하는 방안을 검토 중이라고 보도했다"
+  },
+  {
+   "category": "world",
+   "source": "동아일보",
    "title": "양혜규 작품, 뉴욕 JFK공항에 영구 설치",
    "link": "https://www.donga.com/news/People/article/all/20261208/135158931/2",
    "published": "2026-12-08T04:30+09:00",
@@ -1924,10 +1804,34 @@
   {
    "category": "world",
    "source": "동아일보",
+   "title": "또 사퇴 위기 몰린 러트닉… 공화당서도 “수출통제권 박탈해야”",
+   "link": "https://www.donga.com/news/Inter/article/all/20261208/135159193/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "젠슨 황 엔비디아 최고경영자(CEO)의 중국 스파이 불륜 의혹이 하워드 러트닉 미 상무장관 해임론으로 확산되고 있다. 엔비디아의 첨단 인공지능(AI) 반도체의 중국 밀반출 과정에 러트닉 장관과 상무부의 책임이 크다는 이유에서다. 급기야 집권 공화당 의원들까지 나서 러트닉 장관 경질과 수출 통제권 박탈을 공개적으로 요구하고 나섰다.● 액시오스 “트럼프가 여당의 러트닉 비판 자초” 6일(현지 시간) 공화당 소속 존 케네디 상원의원(루이지애나)은 CNN 인터뷰에서 “러트닉 장관은 해명해야 할 게 있다”며 “충분히 해명하지 못한다면 의회는"
+  },
+  {
+   "category": "world",
+   "source": "동아일보",
+   "title": "테슬라-스페이스X 3조4000억달러 합병 협상 결렬",
+   "link": "https://www.donga.com/news/Economy/article/all/20261208/135159188/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "일론 머스크(사진)가 이끄는 전기차 업체 테슬라와 우주기업 스페이스X의 합병 협상이 결렬됐다. 사상 최대 규모의 기업 인수합병(M&A)이 될 것으로 기대를 모았으나 양사의 기업 가치를 둘러싼 이견을 좁히지 못한 것으로 보인다. 테슬라는 7일(현지 시간) 미국 증권거래위원회(SEC) 공시를 통해 “양사 특별위원회가 합병 조건을 협의해 왔으나 기업 가치 평가 등을 놓고 합의에 이르지 못했다”고 밝혔다. 테슬라는 협상을 종료하고 합병 논의를 위해 구성했던 특별위원회를 해산했다. 위원회 자문단과의 계약도 종료했다고 밝혔다. 같은 날 스페이"
+  },
+  {
+   "category": "world",
+   "source": "동아일보",
    "title": "10년간 美상원 이끈 척 슈머 “2028년 정계은퇴” 세대교체 신호탄",
    "link": "https://www.donga.com/news/Inter/article/all/20261207/135158963/2",
    "published": "2026-12-08T04:30+09:00",
    "description": "미국 민주당이 지난달 중간선거에서 압승을 거둔 가운데, 척 슈머 민주당 상원 원내대표(76·뉴욕)가 2028년 상원 선거에 출마하지 않고 정계에서 은퇴하겠다고 6일 밝혔다. 슈머 원내대표는 1998년 상원의원에 처음 당선된 데 이어 2017년부턴 민주당 상원 지도부를 이끌며 워싱턴 정가에서 막강한 영향력을 행사해 온 거물 정치인이다. 그런 그가 중간선거 승리를 이끌며 차기 상원 원내대표 연임을 확정지은 지 불과 닷새 만에 은퇴를 선언한 것이다. 그는 정치 인생의 마지막 2년을 도널드 트럼프 미 대통령 견제와 민주당의 정권 탈환에 집"
+  },
+  {
+   "category": "world",
+   "source": "동아일보",
+   "title": "“AI시대 승자는 실무경험 갖춘 베테랑”… 최근 1년간 美 신규채용 85% 경력직",
+   "link": "https://www.donga.com/news/Inter/article/all/20261207/135158948/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "인공지능(AI) 열풍이 불러온 고용시장 양극화가 미국 사회를 점점 더 승자와 패자로 나누고 있다고 월스트리트저널(WSJ)이 5일 진단했다. 주요 기업이 과거 신입 사원들이 담당했던 간단한 업무를 AI로 대체하는 와중에 AI의 업무를 감독할 숙련 인력 확보에는 소극적으로 대처하면서 대다수 청년이 노동시장 진입 기회를 잃고 있다고 지적했다. 일자리에서도 ‘부익부 빈익빈’ 현상이 가속화하고 있는 것이다. WSJ에 따르면 미국 구인구직 플랫폼 인디드에서 최근 1년간 고위 경력직 채용 공고는 18% 증가했다. 반면 신입급 채용 공고는 소폭 "
   },
   {
    "category": "world",
@@ -1948,10 +1852,50 @@
   {
    "category": "world",
    "source": "동아일보",
+   "title": "취역 앞둔 中 ‘드론 항모’",
+   "link": "https://www.donga.com/news/Inter/article/all/20261207/135158955/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "무인기(드론) 운용에 특화돼 ‘드론 항모’라고 불리는 중국의 차세대 강습상륙함 ‘쓰촨(四川)함’이 정박한 모습. 제16회 중국 국제항공우주박람회(주하이 에어쇼)를 하루 앞둔 6일 중국 해군은 쓰촨함이 조만간 정식 취역해 임무에 투입될 예정이라고 밝혔다. 앞서 중국 관영매체는 올 10월 스텔스 무인기인 GJ-21이 쓰촨함에서 처음 이착륙했다고 보도했다."
+  },
+  {
+   "category": "world",
+   "source": "동아일보",
    "title": "부모 피 한방울 안섞인 아이… 그래도 “난 아빠다”",
    "link": "https://www.donga.com/news/Inter/article/all/20261207/135158957/2",
    "published": "2026-12-08T04:30+09:00",
    "description": "일본의 한 50대 부부가 자신들과 한 방울도 피가 섞이지 않은 딸을 낳고 양육해 논란이 일고 있다. 부인이 제3자에게 난자를 제공받고, 남편 몰래 다른 남성으로부터 정자를 제공받아 아이를 낳은 사실이 뒤늦게 밝혀진 데 따른 것이다. 7일 일본 마이니치신문에 따르면 간사이 지방에 거주하는 이 부부는 2015년 결혼했다. 영업직 회사원인 남편 A 씨(55)는 재혼, 공무원인 부인 B 씨는 초혼이었다. 자녀를 원했던 이들은 수차례 임신을 시도했지만 번번이 유산됐다. 이에 50대에 접어든 B 씨가 제3자에게서 난자를 제공받자고 남편에게 제"
+  },
+  {
+   "category": "tech",
+   "source": "동아일보",
+   "title": "사이버 테러, 대기업 공장까지 멈춰세웠다",
+   "link": "https://www.donga.com/news/Economy/article/all/20261208/135159252/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "국내 1위 배터리 기업 LG에너지솔루션이 외부 사이버 공격을 받아 국내외 15개 공장 가동을 일제히 중단했다. 국내 대기업이 해킹 여파로 글로벌 생산라인 전체를 멈춰 세운 것은 사상 처음이다. 사이버 공격이 개인정보 유출을 넘어 제조 핵심 현장까지 덮치면서 산업계 전반에 ‘셧다운 공포’가 번지고 있다. 7일 LG에너지솔루션은 전날 새벽 외부 사이버 공격을 확인하고 피해 확산을 막으려 네트워크를 선제 차단하면서 전 세계 생산시설의 가동을 중단했다고 공시했다. 지난해 SK텔레콤, KT, 롯데카드 등을 덮친 해킹이 개인정보 유출을 불러왔"
+  },
+  {
+   "category": "tech",
+   "source": "동아일보",
+   "title": "韓 암호체계 전환 4년 앞당긴다지만… 민간기업 도입 ‘걸음마’",
+   "link": "https://www.donga.com/news/Economy/article/all/20261208/135158971/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "인공지능(AI)과 양자컴퓨터의 발전으로 인해 기존 암호체계가 무력화되는 시점이 빨라질 수 있다는 우려가 커지면서 한국의 대비 상황에 관심이 쏠리고 있다. 정부는 국가 기밀과 국가기반시설을 보호하는 암호의 양자내성암호(PQC) 전환 시점을 최근 2031년으로 기존 2035년 대비 4년 앞당겼다. 하지만 아직 본격적인 준비는 미흡하고 민간기업의 PQC 도입을 강제할 방법이 없다는 지적이 나온다. 국가정보원은 지난달 16일 국가 안보와 직결된 암호의 교체 일정을 앞당기면서 국가보안기술연구소와 함께 ‘암호 안전성 기준’과 ‘양자내성암호 전"
+  },
+  {
+   "category": "tech",
+   "source": "동아일보",
+   "title": "생산현장 덮친 ‘해킹 공포’… 확산 막으려 전산망 끊고 공장 셧다운",
+   "link": "https://www.donga.com/news/Economy/article/all/20261208/135159240/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "사이버 공격으로 LG에너지솔루션의 글로벌 배터리 생산이 일제히 중단되는 초유의 사태에 산업계가 비상이 걸렸다. 국가 핵심 기술로 지정된 배터리 제조 공장이 사이버 공격의 대상이 된 데다 실질적인 생산 차질까지 빚어졌기 때문이다. 각 생산공장이 촘촘한 전산망으로 이어지는 스마트팩토리 도입으로 한 곳이 뚫리면 전체 생산라인이 마비될 수 있다는 우려도 제기된다.● ‘인질’ 잡아 몸값 요구하는 랜섬웨어 추정 7일 오전 LG에너지솔루션은 전날 ‘랜섬웨어’로 추정되는 사이버 공격에 대응해 오창 1·2공장을 포함한 15개 국내외 생산 공장 가동"
+  },
+  {
+   "category": "tech",
+   "source": "동아일보",
+   "title": "소비자원, AI비서 활용에 제동 “법적 대리인 인정 안해”",
+   "link": "https://www.donga.com/news/Economy/article/all/20261208/135159242/2",
+   "published": "2026-12-08T04:30+09:00",
+   "description": "인공지능(AI)이 사람을 대신해 식당 예약부터 상품 구매·취소, 고객센터 상담까지 수행하는 ‘AI 비서’가 확산하면서 기업과 공공기관 곳곳에서 갈등이 빚어지고 있다. 이와 관련해 7일 분쟁 조정 업무를 담당하는 한국소비자원이 AI 비서를 법적 대리인으로 인정하지 않겠다는 방침을 밝혔다. AI 비서의 권한과 사고 발생 시 책임 소재를 둘러싼 사회적 논쟁이 뜨거운 가운데 AI 비서의 권리 제한을 명확히 한 것이다. 이날 한국소비자원은 ‘AI 비서 민원전화 대응 가이드라인’을 마련해 발표했다. 최근 AI 비서가 사람을 대신해 피해구제 사"
   },
   {
    "category": "world",
@@ -2314,15 +2258,7 @@
    "description": "(서울=연합뉴스) 임형섭 기자 = 이재명 대통령은 7일 청와대에서 더불어민주당 4선 중진 의원들과 만찬을 갖고 국정 현안에 대해 논의했다."
   },
   {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "증권사 리딩방, 대표-직원-회원에 앱도 다 사기였다",
-   "link": "https://www.donga.com/news/Economy/article/all/20261207/135158145/2",
-   "published": "2026-12-08T00:30+09:00",
-   "description": "개인투자자 김모 씨는 소셜미디어(SNS) 스레드에서 ‘증권사 직원이 상장지수펀드(ETF) 정보를 무료로 준다’는 게시물에 댓글을 남겼다가 한 네이버 밴드에 초대됐다. 김 씨가 가입한 ‘A증권 전략공유그룹 #29’라는 밴드에선 증권사 대표이사와 펀드 매니저들이 직접 무료로 강의를 제공했다. 회원 70여 명은 자신들의 수익을 인증하는 글을 올렸다. 강의를 들으며 이들을 믿게 된 김 씨는 가입 한 달 만에 운영진에게서 ‘20거래일 600% 수익 프로젝트’에 참여하자는 제안을 받았다. 김 씨는 운영진이 보낸 링크로 증권사 애플리케이션을 설"
-  },
-  {
-   "category": "economy",
+   "category": "tech",
    "source": "동아일보",
    "title": "위성-AI 접목 전력 분석… 드론 종합 방어… ‘미래 전장’ 한눈에",
    "link": "https://www.donga.com/news/Economy/article/all/20261207/135158152/2",
@@ -2330,15 +2266,7 @@
    "description": "한국의 방위산업 및 육상무기 관련 전시회인 ‘대한민국 국제지상군방위산업전(K-dex)’에 국내 주요 방산기업이 대거 참가한다. 각 기업은 인공위성 등과 연결되거나 인공지능(AI)이 결합된 지휘통제 체계, 무인 군사무기 등 첨단 국방 기술을 8∼11일 경기 고양시 킨텍스에서 진행되는 이번 행사에 총망라한다는 계획이다. 한화에어로스페이스와 한화시스템은 독자 개발한 인공위성과 AI를 접목한 ‘초연결 통합 방산 설루션’을 행사장에 전시했다. 독자 발사체로 띄운 관측 위성으로 수집한 데이터를 우주 AI 데이터센터에서 분석해 육해공 전력에 전"
   },
   {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "한경연 “韓, 내년 3.9% 성장… 반도체 빼면 1.6%”",
-   "link": "https://www.donga.com/news/Economy/article/all/20261207/135158140/2",
-   "published": "2026-12-08T00:30+09:00",
-   "description": "반도체 호황에 힘입어 내년 한국 경제가 올해에 이어 3.9% 성장할 것이라는 전망이 나왔다. 전망대로라면 2010∼2011년 이후 16년 만에 2년 연속 3.5%를 웃도는 성장률을 달성하는 것이다. 하지만 반도체 관련 산업을 제외한 나머지 부문의 내년 성장률은 1.6%에 그칠 것으로 예상되는 등 반도체 의존도가 지나치게 높은 것으로 나타났다. 향후 반도체 경기가 꺾이면 한국 경제가 받는 충격도 커질 수 있다는 우려가 나온다. 한국경제인협회 산하 한국경제연구원은 7일 서울 영등포구 FKI타워에서 기자간담회를 열고 이 같은 내용의 ‘2"
-  },
-  {
-   "category": "economy",
+   "category": "tech",
    "source": "동아일보",
    "title": "영화-공연 관람표 예매 때… 시야 가리는 자리 확인 가능",
    "link": "https://www.donga.com/news/Economy/article/all/20261207/135158136/2",
@@ -2346,68 +2274,12 @@
    "description": "앞으로 영화와 공연 관람표를 예매할 때 스크린이나 구조물 등으로 시야가 가리는 자리인지 아닌지 미리 확인할 수 있다. 공정거래위원회는 ‘전자상거래 등에서의 상품 등의 정보 제공에 관한 고시’ 개정안을 28일까지 행정예고한다고 7일 밝혔다. 상품정보 제공 고시는 전자상거래법에 따라 통신판매업자가 소비자에게 제공해야 하는 품목별 상품정보와 거래 조건을 규정한 것이다. 개정안에서 영화와 공연 표를 팔 때 제공해야 하는 정보에 시야 제한이 우려되는 좌석에 대한 안내가 추가됐다. 현재는 판매업자가 자율적으로 시야 제한 여부 안내를 하고 있는"
   },
   {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "“美, ‘韓과 15% 관세 합의 지킨다’ 메시지… 301조 따른 25% 적용 큰 우려 필요 없어”",
-   "link": "https://www.donga.com/news/Economy/article/all/20261207/135158130/2",
-   "published": "2026-12-08T00:30+09:00",
-   "description": "박정성 산업통상부 통상교섭본부장(사진)이 미국의 무역법 301조 조사로 한국에 25%의 관세가 적용될 가능성에 대해 크게 우려할 필요가 없다는 입장을 밝혔다. 박 본부장은 7일 정부세종청사에서 기자들과 만나 한미 무역협상에서 합의한 15% 관세율과 관련해 “미국은 합의를 지킨다는 메시지를 내고 있다”며 “지금은 서로 관세 합의를 지켜 나간다는 게 확실하다”고 말했다. 그는 미국 무역대표부(USTR) 조사 결과 발표 전날까지 USTR과 소통했다며 “관세 합의 유지에 대해서는 여러 차례 확인됐다고 본다”고 강조했다. 앞서 USTR은 지"
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "롯데월드타워 전망대 ‘서울스카이X듄’ 운영",
-   "link": "https://www.donga.com/news/Economy/article/all/20261207/135158138/2",
-   "published": "2026-12-08T00:30+09:00",
-   "description": "롯데월드타워 전망대 서울스카이는 워너브러더스 픽처스와 레전더리 픽처스의 영화 ‘듄: 파트3’와 협업한 테마공간 ‘서울스카이X듄: 엔터 더 월드 어보브’를 내년 3월 1일까지 운영한다고 7일 밝혔다. 모델들이 서울스카이 내 마련된 테마공간에서 기념사진을 찍고 있다."
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "[단신]보험약관 1611쪽→190쪽 대폭 간소화 外",
-   "link": "https://www.donga.com/news/Economy/article/all/20261207/135158134/2",
-   "published": "2026-12-08T00:30+09:00",
-   "description": "■ 보험약관 1611쪽→190쪽 대폭 간소화 앞으로 보험 가입자는 자신이 가입한 특약만 담긴 맞춤형 약관을 받아볼 수 있게 된다. 7일 금융감독원은 ‘사전예방적 소비자 보호를 위한 보험약관 개선 방안’ 자료에서 보험 약관에 가입자가 꼭 필요한 내용만 담고 중요한 조항이 먼저 보이도록 약관 구성과 분량을 정비한다고 밝혔다. 또 표준약관의 용어를 순화하고 판례나 분쟁조정 사례 등을 토대로 다툼이 잦은 조항의 문언도 구체화한다. 약관을 맞춤형으로 제작하면 생명보험사 주력 상품의 약관 평균 분량은 1611쪽에서 190쪽으로 줄어들 것으로 "
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "완제품서 식재료-조리법까지… 수출영토 넓히는 K푸드",
-   "link": "https://www.donga.com/news/Economy/article/all/20261207/135158128/2",
-   "published": "2026-12-08T00:30+09:00",
-   "description": "글로벌 시장에서 K푸드의 인기가 높아지면서 국내 식품기업들의 해외 시장 공략 방식이 진화하고 있다. 라면 등 완제품을 수출하는 데서 더 나아가 해외 유통·외식업체에 자사 제품을 식재료로 공급하는 사례가 늘고 있는 것. 초밥과 햄버거 등 해외 소비자들에게 익숙한 음식에 한국의 맛을 접목해 소비층을 넓히려는 전략이다. 7일 식품업계에 따르면 삼양식품은 미국 대형 유통업체 크로거와 손잡고 9일(현지 시간)부터 내년 1월 5일까지 까르보불닭소스를 활용한 초밥을 선보인다. 크로거 일부 매장의 초밥 코너에서 판매되는 제품으로 까르보불닭소스를 "
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "한진, 글로벌 성장 새전략 ‘글로컬 커머스’ 제시",
-   "link": "https://www.donga.com/news/Economy/article/all/20261207/135158126/2",
-   "published": "2026-12-08T00:30+09:00",
-   "description": "“하나의 전략으로는 글로벌 소비자의 마음을 움직이지 못한다. 전략은 시장마다 달라야 한다.” 조현민 한진 사장(사진)은 7일 서울 강남구 그랜드 인터컨티넨탈 서울 파르나스에서 열린 ‘2026 언박싱데이’에서 글로벌 시장에 진출하는 국내 기업들의 현지화 전략과 관련해 이같이 말했다. 한국 브랜드의 활동 무대가 전 세계로 넓어지는 가운데 현지 시장의 특성과 소비자 이해가 해외 시장에서의 성공을 좌우할 것이란 의미다. 조 사장은 “글로벌 시장에서 경쟁력을 확보하려면 각 시장의 특성과 소비자의 차이를 깊이 이해해야 하고, 그 차이를 내 제"
-  },
-  {
-   "category": "economy",
+   "category": "tech",
    "source": "동아일보",
    "title": "KT에스테이트 “AI 방탈출 게임 무료 체험 하세요”",
    "link": "https://www.donga.com/news/Economy/article/all/20261207/135158121/2",
    "published": "2026-12-08T00:30+09:00",
    "description": "KT에스테이트는 11∼25일 서울 광진구 NC이스트폴에서 인공지능(AI) 방탈출 게임 ‘환상 탐정단: 에피소드 1. 산타 실종 사건’을 선보인다. 60분간 진행되는 해당 행사는 행사 기간 동안 매일 오전 11시∼오후 8시 무료로 체험할 수 있다. 사진은 한 사전 참가자가 쇼핑몰 안에서 사라진 산타의 단서를 찾는 모습."
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "BYD 전기차 판매, 테슬라 제치고 2위… 올해 글로벌 시장서 106만9800대 팔려",
-   "link": "https://www.donga.com/news/Economy/article/all/20261207/135158123/2",
-   "published": "2026-12-08T00:30+09:00",
-   "description": "중국 전기차 기업 BYD가 올해 중국을 제외한 전기차 시장에서 테슬라보다 더 많은 전기차를 판매한 것으로 집계됐다. 폭스바겐에 이어 2번째로 많은 전기차를 전 세계에 판매한 것이다. 7일 글로벌 시장조사기관 SNE리서치의 ‘월간 글로벌 전기차 및 배터리 판매량 추이’ 자료에 따르면 BYD는 올해 1월부터 10월까지 전기차와 플러그인하이브리드차를 합쳐 전 세계에 누적 106만9800대를 팔았다. 글로벌 판매량 3위인 테슬라(104만1700대)를 2만8000여 대가량 앞서고, 가장 판매량이 많은 폭스바겐(107만3300대)을 턱밑까지 "
-  },
-  {
-   "category": "economy",
-   "source": "동아일보",
-   "title": "“지수추종 상품 매달 적립, 韓-美 ETF 장기 투자가 최선”",
-   "link": "https://www.donga.com/news/Economy/article/all/20261207/135158119/2",
-   "published": "2026-12-08T00:30+09:00",
-   "description": "“최근의 증시 변동성을 누가 예측할 수 있었을까요. 이럴 때 연금 계좌로는 한국, 미국 시장의 대표 지수 상장지수펀드(ETF)에 장기간 적립식으로 투자하는 게 최선입니다.” 장효선 삼성증권 연금본부장(49)은 7일 동아일보와의 인터뷰에서 이렇게 강조했다. 장 본부장은 20년 동안 금융, 해외 주식 담당 애널리스트로 활약했고, 지난해부터 연금 부문을 맡고 있다. 금융감독원 통합연금포털에 따르면 올해 9월 말 기준 삼성증권 퇴직연금 적립금 규모는 27조6694억 원으로 1년 전보다 46.7% 늘었다. 올해는 연초부터 국내 증시의 변동성"
   },
   {
    "category": "tech",
@@ -6848,14 +6720,6 @@
    "link": "https://www.hankyung.com/article/2026120733011",
    "published": "2026-12-07T16:01+09:00",
    "description": ""
-  },
-  {
-   "category": "society",
-   "source": "연합뉴스",
-   "title": "아프리카 보츠와나에도 한국형 주소 체계…양국 MOU",
-   "link": "https://www.yna.co.kr/view/AKR20261207075700530",
-   "published": "2026-12-07T16:00+09:00",
-   "description": "(서울=연합뉴스) 송진원 기자 = 아프리카 남부 보츠와나의 주소 체계가 한국식으로 현대화한다."
   },
   {
    "category": "tech",
