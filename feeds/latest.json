@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-10T05:52+09:00",
+ "fetched_at": "2026-12-10T06:10+09:00",
  "lookback_hours": 30,
  "report": {
   "economy/연합뉴스": 120,
@@ -21,13 +21,13 @@
   "politics/동아일보": 50,
   "politics/SBS": 29,
   "world/연합뉴스": 120,
-  "world/한국경제": 25,
-  "world/경향신문": 32,
+  "world/한국경제": 24,
+  "world/경향신문": 33,
   "world/한겨레": 30,
-  "world/동아일보": 38,
+  "world/동아일보": 36,
   "world/SBS": 29,
   "tech/연합뉴스": 120,
-  "tech/한국경제": 37,
+  "tech/한국경제": 36,
   "tech/경향신문": 5,
   "tech/한겨레": 30,
   "tech/동아일보": 50
@@ -36,17 +36,9 @@
   {
    "category": "tech",
    "source": "한겨레",
-   "title": "대만처럼 탈원전 폐지하라고?… 현지 전문가들 생각은 달랐다",
-   "link": "https://www.hani.co.kr/arti/science/science_general/1290206.html",
-   "published": "2026-12-10T05:52+09:00",
-   "description": ""
-  },
-  {
-   "category": "tech",
-   "source": "한겨레",
    "title": "도시에서 저문 가을은 어디로 갈까…따로 담은 낙엽의 행방은",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290227.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -54,7 +46,7 @@
    "source": "한겨레",
    "title": "전국에 내리는 겨울비, 낮에는 그쳐요…한낮 최고 21도 ‘포근’",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290297.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -62,7 +54,7 @@
    "source": "한겨레",
    "title": "‘분홍 소음’, 치매 환자 기억력 높였다…단어 기억 19%↑",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290300.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -70,7 +62,7 @@
    "source": "한겨레",
    "title": "더웠다가 추웠다가…전후반 표정 달랐던 올가을",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290308.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -78,7 +70,7 @@
    "source": "한겨레",
    "title": "기후변화로 ‘슈퍼 엘니뇨’ 발생 가능성 6.5배 높아졌다",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290360.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -86,7 +78,7 @@
    "source": "한겨레",
    "title": "밖에선 강하고, 안에선 약한…알껍데기 ‘모순의 비밀’ 풀었다",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290506.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -94,7 +86,7 @@
    "source": "한겨레",
    "title": "보름 넘게 ‘2도 선 넘은’ 지구…세계 폭염·폭우 속출",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290583.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -102,7 +94,7 @@
    "source": "한겨레",
    "title": "12월 첫 주말 ‘한겨울 장대비’…강원·제주 산지 120㎜ 넘는 곳도",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290613.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -110,7 +102,7 @@
    "source": "한겨레",
    "title": "주말 시간당 20㎜ 강한 비…우산 써도 신발 젖을 ‘겨울 호우’",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290644.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -118,7 +110,7 @@
    "source": "한겨레",
    "title": "코로나19 변이 바이러스, 북미서 확산… “전파력 높아”",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290648.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -126,7 +118,7 @@
    "source": "한겨레",
    "title": "계란프라이 협곡, 파충류 비늘 서리…화성 궤도서 본 20년 기록들 [놀라운 우주]",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290661.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -134,7 +126,7 @@
    "source": "한겨레",
    "title": "주말 거센 빗줄기…내주 목요일까지 오락가락 ‘겨울비’ 이어진다",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290662.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -142,7 +134,7 @@
    "source": "한겨레",
    "title": "S급 짝퉁도 가려낼 숨은 지문…명품에 열 가하면 ‘스윽’",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290666.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -150,7 +142,7 @@
    "source": "한겨레",
    "title": "일요일도 ‘겨울장마’ 계속…남부지방엔 거센 비",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290680.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -158,7 +150,7 @@
    "source": "한겨레",
    "title": "중국, 지구 준위성 소행성 표본 채취 세계 첫 성공",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290709.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -166,7 +158,7 @@
    "source": "한겨레",
    "title": "유엔 특별보고관 “올해 엄청난 실망”…‘다수결 투표’ 도입 등 기후총회 개혁 촉구",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290718.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -174,7 +166,7 @@
    "source": "한겨레",
    "title": "10일까지 ‘겨울 장마’ 이어진다…역대 최고 엘니뇨 영향",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290733.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -182,7 +174,7 @@
    "source": "한겨레",
    "title": "‘대설’인데 전국에 겨울비…남부지방 천둥 동반 강한 비",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290793.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -190,7 +182,7 @@
    "source": "한겨레",
    "title": "“결론은 사람”…행복 연구 석학들이 꼽은 가장 중요한 법칙",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290803.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -198,7 +190,7 @@
    "source": "한겨레",
    "title": "선발시험이 된 자격시험…수능 본질로 돌아가자",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290813.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -206,7 +198,7 @@
    "source": "한겨레",
    "title": "“가스발전이 친환경” 발전5사 광고, 그린워싱 논란… 공정위 신고",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290832.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -214,7 +206,7 @@
    "source": "한겨레",
    "title": "“정말 두렵다”…최악 엘니뇨, 뱃속 텅 빈 해양동물 2만마리 줄폐사",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290880.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -222,7 +214,7 @@
    "source": "한겨레",
    "title": "오늘도 ‘겨울비’ 오다 말다 한다…강원 산지 최대 8㎝ 많은 눈",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290973.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -230,7 +222,7 @@
    "source": "한겨레",
    "title": "사진 1장에 담긴 별만 3억개…나사가 쏘아 올린 차세대 우주 망원경",
    "link": "https://www.hani.co.kr/arti/science/science_general/1290976.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -238,7 +230,7 @@
    "source": "한겨레",
    "title": "“본 적 없다, 땅도 바다도 CO₂ 흡수 최저”…대기 중 증가속도 2배",
    "link": "https://www.hani.co.kr/arti/science/science_general/1291015.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -246,7 +238,7 @@
    "source": "한겨레",
    "title": "모레까지 오락가락 비…강원 산지에는 ‘습설’ 쏟아질 듯",
    "link": "https://www.hani.co.kr/arti/science/science_general/1291145.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -254,7 +246,7 @@
    "source": "한겨레",
    "title": "‘역대 최대 은하 지도’ 그려보니…쌔근쌔근 블랙홀 23개, 650광년 ‘이웃’에도",
    "link": "https://www.hani.co.kr/arti/science/science_general/1291149.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -262,7 +254,7 @@
    "source": "한겨레",
    "title": "한국 탄소배출량 18.9% 감소…갈 길 먼 2030년 감축목표",
    "link": "https://www.hani.co.kr/arti/science/science_general/1291194.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -270,7 +262,15 @@
    "source": "한겨레",
    "title": "‘제2우주센터’ 고흥 확정…재사용 로켓 발사장 들어선다",
    "link": "https://www.hani.co.kr/arti/science/science_general/1291247.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
+   "description": ""
+  },
+  {
+   "category": "tech",
+   "source": "한겨레",
+   "title": "기후총회서 ‘거짓 해법’ 규탄받은 ‘탄소 포집’, 어떻길래",
+   "link": "https://www.hani.co.kr/arti/science/science_general/1291333.html",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -278,7 +278,7 @@
    "source": "한겨레",
    "title": "일 자위대원, ‘사설 훈련’ 뒤 사망…퇴역 장교 등이 채찍·죽도 폭행 정황",
    "link": "https://www.hani.co.kr/arti/international/international_general/1291041.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -286,7 +286,7 @@
    "source": "한겨레",
    "title": "‘뉴욕 지하철 중국계 폭행’ 10대 2명 살인 혐의 기소",
    "link": "https://www.hani.co.kr/arti/international/america/1291058.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -294,7 +294,7 @@
    "source": "한겨레",
    "title": "미 민주당, 머스크·데이터센터 손보나…정보 제출·기록보존 요구",
    "link": "https://www.hani.co.kr/arti/international/international_general/1291064.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -302,7 +302,7 @@
    "source": "한겨레",
    "title": "중 “이젠 독일 품질+중국 혁신”…독 “공정한 무역부터”",
    "link": "https://www.hani.co.kr/arti/international/china/1291078.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -310,7 +310,7 @@
    "source": "한겨레",
    "title": "밴스 “호르무즈 F-16 추락, 대규모 전투 작전 정당화할 수준 아냐”",
    "link": "https://www.hani.co.kr/arti/international/international_general/1291084.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -318,7 +318,7 @@
    "source": "한겨레",
    "title": "“일 정부, 장거리 미사일 탑재 잠수함 건조 추진”…핵추진 염두에 둔 듯",
    "link": "https://www.hani.co.kr/arti/international/international_general/1291097.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -326,7 +326,7 @@
    "source": "한겨레",
    "title": "독일, 2차 대전 후 첫 ‘극우 주총리’ 탄생…작센안할트주 집권 성공",
    "link": "https://www.hani.co.kr/arti/international/international_general/1291118.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -334,7 +334,7 @@
    "source": "한겨레",
    "title": "유엔 특별보고관, 민주당 ‘조희대 탄핵’에 공식 우려 성명…“사법부 위축될 것”",
    "link": "https://www.hani.co.kr/arti/international/international_general/1291130.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -342,7 +342,7 @@
    "source": "한겨레",
    "title": "방미 위성락 “1년 지체된 핵잠·농축·재처리 추동력 만들 것”",
    "link": "https://www.hani.co.kr/arti/international/america/1291142.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -350,7 +350,7 @@
    "source": "한겨레",
    "title": "대권 대신 상원 택한 ‘미 진보 간판’ AOC…민주당 대선 구도 흔들",
    "link": "https://www.hani.co.kr/arti/international/america/1291143.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -358,7 +358,7 @@
    "source": "한겨레",
    "title": "“신고 못할 줄 알았다”…성소수자 노려 폭행·갈취한 일본 청소년들",
    "link": "https://www.hani.co.kr/arti/international/international_general/1291164.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -366,7 +366,7 @@
    "source": "한겨레",
    "title": "트럼프 석방 요청에도…중국, ‘북 핵실험’ 연구한 미국인 비공개 재판",
    "link": "https://www.hani.co.kr/arti/international/china/1291185.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -374,7 +374,7 @@
    "source": "한겨레",
    "title": "미국 민주당 “이란전 예산 지출 제한, 백악관과 합의 근접”",
    "link": "https://www.hani.co.kr/arti/international/america/1291189.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -382,7 +382,7 @@
    "source": "한겨레",
    "title": "네타냐후 “파괴와 재앙의 정부 막아야…모두 시위에 나와 달라”",
    "link": "https://www.hani.co.kr/arti/international/arabafrica/1291190.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -390,7 +390,7 @@
    "source": "한겨레",
    "title": "‘중국 반도체 규제’ 3법 담은 미 국방수권법…삼성·SK 중국 공장은 예외",
    "link": "https://www.hani.co.kr/arti/international/america/1291191.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -398,7 +398,7 @@
    "source": "한겨레",
    "title": "일본 히로시마 치과서 남성 2명 총격 사망…원장과 용의자",
    "link": "https://www.hani.co.kr/arti/international/international_general/1291204.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -406,7 +406,7 @@
    "source": "한겨레",
    "title": "가상화폐 시장 출렁이자…앤트로픽, 자사 AI 암호해독 활용 금지",
    "link": "https://www.hani.co.kr/arti/international/international_general/1291206.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -414,7 +414,7 @@
    "source": "한겨레",
    "title": "트럼프 ‘국방부를 전쟁부로’…미 의회가 이름 변경 막았다",
    "link": "https://www.hani.co.kr/arti/international/international_general/1291212.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -422,7 +422,7 @@
    "source": "한겨레",
    "title": "일 정부 ‘음식점 7% 할인쿠폰’ 지원 추진…한국인도 득 볼까",
    "link": "https://www.hani.co.kr/arti/international/international_general/1291216.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -430,7 +430,7 @@
    "source": "한겨레",
    "title": "미 국방수권법안에 한미 전작권 전환 ‘의회 감독 강화’ 담겼다",
    "link": "https://www.hani.co.kr/arti/international/america/1291225.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -438,7 +438,7 @@
    "source": "한겨레",
    "title": "프랑스 봄 대선 앞두고 칸 시장 돌풍…가상 결선서 ‘극우 르펜’ 처음 꺾어",
    "link": "https://www.hani.co.kr/arti/international/europe/1291235.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -446,7 +446,7 @@
    "source": "한겨레",
    "title": "‘수출 호황’ 중국 자동차, 내수 판매는 22%↓…12년 만에 최악 전망",
    "link": "https://www.hani.co.kr/arti/international/china/1291256.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -454,7 +454,7 @@
    "source": "한겨레",
    "title": "‘배트맨: 다크 나이트 리턴즈’ 프랭크 밀러 별세",
    "link": "https://www.hani.co.kr/arti/international/america/1291263.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -462,7 +462,7 @@
    "source": "한겨레",
    "title": "이젠 65살도 젊다?…일 후생노동성 ‘고령자 기준’ 상향 검토",
    "link": "https://www.hani.co.kr/arti/international/international_general/1291269.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -470,7 +470,7 @@
    "source": "한겨레",
    "title": "총격범에 범행 시나리오 써준 챗GPT…“널 신고하지 않을 거야”",
    "link": "https://www.hani.co.kr/arti/international/america/1291278.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -478,7 +478,7 @@
    "source": "한겨레",
    "title": "독일, 81년 만에 무너진 ‘방화벽’에 정계 요동…대안당 해산 검토",
    "link": "https://www.hani.co.kr/arti/international/international_general/1291279.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -486,7 +486,7 @@
    "source": "한겨레",
    "title": "맘다니 뉴욕시장, ‘상위 1% 부유세’ 발표…“보편 보육·공공서비스에 쓸 것”",
    "link": "https://www.hani.co.kr/arti/international/international_general/1291281.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -494,7 +494,7 @@
    "source": "한겨레",
    "title": "방글라 의류 노동자 2500명 해고·정직…임금인상 시위 뒤 ‘무차별 보복’",
    "link": "https://www.hani.co.kr/arti/international/international_general/1291292.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -502,7 +502,7 @@
    "source": "한겨레",
    "title": "아이젠코트, 마지막 관문 넘었다…‘네타냐후 진영’ 초정통파 정당과 연정 합의",
    "link": "https://www.hani.co.kr/arti/international/arabafrica/1291312.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -510,7 +510,7 @@
    "source": "한겨레",
    "title": "미 연준, 트럼프 압박에도 금리 0.25%p 인상…내년 두세 차례 추가 인상 전망",
    "link": "https://www.hani.co.kr/arti/international/america/1291331.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -518,7 +518,7 @@
    "source": "한겨레",
    "title": "이재명 파기환송심 절차 등 6개 사유…법조계는 회의적 시선",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1291128.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -526,7 +526,7 @@
    "source": "한겨레",
    "title": "6시간 청와대 화합 만찬에도…김민석·정청래 또 불협화음",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1291131.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -534,7 +534,7 @@
    "source": "한겨레",
    "title": "조희대 탄핵소추안…민주 “이번주 처리”",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1291133.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -542,7 +542,7 @@
    "source": "한겨레",
    "title": "민주, ‘조희대 탄핵안’ 이번주 처리…동력 사그라들라 ‘속도전’",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1291134.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -550,7 +550,7 @@
    "source": "한겨레",
    "title": "신장식 “혁신당, 민주진영 ‘구명정’ 넘어 ‘구축함’으로 더 커져야”",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1291139.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -558,7 +558,7 @@
    "source": "한겨레",
    "title": "[뷰리핑] 민주, ‘조희대 탄핵안’ 이번주 처리",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1291148.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -566,7 +566,7 @@
    "source": "한겨레",
    "title": "정청래, 김민석 해명에 “소도 웃을 일…‘3자 비밀연합’은 독백이었나”",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1291150.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -574,7 +574,7 @@
    "source": "한겨레",
    "title": "김민전 “내란, 유리창 몇장 깬 것…국토에 참절 있었나?” 또 내란 부정",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1291154.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -582,7 +582,7 @@
    "source": "한겨레",
    "title": "한준호 행안부 장관 임명 반대 53.9%, 찬성 24.5% [KSOI]",
    "link": "https://www.hani.co.kr/arti/politics/assembly/1291157.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -590,7 +590,7 @@
    "source": "한겨레",
    "title": "박지원 “한준호 잘생겨서 자기도취…사과했으니 장관 결격사유 아냐”",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1291159.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -598,7 +598,7 @@
    "source": "한겨레",
    "title": "국힘·개혁신당 “이 대통령, 조희대 탄핵 입장 밝혀라” 공동성명",
    "link": "https://www.hani.co.kr/arti/politics/assembly/1291163.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -606,7 +606,7 @@
    "source": "한겨레",
    "title": "임웅순 외교 후보자 “북 제재, 비핵화 실효적 수단으로 활용돼야”",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1291172.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -614,7 +614,7 @@
    "source": "한겨레",
    "title": "투표지는 무방비 보관…계약 땐 담합·독점 꼼수 묵인한 선관위",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1291181.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -622,7 +622,7 @@
    "source": "한겨레",
    "title": "[반론보도] 「회의 주재 장동혁, 배현진 ‘조작 징계’ 의혹 발언 나오자 “...”」기사 관련",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1291188.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -630,7 +630,7 @@
    "source": "한겨레",
    "title": "[뉴스 다이브] ‘조희대 탄핵’ 시동 걸렸다",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1291207.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -638,7 +638,7 @@
    "source": "한겨레",
    "title": "조희대 탄핵안, 국회 본회의 보고…이르면 내일 표결 처리",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1291209.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -646,7 +646,7 @@
    "source": "한겨레",
    "title": "강금실 국정원장 후보 “북한, 대남 거리두기…당장 관계 개선 어려워”",
    "link": "https://www.hani.co.kr/arti/politics/defense/1291222.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -654,7 +654,7 @@
    "source": "한겨레",
    "title": "정동영 “북한에 트럼프는 기회의 창…이 대통령 믿고 남북관계 열길”",
    "link": "https://www.hani.co.kr/arti/politics/defense/1291227.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -662,7 +662,7 @@
    "source": "한겨레",
    "title": "합참 “북, 동해상으로 단거리 탄도미사일 발사”",
    "link": "https://www.hani.co.kr/arti/politics/defense/1291234.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -670,7 +670,7 @@
    "source": "한겨레",
    "title": "개혁신당 이기인, ‘조희대 탄핵 반대 단식’ 열흘 만에 중단",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1291252.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -678,7 +678,7 @@
    "source": "한겨레",
    "title": "이 대통령 “좋은 말만 앞세우는 무책임 극단주의, 진정한 개혁 위해 경계해야”",
    "link": "https://www.hani.co.kr/arti/politics/bluehouse/1291253.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -686,7 +686,7 @@
    "source": "한겨레",
    "title": "정청래 “김민석 사과? 소가 웃을 일”…6시간 ‘화합 만찬’ 무색해진 민주 내홍",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1291258.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -694,7 +694,7 @@
    "source": "한겨레",
    "title": "영등포 쪽방촌 찾은 이 대통령 “모두 상생하는 도시정비 모델”",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1291268.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -702,7 +702,7 @@
    "source": "한겨레",
    "title": "조희대 탄핵안, 오늘 본회의 처리 유력…통과되면 즉시 직무정지",
    "link": "https://www.hani.co.kr/arti/politics/assembly/1291272.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -710,7 +710,7 @@
    "source": "한겨레",
    "title": "선관위, 휴직직원에 성과급 부당지급…위원장·비상임위원엔 매월 활동비도",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1291275.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -718,7 +718,7 @@
    "source": "한겨레",
    "title": "청와대, 한준호 논란에 “오늘 청문회서 책임 있게 설명할 것”",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1291298.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -726,7 +726,7 @@
    "source": "한겨레",
    "title": "한준호, ‘1740만원 후원’ 가족 아들 보좌진 채용…“후원금과 무관”",
    "link": "https://www.hani.co.kr/arti/politics/assembly/1291302.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -734,7 +734,7 @@
    "source": "한겨레",
    "title": "민주 “당당하게 조희대 탄핵 개시”…국힘, 탁상 내리치며 격렬 반발",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1291304.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -742,7 +742,7 @@
    "source": "한겨레",
    "title": "곽상언 “조희대 탄핵 당론, 무기명투표 취지 어긋나…정치적 책임지겠다”",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1291310.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -750,7 +750,7 @@
    "source": "한겨레",
    "title": "정청래, 청해부대 파병 연장안에 “재검토할 사안”",
    "link": "https://www.hani.co.kr/arti/politics/politics_general/1291311.html",
-   "published": "2026-12-10T05:52+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -758,7 +758,7 @@
    "source": "한겨레",
    "title": "한준호 ‘지인 법카로 회식비’ 의혹 고발당해…사무실 ‘무상 이용’ 의혹도",
    "link": "https://www.hani.co.kr/arti/society/society_general/1291193.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -766,7 +766,7 @@
    "source": "한겨레",
    "title": "음료 페트병 2035년엔 재생원료 40% 사용해야",
    "link": "https://www.hani.co.kr/arti/society/environment/1291195.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -774,7 +774,7 @@
    "source": "한겨레",
    "title": "국수본, LG엔솔 ‘사이버 공격’ 정식 수사로 전환…내사 중 정황 포착",
    "link": "https://www.hani.co.kr/arti/society/society_general/1291197.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -782,7 +782,7 @@
    "source": "한겨레",
    "title": "지하철에 불 지르려던 20대남, 60대가 막았다…감사장 거부하며 한 말",
    "link": "https://www.hani.co.kr/arti/society/society_general/1291200.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -790,7 +790,7 @@
    "source": "한겨레",
    "title": "내년 상반기 요양병원 간병비 급여화 시범사업…본인부담 월 36∼79만원",
    "link": "https://www.hani.co.kr/arti/society/rights/1291214.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -798,7 +798,7 @@
    "source": "한겨레",
    "title": "언론인 93% “AI가 업무 도움”…“신뢰도 높일까” 물음엔 71% ‘회의적’",
    "link": "https://www.hani.co.kr/arti/society/media/1291217.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -806,7 +806,7 @@
    "source": "한겨레",
    "title": "조진웅 논란 속…김혜수 “촬영 없는 현장 매일 나가”",
    "link": "https://www.hani.co.kr/arti/society/society_general/1291221.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -814,7 +814,7 @@
    "source": "한겨레",
    "title": "“AI 데이터센터, 더 엄격하게 따지고 주민 의견 반영하라” [포토]",
    "link": "https://www.hani.co.kr/arti/society/society_general/1291223.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -822,7 +822,7 @@
    "source": "한겨레",
    "title": "‘슈퍼엘니뇨’가 다시 부른 기후 우울…“실시간 절망” 호소에 ‘위로 글’도",
    "link": "https://www.hani.co.kr/arti/society/society_general/1291226.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -830,7 +830,7 @@
    "source": "한겨레",
    "title": "연고전 ‘일하다’ 폭행에 맞고소까지…근로장학생 400만원 쓸 동안 연세대 ‘뒷짐’",
    "link": "https://www.hani.co.kr/arti/society/society_general/1291228.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -838,7 +838,7 @@
    "source": "한겨레",
    "title": "조작기소 특검, 서울역 인근에 사무실…공소청 등과 인력 파견 협의 중",
    "link": "https://www.hani.co.kr/arti/society/society_general/1291236.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -846,7 +846,7 @@
    "source": "한겨레",
    "title": "신다은 한겨레 기자, 성평등미디어상 보도부문 최우수상 수상",
    "link": "https://www.hani.co.kr/arti/society/media/1291240.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -854,7 +854,7 @@
    "source": "한겨레",
    "title": "전교생 절반이 농촌유학생...마을이 함께 키운다",
    "link": "https://www.hani.co.kr/arti/society/society_general/1291241.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -862,7 +862,7 @@
    "source": "한겨레",
    "title": "[단독] AI 번역에 입 연 지은이 “기계는 책 한 권 제대로 번역 못 해”",
    "link": "https://www.hani.co.kr/arti/society/labor/1291245.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -870,7 +870,7 @@
    "source": "한겨레",
    "title": "2586만뷰 찍은 ‘이삭 알바’ 영상…점주들 “재료 소진, 셔터 내렸다”",
    "link": "https://www.hani.co.kr/arti/society/society_general/1291254.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -878,7 +878,7 @@
    "source": "한겨레",
    "title": "“악귀 물리치란 가스라이팅에 범행”…‘성북 10대 살해’ 50대 기소",
    "link": "https://www.hani.co.kr/arti/society/society_general/1291255.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -886,7 +886,7 @@
    "source": "한겨레",
    "title": "군의관 일부 공보의에 할애…‘지역 필수’ 소아과 전문의 늘린다",
    "link": "https://www.hani.co.kr/arti/society/health/1291259.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -894,7 +894,7 @@
    "source": "한겨레",
    "title": "12월10일 알림",
    "link": "https://www.hani.co.kr/arti/society/society_general/1291260.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -902,7 +902,7 @@
    "source": "한겨레",
    "title": "경찰, 공소청 수사관 압수수색…피의자에게 금품 받은 혐의",
    "link": "https://www.hani.co.kr/arti/society/society_general/1291261.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -910,7 +910,7 @@
    "source": "한겨레",
    "title": "12월10일 인사",
    "link": "https://www.hani.co.kr/arti/society/internalmove/1291262.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -918,7 +918,7 @@
    "source": "한겨레",
    "title": "제주 우박 피해현장 방문한 농협중앙회장",
    "link": "https://www.hani.co.kr/arti/society/ngo/1291264.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -926,7 +926,7 @@
    "source": "한겨레",
    "title": "서울고법, 일주일 앞당겨 전체판사회의…‘조희대 탄핵’ 관련 논의",
    "link": "https://www.hani.co.kr/arti/society/society_general/1291271.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -934,7 +934,7 @@
    "source": "한겨레",
    "title": "선관위 특검 조사 뒤 숨진 공무원 유족…인권위에 직권조사 촉구",
    "link": "https://www.hani.co.kr/arti/society/society_general/1291273.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -942,7 +942,7 @@
    "source": "한겨레",
    "title": "평소처럼 커피 3개 가져간 건데…경찰, 발달장애인 수갑 채워 긴급체포",
    "link": "https://www.hani.co.kr/arti/society/society_general/1291277.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -950,7 +950,7 @@
    "source": "한겨레",
    "title": "안경테 전원 틀자 15초 뒤 붉은 알람…AI 커닝 잡는 ‘사자의 눈’",
    "link": "https://www.hani.co.kr/arti/society/society_general/1291283.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -958,7 +958,7 @@
    "source": "한겨레",
    "title": "불법 ‘임플란트’ 광고에 환자 정보 제공…치과·광고대행사 200여곳 수사",
    "link": "https://www.hani.co.kr/arti/society/society_general/1291296.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -966,7 +966,7 @@
    "source": "한겨레",
    "title": "‘조희대 탄핵안’에 판사들 “사유 빈약” “좌절감”…사법부 불신 ‘성찰’ 의견도",
    "link": "https://www.hani.co.kr/arti/society/society_general/1291300.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -974,7 +974,7 @@
    "source": "한겨레",
    "title": "수요 적다고 끊긴 호르몬 치료제…트랜스젠더엔 ‘필수 의료’",
    "link": "https://www.hani.co.kr/arti/society/rights/1291303.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -982,7 +982,7 @@
    "source": "한겨레",
    "title": "보호시설 인프라 개선없이 ‘소년범 처벌’ 연령부터 낮춘 정부",
    "link": "https://www.hani.co.kr/arti/society/society_general/1291307.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -990,7 +990,7 @@
    "source": "한겨레",
    "title": "철도 노사, 교섭 타결…오늘 열차 정상운행",
    "link": "https://www.hani.co.kr/arti/society/labor/1291313.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -998,7 +998,7 @@
    "source": "한겨레",
    "title": "한은 총재 “반도체 수익성 당분간 지속 확신…2028년 이후는 불확실”",
    "link": "https://www.hani.co.kr/arti/economy/finance/1291135.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1006,7 +1006,7 @@
    "source": "한겨레",
    "title": "2초 만에 한국어 통역…삼성·구글·젠틀몬스터 ‘AI 안경’ 써보니",
    "link": "https://www.hani.co.kr/arti/economy/it/1291136.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1014,7 +1014,7 @@
    "source": "한겨레",
    "title": "3분기 명목 GDP 작년 대비 29.7%↑...47년 만에 최고",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1291144.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1022,7 +1022,7 @@
    "source": "한겨레",
    "title": "삼성전자, 미 AI 데이터센터 냉각기업 모덱서스 145억달러에 인수",
    "link": "https://www.hani.co.kr/arti/economy/marketing/1291146.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1030,7 +1030,7 @@
    "source": "한겨레",
    "title": "현대차 넥쏘, 1회 수소 충전에 1468.95㎞ 주행 ‘기네스 세계기록’",
    "link": "https://www.hani.co.kr/arti/economy/car/1291151.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1038,7 +1038,7 @@
    "source": "한겨레",
    "title": "디지털 온누리, 10일부터 10% 특별할인…최대 17만원 절약",
    "link": "https://www.hani.co.kr/arti/economy/consumer/1291152.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1046,7 +1046,7 @@
    "source": "한겨레",
    "title": "반도체 호황 속…기업 이익 56%↑ 노동자 보수 10%↑",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1291155.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1054,7 +1054,7 @@
    "source": "한겨레",
    "title": "박홍근 장관, 김민석 ‘국민배당’ 제안 “검토한 바 없다”",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1291162.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1062,7 +1062,7 @@
    "source": "한겨레",
    "title": "삼성전자, 공장 순찰·선박 용접 현장에 로봇 실증…5G 네트워크 활용",
    "link": "https://www.hani.co.kr/arti/economy/marketing/1291165.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1070,7 +1070,7 @@
    "source": "한겨레",
    "title": "한화오션, LNG 운반선 10척 수주…“2년 연속 100억 달러 달성”",
    "link": "https://www.hani.co.kr/arti/economy/marketing/1291166.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1078,7 +1078,7 @@
    "source": "한겨레",
    "title": "삼성SDI ‘전기차 고에너지밀도 배터리’ 대한민국 기술대상 대통령상 수상",
    "link": "https://www.hani.co.kr/arti/economy/car/1291167.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1086,7 +1086,7 @@
    "source": "한겨레",
    "title": "그 칸쵸, 잘 커서 호빵 됐구나~ 내 이름 새겨진 초코호빵 주문 10배",
    "link": "https://www.hani.co.kr/arti/economy/consumer/1291169.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1094,7 +1094,7 @@
    "source": "한겨레",
    "title": "국내 30대 그룹 기술·연구 임원 10년 간 50% 증가…영업·마케팅은 감소",
    "link": "https://www.hani.co.kr/arti/economy/marketing/1291171.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1102,7 +1102,7 @@
    "source": "한겨레",
    "title": "크라운제과, 온라인 대리점 과자값 통제…과징금 9800만원",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1291174.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1110,7 +1110,7 @@
    "source": "한겨레",
    "title": "지난해 태어난 아기, 평균 84살까지 산다…10년새 2년 ↑",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1291176.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1118,7 +1118,7 @@
    "source": "한겨레",
    "title": "반도체 벨트지역 ‘알박기’ 100억 챙기고 탈세…국세청, 84명 세무조사",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1291177.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1126,7 +1126,7 @@
    "source": "한겨레",
    "title": "금감원, 겸영증권사에 “이해상충 장치 마련해야”",
    "link": "https://www.hani.co.kr/arti/economy/finance/1291178.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1134,7 +1134,7 @@
    "source": "한겨레",
    "title": "헬스장 피해 신고 절반이 ‘PT’…90%가 계약해지 분쟁",
    "link": "https://www.hani.co.kr/arti/economy/consumer/1291180.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1142,7 +1142,7 @@
    "source": "한겨레",
    "title": "부산서 코카인 300㎏ 1030억원어치 적발…“체내 은닉 증가”",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1291201.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1150,7 +1150,7 @@
    "source": "한겨레",
    "title": "무신사 “브랜드 입점 방해” 올리브영 “시장 경쟁 왜곡”…커지는 갈등",
    "link": "https://www.hani.co.kr/arti/economy/consumer/1291210.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1158,7 +1158,7 @@
    "source": "한겨레",
    "title": "정부, 사용후 배터리·에코디자인 등 신산업 육성 지원",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1291219.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1166,7 +1166,7 @@
    "source": "한겨레",
    "title": "공정위, 증권사 6곳 조사…퇴직연금 수익률 담합 의혹",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1291229.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1174,7 +1174,7 @@
    "source": "한겨레",
    "title": "고객 장바구니 대신 든 AI 비서…네이버·쿠팡 “출입 사절” 이커머스 “환영합니다”",
    "link": "https://www.hani.co.kr/arti/economy/consumer/1291238.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1182,7 +1182,7 @@
    "source": "한겨레",
    "title": "포스코그룹, 이웃사랑 성금 100억 기탁…누적 2220억",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1291239.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1190,7 +1190,7 @@
    "source": "한겨레",
    "title": "철도노조 파업 D-1…협상결렬 땐 수도권 전철 운행률 75.4%",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1291242.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1198,7 +1198,7 @@
    "source": "한겨레",
    "title": "[단독] 대한항공·아시아나, ‘기내식 대란’ 이어 예약·발권·탑승수속 ‘먹통’",
    "link": "https://www.hani.co.kr/arti/economy/marketing/1291246.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1206,7 +1206,7 @@
    "source": "한겨레",
    "title": "‘주가 누르기 이제 끝?’…저PBR·지주사 이틀간 최대 20% 상승",
    "link": "https://www.hani.co.kr/arti/economy/finance/1291270.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1214,7 +1214,7 @@
    "source": "한겨레",
    "title": "스타벅스 노조, 정용진 향해 “야구선수에 308억 투자…노동자엔 참담함 안겨”",
    "link": "https://www.hani.co.kr/arti/economy/economy_general/1291274.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1222,7 +1222,7 @@
    "source": "한겨레",
    "title": "삼성전자, 데이터센터 냉각 시장 ‘빠른 진입’…모덱서스 19조에 인수",
    "link": "https://www.hani.co.kr/arti/economy/marketing/1291280.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
   },
   {
@@ -1230,8 +1230,296 @@
    "source": "한겨레",
    "title": "엘지 계열사가 쓰는 ‘유클라우드’…모인 만큼 커지는 해킹 위험",
    "link": "https://www.hani.co.kr/arti/economy/it/1291301.html",
-   "published": "2026-12-10T05:51+09:00",
+   "published": "2026-12-10T06:10+09:00",
    "description": ""
+  },
+  {
+   "category": "politics",
+   "source": "SBS",
+   "title": "'조희대 탄핵안' 오늘 표결…가결 땐 헌정 초유",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885869&plink=RSSLINK&cooper=RSSREADER",
+   "published": "2026-12-10T06:10+09:00",
+   "description": "민주당이 오늘 오후 조희대 대법원장에 대한 탄핵소추안 표결을 추진합니다. 가결되면 헌정 사상 처음으로 대법원장이 탄핵 심판을 받게 됩니다. 국민의힘은 명백한 사법부 탄압이라면서 오늘 표결 시점 즈음에 맞춰 규탄 대회를 열기로 했습니다.정 연 기자입니다."
+  },
+  {
+   "category": "world",
+   "source": "동아일보",
+   "title": "워시 “트럼프와 관계 매우 좋다”…금리 인하 압박 이메일엔 “못 받아”",
+   "link": "https://www.donga.com/news/Inter/article/all/20261210/135173685/1",
+   "published": "2026-12-10T06:08+09:00",
+   "description": "케빈 워시 미국 연방준비제도(Fed·연준) 의장이 도널드 트럼프 대통령의 거듭된 금리 인하 압박에도 대통령과 좋은 관계를 유지하고 있다고 밝혔다. 트럼프 대통령이 최근 연준 이사들에게 비공개로 금리 인하를 요구한 것에 대해서도 큰 의미를 부여하지 않으면서 통화정책의 독립성을 강조했다. 9일(현지 시간) 뉴욕타임스(NYT)와 월스트리트저널(WSJ) 등에 따르면 워시 의장은 이날 연방공개시장위원회(FOMC) 정례회의 이후 열린 기자회견에서 트럼프 대통령이 최근 연준 이사들에게 금리 인하를 요구하는 이메일을 보낸 것과 관련해 “실망할 수"
+  },
+  {
+   "category": "world",
+   "source": "SBS",
+   "title": "미 연준 금리 인상…두 차례 추가 인상 시사",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885868&plink=RSSLINK&cooper=RSSREADER",
+   "published": "2026-12-10T06:07+09:00",
+   "description": "미국 중앙은행 연준이 만장일치로 기준금리를 0.25%p 올렸고, 내년 말까지 이렇게 2번 정도 더 올릴 거라고 전망했습니다. 내년에도 기준금리를…"
+  },
+  {
+   "category": "society",
+   "source": "연합뉴스",
+   "title": "'피터팬 아빠'가 남긴 숙제…발달장애인 긴급돌봄 예산 20%↑",
+   "link": "https://www.yna.co.kr/view/AKR20261209157800530",
+   "published": "2026-12-10T06:05+09:00",
+   "description": "(서울=연합뉴스) 성서호 기자 = '피터팬 아빠' 고(故) 전경철 작가의 사연을 계기로 정부가 발달장애인 돌봄 국가책임제를 추진하는 가운데 내년..."
+  },
+  {
+   "category": "society",
+   "source": "SBS",
+   "title": "[모닝와이드] 오늘의 주요뉴스",
+   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885867&plink=RSSLINK&cooper=RSSREADER",
+   "published": "2026-12-10T06:05+09:00",
+   "description": "1. 미 기준금리 0.25%p 인상...\"내년 두 차례 추가 인상\"미국 중앙은행, 연준이 3달 만에 기준금리를 0.25%p 올렸습니다."
+  },
+  {
+   "category": "tech",
+   "source": "연합뉴스",
+   "title": "데이터센터 냉각시장 2.6배로…삼성은 M&A·LG는 자체기술",
+   "link": "https://www.yna.co.kr/view/AKR20261209161800003",
+   "published": "2026-12-10T06:05+09:00",
+   "description": "(서울=연합뉴스) 송정은 기자 = 인공지능(AI) 데이터센터 증가에 따라 관련 냉난방공조(HVAC) 시장도 급성장하고 있다."
+  },
+  {
+   "category": "society",
+   "source": "연합뉴스",
+   "title": "AI로 감염병 전파경로 분석 5시간→30분…내년 'AI 방역관' 가동",
+   "link": "https://www.yna.co.kr/view/AKR20261208142900530",
+   "published": "2026-12-10T06:03+09:00",
+   "description": "(청주=연합뉴스) 김잔디 기자 = 방역통합정보시스템 내 '확진자 N차 네트워크 그래프' 화면. 백일해 유행 상황의 지표 환자 A씨에서 1차 접촉..."
+  },
+  {
+   "category": "society",
+   "source": "연합뉴스",
+   "title": "대구 곳곳서 해넘이·해맞이 행사…연말연시 볼거리 풍성",
+   "link": "https://www.yna.co.kr/view/AKR20261209145100053",
+   "published": "2026-12-10T06:01+09:00",
+   "description": "(대구=연합뉴스) 황수빈 기자 = 대구 곳곳에서 2026년 한 해를 마무리하고 정미년(丁未年) 새해를 맞이하는 해넘이·해맞이 행사가 다채롭게 펼..."
+  },
+  {
+   "category": "society",
+   "source": "연합뉴스",
+   "title": "교육부, 수능 부정행위 심의 90일까지 연장 추진…\"수법 지능화\"",
+   "link": "https://www.yna.co.kr/view/AKR20261209140600530",
+   "published": "2026-12-10T06:01+09:00",
+   "description": "(서울=연합뉴스) 황윤기 기자 = 교육부가 인공지능(AI) 기술을 활용한 지능적 부정행위에 대응하기 위해 대학수학능력시험(수능) 부정행위 심의 ..."
+  },
+  {
+   "category": "society",
+   "source": "연합뉴스",
+   "title": "'개식용 종식법' 내년 2월 본격 시행…전업지원 예산 8배 확대",
+   "link": "https://www.yna.co.kr/view/AKR20261209130700017",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "(서울=연합뉴스) 최현석 기자 = 내년 2월 개 식용을 전면 금지하는 '개식용종식법'의 본격 시행을 앞두고 정부가 잔여 업소의 전업 지원을 위한..."
+  },
+  {
+   "category": "society",
+   "source": "연합뉴스",
+   "title": "성평등부, 유럽의회 성평등위와 디지털성범죄 대응 논의",
+   "link": "https://www.yna.co.kr/view/AKR20261209141300530",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "(서울=연합뉴스) 송진원 기자 = 성평등가족부는 10일 오후 유럽의회 여성인권·성평등위원회 및 한반도관계위원회 위원들과 온라인 정책간담회를 개최..."
+  },
+  {
+   "category": "society",
+   "source": "연합뉴스",
+   "title": "희귀질환 의료비지원 76종 추가…부양의무자 기준 2029년까지 폐지",
+   "link": "https://www.yna.co.kr/view/AKR20261209147700530",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "(서울=연합뉴스) 김영신 기자 = 희귀질환자 의료비 지원 대상 선정에 적용되는 부양의무자의 소득·재산 기준이 내년부터 단계적으로 폐지돼 2029..."
+  },
+  {
+   "category": "society",
+   "source": "연합뉴스",
+   "title": "서울교육청, 11일 '학교체육 포럼' 개최…'1학생 1스포츠' 추진",
+   "link": "https://www.yna.co.kr/view/AKR20261209156000530",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "(서울=연합뉴스) 황윤기 기자 = 서울시교육청은 11일 오후 3시 청사 대강당에서 '2026 서울 학교체육 포럼'을 열고 정책 방향을 논의한다고..."
+  },
+  {
+   "category": "society",
+   "source": "연합뉴스",
+   "title": "연 날리고 요트 타고…한강 겨울 페스티벌 19일 개막",
+   "link": "https://www.yna.co.kr/view/AKR20261209163900004",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "(서울=연합뉴스) 유한주 기자 = 올겨울 한강에서는 전통 단청 문양으로 꾸민 대형 돔 쉼터와 새해맞이 연날리기, 요트 등 다채로운 즐길 거리를 ..."
+  },
+  {
+   "category": "society",
+   "source": "연합뉴스",
+   "title": "서울시, 직원 업무 돕고자 '데이터·AI 실무 길라잡이' 발간",
+   "link": "https://www.yna.co.kr/view/AKR20261209164800004",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "(서울=연합뉴스) 김준태 기자 = 서울시는 직원들의 데이터 분석 업무를 돕기 위해 '서울시 데이터·인공지능(AI) 실무 길라잡이'를 발간했다고 ..."
+  },
+  {
+   "category": "society",
+   "source": "연합뉴스",
+   "title": "서울시, 한복·한우·K뷰티로 프리미엄 관광시장 공략",
+   "link": "https://www.yna.co.kr/view/AKR20261209166500004",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "(서울=연합뉴스) 유한주 기자 = 서울시가 맞춤형 한복 체험과 한우 미식, K-뷰티 등 서울 특화 관광 콘텐츠를 앞세워 세계 프리미엄 관광시장을..."
+  },
+  {
+   "category": "society",
+   "source": "연합뉴스",
+   "title": "[게시판] 서울역사편찬원, 남대문시장 구술자료집 발간",
+   "link": "https://www.yna.co.kr/view/AKR20261209168800004",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "▲ 서울역사편찬원은 1950∼1980년대 남대문시장에서 활동한 7명의 이야기를 담은 서울역사구술자료집 제22권 '새벽을 여는 남대문시장 상인들'..."
+  },
+  {
+   "category": "economy",
+   "source": "연합뉴스",
+   "title": "서울시, 소규모 공사까지 '공사손해보험' 확대",
+   "link": "https://www.yna.co.kr/view/AKR20261209167500004",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "(서울=연합뉴스) 김준태 기자 = 서울시는 신규 발주하는 공공 건설공사부터 공사손해보험 의무가입 대상을 중·소규모 건설공사까지 확대한다고 10일..."
+  },
+  {
+   "category": "tech",
+   "source": "연합뉴스",
+   "title": "중기부, 규제자유특구 사업화 성과 공유…제도개선 방안 논의",
+   "link": "https://www.yna.co.kr/view/AKR20261209168700030",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "(서울=연합뉴스) 구정모 기자 = 중소벤처기업부는 10일 서울 앰배서더 풀만 호텔에서 '2026 규제자유특구 워크숍'을 열고 특구 운영과 사업화..."
+  },
+  {
+   "category": "society",
+   "source": "연합뉴스",
+   "title": "경찰 스토킹신고 홍보영상, '대한민국 디지털 광고대상' 우수상",
+   "link": "https://www.yna.co.kr/view/AKR20261209167700004",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "(서울=연합뉴스) 한지은 기자 = 경찰청은 스토킹 신고 홍보영상 '신고는, 함께하는 시작입니다'가 '2026 대한민국 디지털 광고 대상' 특별부..."
+  },
+  {
+   "category": "society",
+   "source": "경향신문",
+   "title": "‘처방약 오남용 혐의 입건’ 남경필 아들, 회복 중 공개활동 적절했나",
+   "link": "https://www.khan.co.kr/article/202612100600061/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "2017년 9월18일 남경필 당시 경기도지사의 장남이 서울지방경찰청 광역수사대 마약수사계에서 필로폰 투약 혐의로 조사를 받은 뒤 나오고 있다. 연합뉴스전 연인을 폭행하고 스토킹한 혐의로 지난달 말 구속된 남경필 전 경기도지사의 아들 남모씨가 향정신성의약품을 오남용한 혐의로 다시 경찰 수사를 받게 됐다. 마약 투약으로 복역하다 지난해 10월 출소한 지 불과 ···"
+  },
+  {
+   "category": "politics",
+   "source": "연합뉴스",
+   "title": "전작권 전환후 '병렬형 절충안'?…한미 軍당국 본격 논의 수순",
+   "link": "https://www.yna.co.kr/view/AKR20261209154200504",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "(서울=연합뉴스) 김효정 전명훈 홍규빈 기자 = 전시작전통제권(전작권) 전환 이후 지휘구조 개편 방안을 두고 한미 군 당국이 조만간 본격적인 논..."
+  },
+  {
+   "category": "society",
+   "source": "경향신문",
+   "title": "‘조희대 탄핵’ 통과되면 직무정지…내란 재판 지연·사법행정 혼란 가능성",
+   "link": "https://www.khan.co.kr/article/202612100600051/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "조희대 대법원장이 지난 8일 서울 서초구 대법원에서 열린 부당해고 구제 재심판정 취소 소송 상고심 관련 전원합의체 공개변론에 참석하고 있다. 강윤중 선임기자조희대 대법원장 탄핵소추안이 국회를 통과하면 조 대법원장의 직무는 즉시 정지된다. 대법원장 권한대행 체제가 되면 대법원의 핵심 기능인 전원합의체 심리가 지연될 수 있고, 내년 상반기에 있는 법관 정기 인···"
+  },
+  {
+   "category": "society",
+   "source": "경향신문",
+   "title": "촉법소년 연령 하향, 가석방 없는 무기형 추진···‘엄벌주의’로 지지율 올리나",
+   "link": "https://www.khan.co.kr/article/202612100600041/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "정부가 ‘초안전사회’를 실현하기 위해 이른바 촉법소년으로 불리는 형사미성년자 기준을 기존 14세에서 13세로 1년 낮추고 가석방 없는 무기형을 도입하는 형법 개정을 추진한다. 이용철 법무부 장관이 9일 정부과천청사에서 관련 브리핑을 하고 있다. 연합뉴스법무부가 형사미성년자(촉법소년) 기준 연령을 현행 만 14세 미만에서 13세 미만으로 낮추고, ‘가석방 없···"
+  },
+  {
+   "category": "tech",
+   "source": "연합뉴스",
+   "title": "공공기관이 반도체 '퍼스트 펭귄'으로…공공구매 활성화",
+   "link": "https://www.yna.co.kr/view/AKR20261209168900003",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "(세종=연합뉴스) 김동호 기자 = 산업통상부는 10일 재정경제부, 과학기술정보통신부, 조달청 등과 함께 한국무역보험공사에서 공공기관 CIO-팹리..."
+  },
+  {
+   "category": "society",
+   "source": "경향신문",
+   "title": "“몰랐던 세계 들여다보는 기분”···이삭토스트 알바 영상 1800만뷰, 시민들 왜 열광하나",
+   "link": "https://www.khan.co.kr/article/202612100600031/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "유튜브 ‘이순채’ 갈무리‘이삭토스트 1인칭 알바생 시점’ 영상이 유튜브 조회수 1800만회를 넘기며 화제몰이를 이어가고 있다. 국내에서도 ‘임플로이언서’(직원+인플루언서)가 등장하는 콘텐츠가 소비자들의 공감을 얻으며 확산되는 추세다.지난달 25일 자신을 “이삭토스트 4년 차 아르바이트생”이라고 소개한 A씨가 대량의 현장 주문을 받고도 능숙하게 일을 처리하는···"
+  },
+  {
+   "category": "economy",
+   "source": "연합뉴스",
+   "title": "외부감사인 선임 기한 놓치면 지정 대상…금감원 안내",
+   "link": "https://www.yna.co.kr/view/AKR20261209163500002",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "(서울=연합뉴스) 강류나 기자 = 금융감독원이 연말 결산을 앞둔 기업들에 자산 규모와 상장 여부 등에 따라 외부감사인 선임 기한과 절차가 다른 ..."
+  },
+  {
+   "category": "society",
+   "source": "경향신문",
+   "title": "“K-베트남 밸리, 외국인 특혜 아닌 봉화 주민 모두를 위한 것”",
+   "link": "https://www.khan.co.kr/article/202612100600021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "경북 봉화군, 3476억원 투입해 문화·교육 공간 조성 “다문화 사회 출발점”13세기 망명 왕자 ‘화산이씨’ 시조후손 봉화에 정착 충효당 기려이시창 화산이씨 사무국장이 지난 8일 경북 봉화군 봉성면 창평리 충효당에서 화산이씨와 충효당의 역사를 설명하고 있다. 김현수 기자경북 봉화군이 추진하는 ‘K-베트남 밸리’ 조성사업이 재정 부담과 외국인 특례 논란에 휩···"
+  },
+  {
+   "category": "tech",
+   "source": "연합뉴스",
+   "title": "롯데슈퍼, 배민에도 입점…전국 150여개 점포서 퀵커머스",
+   "link": "https://www.yna.co.kr/view/AKR20261209144500030",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "(서울=연합뉴스) 조민정 기자 = 롯데슈퍼는 배달의민족(배민)에 입점해 전국 150여개 점포에서 퀵커머스 서비스를 시작했다고 10일 밝혔다."
+  },
+  {
+   "category": "economy",
+   "source": "연합뉴스",
+   "title": "보험사 지급여력비율 2분기 연속 하락…생·손보 동반 하락",
+   "link": "https://www.yna.co.kr/view/AKR20261209165700002",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "(서울=연합뉴스) 강류나 기자 = 올해 3분기 주가 하락 등의 영향으로 생명보험사와 손해보험사의 지급여력비율(K-ICS)이 동반 하락했다."
+  },
+  {
+   "category": "tech",
+   "source": "연합뉴스",
+   "title": "롯데百, 오프프라이스 '마크오프' 출범…경기 의왕에 첫 매장",
+   "link": "https://www.yna.co.kr/view/AKR20261209152400030",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "(서울=연합뉴스) 박예나 기자 = 롯데백화점은 신규 오프프라이스(Off-Price) 브랜드 '마크오프'를 선보이고 11일 롯데프리미엄아울렛 의왕..."
+  },
+  {
+   "category": "world",
+   "source": "경향신문",
+   "title": "청진기·의학 교과서 들고 미얀마 탈출, 37년 난민들의 의료 버팀목된 마웅 박사에 ‘유엔 난민상’",
+   "link": "https://www.khan.co.kr/article/202612100600001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "‘미얀마의 마더 테레사’로 불려국경지 태국 매솟에 진료소 세워유엔난민기구 “생명줄과 같은 존재”마웅 “강한 의지 갖은 젊은 세대들 공동체에 기여할 수 있단 희망 줘”2022년엔 광주인권상 수상도태국 매솟에서 매따오 병원을 운영하는 신시아 마웅 박사. 경향신문 자료사진청진기를 들고 미얀마를 탈출해 37년 간 난민들에게 의술을 펴 온 신시아 마웅 박사(67)가···"
+  },
+  {
+   "category": "tech",
+   "source": "연합뉴스",
+   "title": "신세계百 \"하우스오브신세계 청담, 개점 1년 만에 150만명 방문\"",
+   "link": "https://www.yna.co.kr/view/AKR20261209156700030",
+   "published": "2026-12-10T06:00+09:00",
+   "description": "(서울=연합뉴스) 조민정 기자 = 신세계백화점은 지난해 12월 문을 연 '하우스오브신세계 청담'이 개점 1년 만에 방문객 150만명을 기록했다고..."
+  },
+  {
+   "category": "economy",
+   "source": "연합뉴스",
+   "title": "중국 올해 자동차 수출 첫 1천만대 돌파…2천억달러 눈앞",
+   "link": "https://www.yna.co.kr/view/AKR20261209168000003",
+   "published": "2026-12-10T05:55+09:00",
+   "description": "(서울=연합뉴스) 김윤구 기자 = 중국의 자동차 수출량이 폭발적으로 늘면서 사상 처음으로 연간 1천만대를 돌파했다."
+  },
+  {
+   "category": "society",
+   "source": "연합뉴스",
+   "title": "제주, 흐리고 가끔 비…낮기온 13∼16도",
+   "link": "https://www.yna.co.kr/view/AKR20261210015100056",
+   "published": "2026-12-10T05:54+09:00",
+   "description": "(제주=연합뉴스) 고성식 기자 = 10일 제주지역은 흐리고 밤까지 가끔 비가 내리는 곳이 있겠다."
+  },
+  {
+   "category": "society",
+   "source": "연합뉴스",
+   "title": "부산·울산·경남, 흐리고 5~10㎜ 비…강풍·너울 주의",
+   "link": "https://www.yna.co.kr/view/AKR20261210015000051",
+   "published": "2026-12-10T05:51+09:00",
+   "description": "(부산=연합뉴스) 손형주 기자 = 목요일인 10일 부산·울산·경남은 흐리고 가끔 비가 오겠다."
   },
   {
    "category": "world",
@@ -1364,7 +1652,7 @@
   {
    "category": "world",
    "source": "한국경제",
-   "title": "[속보] 케빈 워시 \"AI의 금융시장 교란에 적극 대응\"",
+   "title": "케빈 워시 \"AI의 금융시장 교란에 적극 대응\"",
    "link": "https://www.hankyung.com/article/202612100472i",
    "published": "2026-12-10T04:43+09:00",
    "description": ""
@@ -1380,7 +1668,7 @@
   {
    "category": "world",
    "source": "경향신문",
-   "title": "연준, 기준금리 0.25%포인트 인상···내년 두 차례 추가인상 예고",
+   "title": "미 연준, 금리 0.25%P 인상···내년 두 차례 추가인상 예고",
    "link": "https://www.khan.co.kr/article/202612100443001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world",
    "published": "2026-12-10T04:43+09:00",
    "description": "AP연합뉴스미국 연방준비제도(Fed·연준)가 인플레이션 확산 우려에 3개월만에 다시 기준금리를 0.25%포인트 인상했다. 연준은 내년 두 차례의 추가 금리 인상을 예고하는 등 한층 강화된 통화긴축 기조를 내비쳤다.연준은 9일(현지시간) 기준금리를 기존 3.75~4.00%에서 4.00~4.25%로 0.25%%포인트 인상했다. 지난 9월 3년 2개월만에 전격적···"
@@ -1932,7 +2220,7 @@
   {
    "category": "world",
    "source": "동아일보",
-   "title": "美연준, 만장일치로 금리 0.25%p 인상… 내년 2차례 추가 인상 시사",
+   "title": "美연준, 만장일치로 금리 0.25%p 인상…내년 2차례 추가 인상 시사",
    "link": "https://www.donga.com/news/Inter/article/all/20261210/135173664/1",
    "published": "2026-12-10T04:24+09:00",
    "description": "미 연방준비제도(Fed·연준)가 9일(현지 시간) 기준금리를 0.25%포인트 인상해 연 4.00~4.25%로 결정했다. 앞서 9월 3년 2개월 만에 금리를 인상하며 통화 긴축으로 방향을 전환한 지 3개월 만에 추가 인상을 단행한 것이다. 이에 더해 내년 말 기준금리 전망치를 기존 4.1%에서 4.6%로 대폭 상향 조정하며 추가 금리 인상 가능성도 강하게 시사했다.연준은 이날 8~9일 이틀간 열린 연방공개시장위원회(FOMC) 정례회의를 마친 뒤 발표한 성명에서 기준금리를 0.25%포인트 인상한다고 밝혔다. 이번 결정은 투표권을 가진 "
@@ -4579,14 +4867,6 @@
   },
   {
    "category": "society",
-   "source": "SBS",
-   "title": "[속보] 서울고법, 14일 오후 3시 전체판사회의",
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885541&plink=RSSLINK&cooper=RSSREADER",
-   "published": "2026-12-09T18:13+09:00",
-   "description": "서울고법, 14일 오후 3시 전체판사회의"
-  },
-  {
-   "category": "society",
    "source": "한국경제",
    "title": "[포토] 설경이 절경",
    "link": "https://www.hankyung.com/article/2026120901181",
@@ -7162,14 +7442,6 @@
    "description": "(서울=연합뉴스) 곽윤아 기자 = 삼성전자[005930]와 SK하이닉스[000660]가 9일 동반 하락했다."
   },
   {
-   "category": "society",
-   "source": "연합뉴스",
-   "title": "[영상] 김건학 \"파면 결정에 화 치밀어 범행\"…구속적부심 기각",
-   "link": "https://www.yna.co.kr/view/AKR20261209138600704",
-   "published": "2026-12-09T16:09+09:00",
-   "description": "(서울=연합뉴스) 세종시 한 중학교에서 교직원에게 흉기를 휘둘러 1명을 숨지게 한 혐의를 받는 김건학(35)이 구속 적법성을 다시 판단해 달라고..."
-  },
-  {
    "category": "world",
    "source": "경향신문",
    "title": "토핑 빼고, 장식 빼고, 가격은 쏙~…크림만 바른 케이크 뜨는 일본",
@@ -7218,14 +7490,6 @@
    "description": "(천안=연합뉴스) 유의주 기자 = 충남 천안시 서북구 직산읍 군서리 일대에 반도체 후공정 소재·부품·장비 특화단지 거점인 '군서일반산업단지' 조..."
   },
   {
-   "category": "society",
-   "source": "연합뉴스",
-   "title": "[대전소식] 시·교육청·경찰, 세종 흉기살인 사건 계기 학교 안전 점검",
-   "link": "https://www.yna.co.kr/view/AKR20261209142600063",
-   "published": "2026-12-09T16:06+09:00",
-   "description": "(대전=연합뉴스) 대전시와 대전시교육청, 대전경찰청은 세종시 중학교 흉기 살인 사건을 계기로 9일 대전 둔산초등학교에서 학교 안전 합동점검과 간..."
-  },
-  {
    "category": "world",
    "source": "SBS",
    "title": "중국·러시아·몽골, 베이징에서 안보회담…'외부 간섭 배제' 강조",
@@ -7258,14 +7522,6 @@
    "description": "(서울=연합뉴스) 유현민 기자 = 중국 온라인 쇼핑 플랫폼 알리익스프레스와 커피 프랜차이즈 컴포즈커피가 이용자 이익을 침해한 전기통신사업법 위반..."
   },
   {
-   "category": "society",
-   "source": "연합뉴스",
-   "title": "기상청 \"여수 거문도 남동쪽 바다서 규모 2.4 지진\"",
-   "link": "https://www.yna.co.kr/view/AKR20261209141100530",
-   "published": "2026-12-09T16:04+09:00",
-   "description": "(서울=연합뉴스) 9일 오후 3시 51분 30초 전남광주 여수시 거문도 남동쪽 94km 해역에서 규모 2.4의 지진이 발생했다고 기상청이 밝혔다..."
-  },
-  {
    "category": "politics",
    "source": "SBS",
    "title": "대법원장 탄핵안, 국회 본회의 보고…범여권, 이르면 내일 표결 처리",
@@ -7274,7 +7530,7 @@
    "description": "▲ 국민의힘 의원들이 9일 국회에서 열린 본회의에서 탄핵 중단을 외치며 손팻말을 들고 있다. 사진 아래는 퇴장하는 여당 의원들조희대 …"
   },
   {
-   "category": "society",
+   "category": "politics",
    "source": "연합뉴스",
    "title": "한준호, 싱가포르 비하 발언 사과 서한…\"명백한 제 잘못\"",
    "link": "https://www.yna.co.kr/view/AKR20261209138300530",
@@ -7282,7 +7538,7 @@
    "description": "(서울=연합뉴스) 홍준석 기자 = 한준호 행정안전부 장관 후보자가 과거 싱가포르와 그 국민을 비하한 발언에 대해 주한싱가포르대사에게 사과서한을 ..."
   },
   {
-   "category": "society",
+   "category": "tech",
    "source": "연합뉴스",
    "title": "울주군청년센터 활동공유회…음악공연에 크리에이터 '쏘이' 특강",
    "link": "https://www.yna.co.kr/view/AKR20261209129200057",
@@ -7306,15 +7562,7 @@
    "description": ""
   },
   {
-   "category": "world",
-   "source": "SBS",
-   "title": "일본, '신군국주의' 비판한 중국·러시아에 반박…\"전수방위 원칙 불변\"",
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885241&plink=RSSLINK&cooper=RSSREADER",
-   "published": "2026-12-09T16:02+09:00",
-   "description": "▲ 일본 정부 대변인 기하라 관방장관일본 정부가 오늘 '일본의 군국주의 부활'을 견제하겠다는 중국과 러시아에 대해 &#…"
-  },
-  {
-   "category": "society",
+   "category": "tech",
    "source": "연합뉴스",
    "title": "NHN페이코 해킹에 탈퇴 회원 개인정보도 유출 확인",
    "link": "https://www.yna.co.kr/view/AKR20261209140500017",
@@ -7328,14 +7576,6 @@
    "link": "https://www.yna.co.kr/view/AKR20261209141700054",
    "published": "2026-12-09T16:00+09:00",
    "description": "(해남=연합뉴스) 조근영 기자 = 전남광주통합특별시 해남군이 온라인상에서 확산 중인 해남 절임배추 관련 허위·왜곡 유튜브 영상에 대한 공식 삭제..."
-  },
-  {
-   "category": "society",
-   "source": "연합뉴스",
-   "title": "농어촌기본소득으로 인구유입 효과 …전북 4개 군에 총 7천836명",
-   "link": "https://www.yna.co.kr/view/AKR20261209127400055",
-   "published": "2026-12-09T16:00+09:00",
-   "description": "(전주=연합뉴스) 백도인 기자 = '농어촌 기본소득 시범사업'이 인구 유입과 상권 활성화에 큰 효과를 내는 것으로 분석됐다."
   },
   {
    "category": "economy",
@@ -7362,7 +7602,7 @@
    "description": "(서울=연합뉴스) 노효동 기자 = 도널드 트럼프 미국 대통령이 오는 12일(현지시간) 자신의 사유지이자 사교클럽이 있는 플로리다주로 떠나 23일..."
   },
   {
-   "category": "society",
+   "category": "tech",
    "source": "연합뉴스",
    "title": "\"꾸준한 나눔 고맙습니다\"…울주 착한기업·가게 57곳 감사 방문",
    "link": "https://www.yna.co.kr/view/AKR20261209129000057",
@@ -7376,14 +7616,6 @@
    "link": "https://www.khan.co.kr/article/202612091558001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
    "published": "2026-12-09T15:58+09:00",
    "description": "부산시가 9일 먼구름 한형석 선생 유족으로부터 기증 받은 광복군가집 제1집. 부산시 제공먼구름 한유 한형석 선생의 생전 모습. 부산시 제공부산 출신 독립운동가 ‘먼구름’ 한유(韓悠) 한형석(1910~1996) 선생의 항일투쟁과 광복 이후 예술 활동을 담은 유물이 고향 부산의 품에 안겼다.부산시는 지난달 27일 한형석 선생 유족으로부···"
-  },
-  {
-   "category": "society",
-   "source": "연합뉴스",
-   "title": "경기민예총 \"문화예술예산 삭감은 인권침해\"…인권위 진정 추진",
-   "link": "https://www.yna.co.kr/view/AKR20261209139600061",
-   "published": "2026-12-09T15:57+09:00",
-   "description": "(수원=연합뉴스) 최찬흥 기자 = 경기민예총은 9일 경기도와 도의회가 문화예술 사업과 예산을 일방적으로 축소·폐지했다며 국가인권위원회에 진정서를..."
   },
   {
    "category": "tech",
@@ -7410,7 +7642,7 @@
    "description": "(서울=연합뉴스) 조현영 기자 = 식품의약품안전처가 먹는 임신중지약 '미프지미소'를 허가하면서 국내 수입·판매 업체인 현대약품[004310] 주..."
   },
   {
-   "category": "society",
+   "category": "tech",
    "source": "연합뉴스",
    "title": "울산시, 철도노조 10일 총파업 예고에 비상 대책 추진",
    "link": "https://www.yna.co.kr/view/AKR20261209133300057",
@@ -7450,23 +7682,7 @@
    "description": "(서울=연합뉴스) 최주성 기자 = 이재명 대통령이 출연하는 유튜브 프로그램 '대통령의 Y' 2회가 오는 10일 방영된다고 청와대가 9일 밝혔다."
   },
   {
-   "category": "society",
-   "source": "연합뉴스",
-   "title": "[여행소식] 일본항공, 목포 공생원 합창단 도쿄 초청…62년 인연 이어가",
-   "link": "https://www.yna.co.kr/view/AKR20261209137100805",
-   "published": "2026-12-09T15:52+09:00",
-   "description": "(서울=연합뉴스) 성연재 기자 = 일본항공(JAL)은 전남 목포 공생복지재단 소속 수선화 합창단 33명을 일본 도쿄 오타구에 있는 'JAL 스카..."
-  },
-  {
-   "category": "society",
-   "source": "연합뉴스",
-   "title": "윤철남 경북도의원 \"농어민수당 군비 100% 부담 전가 철회하라\"",
-   "link": "https://www.yna.co.kr/view/AKR20261209136200053",
-   "published": "2026-12-09T15:52+09:00",
-   "description": "(안동=연합뉴스) 이승형 기자 = 윤철남 경북도의원은 9일 제367회 도의회 제2차 정례회 5분 자유발언에서 경북도가 농어민수당 예산을 기초자치..."
-  },
-  {
-   "category": "society",
+   "category": "tech",
    "source": "연합뉴스",
    "title": "울주군 가축방역 효율 향상 공수의 간담회…내년 인력 추가 위촉",
    "link": "https://www.yna.co.kr/view/AKR20261209128900057",
@@ -7490,7 +7706,7 @@
    "description": "8일(현지시간) 독일 작센안할트주의 마그데부르크에서 열린 ‘불빛은 켜고, 혐오는 끄자’ 시위 중 한 시위대가 각각 ‘극우 사람들 대신 인권을’(왼쪽)과 ‘칙칙한 똥 갈색 대신 알록달록한 무지갯빛을’(오른쪽)이라고 적힌 피켓을 들고 있다. 로이터연합뉴스독일 동부 작센안할트주에서 극우 성향의 독일대안당(AfD) 소속 주총리가 선출되면서 이주민들과 소수자들에게 ···"
   },
   {
-   "category": "society",
+   "category": "tech",
    "source": "연합뉴스",
    "title": "SOOP 해킹에 668명 개인정보 유출…연동용 토큰 무효화(종합)",
    "link": "https://www.yna.co.kr/view/AKR20261209109051017",
@@ -7512,14 +7728,6 @@
    "link": "https://www.hankyung.com/article/2026120984301",
    "published": "2026-12-09T15:49+09:00",
    "description": ""
-  },
-  {
-   "category": "society",
-   "source": "연합뉴스",
-   "title": "닷새째 이어지는 '겨울 장마'…대구·경북 7곳 강수기록 새로 써",
-   "link": "https://www.yna.co.kr/view/AKR20261209134900053",
-   "published": "2026-12-09T15:49+09:00",
-   "description": "(대구=연합뉴스) 박세진 기자 = 겨울철로는 이례적으로 많은 비가 닷새째 이어지면서 대구·경북 곳곳에서 '12월 연속 강수일' 역대 최장 기록이..."
   },
   {
    "category": "society",
@@ -8218,14 +8426,6 @@
    "description": "("
   },
   {
-   "category": "tech",
-   "source": "연합뉴스",
-   "title": "밭은 파종 못하고, 바다는 양식장 불안…농어민 걱정 태산",
-   "link": "https://www.yna.co.kr/view/AKR20261209117400054",
-   "published": "2026-12-09T15:01+09:00",
-   "description": "(전남광주=연합뉴스) 장덕종 기자 = 전남광주 지역에 잦은 비가 이어지고 이상 고온까지 겹치면서 농수산업 피해 우려가 커지고 있다."
-  },
-  {
    "category": "world",
    "source": "경향신문",
    "title": "중국계 이민자 폭행 사망 사건에 떠는 아시아인들···“‘제 2의 재키 량’될 수도”",
@@ -8234,28 +8434,12 @@
    "description": "8일(현지시간) 미국 뉴욕시 브루클린 지하철역에 10대들에게 폭행당해 숨진 중국계 이민자 지에 차이 량을 추모하는 꽃이 놓여있다. AFP연합뉴스미국 뉴욕 지하철에서 중국계 남성이 10대들에게 폭행당해 숨진 사건 이후 아시아계 미국인 사이에서 증오 범죄에 대한 우려가 커지고 있다.AP통신은 8일(현지시간) 중국계 남성 량제차이(42·영어 이름 재키 량)의 사···"
   },
   {
-   "category": "tech",
-   "source": "연합뉴스",
-   "title": "[리뷰] 클라우드 게임의 미래? '플레이스테이션 포털' 써보니",
-   "link": "https://www.yna.co.kr/view/AKR20261208169700017",
-   "published": "2026-12-09T15:00+09:00",
-   "description": "(서울=연합뉴스) 김주환 기자 = 물리 저장 매체를 과감히 포기하고 디지털·클라우드 게임 생태계에 힘을 주는 소니 인터랙티브 엔터테인먼트(SIE..."
-  },
-  {
    "category": "economy",
    "source": "연합뉴스",
    "title": "코트라·KIEP, 2027 미·중·EU 통상장벽 해법 설명회",
    "link": "https://www.yna.co.kr/view/AKR20261209040200003",
    "published": "2026-12-09T15:00+09:00",
    "description": "(세종=연합뉴스) 김동호 기자 = 대한무역투자진흥공사(코트라)와 대외경제정책연구원(KIEP)은 9일 '2027 글로벌 통상환경 전망과 대응전략 ..."
-  },
-  {
-   "category": "tech",
-   "source": "연합뉴스",
-   "title": "대한민국 지방시대 엑스포 내일 청주서 개막…48개 기관 참여",
-   "link": "https://www.yna.co.kr/view/AKR20261209121700530",
-   "published": "2026-12-09T15:00+09:00",
-   "description": "(서울=연합뉴스) 차민지 기자 = 대통령 직속 지방시대위원회는 충청북도, 행정안전부, 산업통상부와 공동으로 10∼12일 충북 청주 오스코에서 '..."
   },
   {
    "category": "politics",
@@ -8312,14 +8496,6 @@
    "link": "https://www.yna.co.kr/view/AKR20261209114500001",
    "published": "2026-12-09T14:58+09:00",
    "description": "(서울=연합뉴스) 박상현 이정현 이율립 기자 = 강유정 문화체육관광부 장관 후보자가 국회의원 시절을 포함해 모두 26차례 교통법규를 위반했다고 ..."
-  },
-  {
-   "category": "tech",
-   "source": "연합뉴스",
-   "title": "해경청-한국선급, '경비함 안전성 확보' 협약",
-   "link": "https://www.yna.co.kr/view/AKR20261209122100065",
-   "published": "2026-12-09T14:58+09:00",
-   "description": "(인천=연합뉴스) 강종구 기자 = 해양경찰청은 한국선급과 경비함정 안전성 확보를 위한 업무협약을 체결했다고 9일 밝혔다."
   },
   {
    "category": "politics",
@@ -8610,14 +8786,6 @@
    "description": "스타트업 iHW가 0.5W로 실시간 물체 인식 AI를 돌리는 뉴로모픽 반도체 ‘인퍼트론’을 개발했다. AA 건전지로도 구동된다."
   },
   {
-   "category": "society",
-   "source": "경향신문",
-   "title": "대리·사원 쏙 빼고 간부 인건비만 9265만원 더···‘박정희 생가 재단’ 또 예산 논란",
-   "link": "https://www.khan.co.kr/article/202612091419001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-   "published": "2026-12-09T14:19+09:00",
-   "description": "경북 구미 상모사곡동 박정희대통령역사자료관. 경향신문 자료사진박정희 전 대통령 관련 사업으로 예산 낭비 비판을 받아온 경북 구미시가 이번에는 생가 재단 간부 인건비만 당초 계획보다 9000만원 넘게 높여 잡아 논란이 일고 있다.9일 구미시에 따르면 시가 구미시의회에 제출한 ‘박정희대통령 생가 재단 출연안’에는 사무총장 1명과 본부장 2명의 연간 인건비가 총···"
-  },
-  {
    "category": "tech",
    "source": "한국경제",
    "title": "[속보] 코오롱티슈진 \"임상기관 진료과목에 따라 임상 3상 결과 차이났다\"",
@@ -8664,14 +8832,6 @@
    "link": "https://www.donga.com/news/Politics/article/all/20261209/135167911/1",
    "published": "2026-12-09T14:17+09:00",
    "description": "노태악 전 중앙선거관리위원장이 해외 기관의 초청이 없는데도 해외출장에 배우자를 동행한 것으로 나타났다. 배우자를 수행하느라 공식 행사에 참여하지 않은 직원도 행사에 참여한 것으로 두 차례 허위 출장보고서를 작성했다. 올해 6·3 지방선거에서는 선관위가 경비 기준을 제대로 제시하지 않아 투표용지 인쇄단가가 지역별로 최대 12배까지 벌어진 것으로 조사돼 투표용지 부족의 원인이 됐을 가능성이 제기된다. 9일 감사원은 중앙선관위의 물품, 용역계약과 예산집행 등 회계감사 결과를 발표했다. 헌법재판소가 선관위에 대한 직무감찰 권한을 인정하지 "
-  },
-  {
-   "category": "society",
-   "source": "경향신문",
-   "title": "한준호, ‘지인 법카·사무실 무상 사용’ 의혹으로 경찰에 고발 당해",
-   "link": "https://www.khan.co.kr/article/202612091414011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-   "published": "2026-12-09T14:14+09:00",
-   "description": "한준호 행정안전부 장관 후보자가 지난 7일 오전 서울 광화문의 인사청문회 준비 사무실에 출근하며 자신을 둘러싼 각종 논란에 대한 입장을 밝힌 뒤 사무실로 가는 승강기에 탑승해 있다. 공동취재사진한준호 행정안전부 장관 후보자가 지인 회사의 법인카드를 사용하고 사무실을 무상 사용했다는 의혹으로 경찰에 고발당했다.서울경찰청은 정치자금법 위반·업무상 배임·수뢰 등···"
   },
   {
    "category": "economy",
@@ -8760,14 +8920,6 @@
    "link": "https://www.yna.co.kr/view/AKR20261209108100051",
    "published": "2026-12-09T14:02+09:00",
    "description": "(부산=연합뉴스) ▲ 동서대, 주헝가리한국문화원과 문화예술 협력 = 동서대학교는 지난 7일 주헝가리한국문화원과 '문화예술 교류 활성화 및 교육 ..."
-  },
-  {
-   "category": "society",
-   "source": "경향신문",
-   "title": "‘취학통지’ 못 받아 학교 못 가는 외국인 없도록···전남광주 ‘모국어 안내문’",
-   "link": "https://www.khan.co.kr/article/202612091402001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-   "published": "2026-12-09T14:02+09:00",
-   "description": "11개 언어로 제작해 242명에 발송2023학년도 초등학교 예비소집일인 4일 서울 마포구 염리초등학교에 예비 초등학생과 학부모가 교실을 둘러보고 있다. 한수빈 기자국내에 거주하며 초등학교 입학 나이가 된 외국 국적 아동에게 전남광주시가 별도의 ‘취학 안내문’을 발송한다. 외국인 자녀도 초·중학교 입학이 가능하지만, 주민등록이 없어 취학통지서가 발급되지 않···"
   },
   {
    "category": "economy",
@@ -9050,14 +9202,6 @@
    "description": "(베이징=연합뉴스) 정성조 특파원 = 중국·러시아·몽골의 외교·안보 고위급 당국자가 베이징에서 회담을 열고 안보 협력을 강화하기로 했다."
   },
   {
-   "category": "society",
-   "source": "경향신문",
-   "title": "신라 금동귀걸이 나온 단양 적성고분군, 관광상품으로 새 생명",
-   "link": "https://www.khan.co.kr/article/202612091326001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-   "published": "2026-12-09T13:26+09:00",
-   "description": "충북 단양군이 성재산 적성고분군 일원을 관광상품으로 만든다. 사진은 적성고분군에서 발견된 석곽묘 모습. 단양군 제공.신라의 한강 유역 진출과 영토 확장을 입증하는 핵심 유적인 충북 단양군 성재산 ‘적성고분군’ 일원이 관광상품으로 새롭게 태어난다.단양군은 국가유산청 주관 ‘2027년 역사문화권 정비사업’ 공모에 최종 선정돼 2027~2030년 4년간 총 13···"
-  },
-  {
    "category": "tech",
    "source": "동아일보",
    "title": "“발목 또 삐었네”…그러려니 방치하면 만성된다",
@@ -9072,14 +9216,6 @@
    "link": "https://www.hankyung.com/article/202612099038i",
    "published": "2026-12-09T13:14+09:00",
    "description": ""
-  },
-  {
-   "category": "politics",
-   "source": "SBS",
-   "title": "\"투표지분류기 97.9% 성능 미달… 선관위, 검수하고도 합격 처리\"",
-   "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884800&plink=RSSLINK&cooper=RSSREADER",
-   "published": "2026-12-09T13:14+09:00",
-   "description": "▲ 6·3지방선거 당일 서울 관악구 서울대학교 체육관에 마련된 개표소에서 투표지 분류기가 가동되고 있다.지난 6월 지방선거에서 이른바…"
   },
   {
    "category": "politics",
@@ -9296,14 +9432,6 @@
    "link": "https://www.yna.co.kr/view/AKR20261209060151002",
    "published": "2026-12-09T12:05+09:00",
    "description": "(세종·서울=연합뉴스) 김수현 한주홍 기자 = 온라인 대리점에 과자류 100종 이상의 최저 판매가격을 지정하고 이를 지키도록 강제한 크라운제과가..."
-  },
-  {
-   "category": "society",
-   "source": "경향신문",
-   "title": "소방청 “부천 소방관 순직사고, 무허가 위험물 사용·불법 증축·현장 지휘부 판단 미흡”",
-   "link": "https://www.khan.co.kr/article/202612091205001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-   "published": "2026-12-09T12:05+09:00",
-   "description": "지난 10월16일 경기 부천시 오정구 한 금속 사출 인쇄공장에서 불이 나 소방 당국이 진화 작업을 벌이고 있다. 연합뉴스경기 부천 공장 화재 현장에서 발생한 소방관 순직 사고는 해당 사업장의 인화성 액체 무허가 사용과 불법 증축, 현장 지휘부의 미흡한 판단 등이 원인으로 조사됐다.소방청은 부천 오정구 도장공장 화재 당시 소방관 순직 사고와 관련해 이런 내용···"
   },
   {
    "category": "politics",
@@ -9930,22 +10058,6 @@
    "description": "(서울=연합뉴스) 장보인 기자 = 산업통상부는 9일 서울 중구 신라호텔에서 열리는 제17회 수입의날 기념식에서 유공자 포상을 수여한다고 밝혔다."
   },
   {
-   "category": "economy",
-   "source": "연합뉴스",
-   "title": "농식품부, 내년 농지매입 예산 2.4조원…대기 물량 전량 해소",
-   "link": "https://www.yna.co.kr/view/AKR20261209058400030",
-   "published": "2026-12-09T11:00+09:00",
-   "description": "(서울=연합뉴스) 한주홍 기자 = 내년 공공임대용 농지매입 예산이 역대 최대 규모인 2조3천947억원으로 확정됐다. 정부안보다 1조2천397억원..."
-  },
-  {
-   "category": "economy",
-   "source": "연합뉴스",
-   "title": "[게시판] 검역본부, 가축질병 진단능력 우수기관 3곳 선정",
-   "link": "https://www.yna.co.kr/view/AKR20261209065000030",
-   "published": "2026-12-09T11:00+09:00",
-   "description": "▲ 농림축산검역본부는 전국 가축질병 진단기관 71곳을 대상으로 진단능력 정도관리를 실시하고 우수기관 3곳을 선정해 시상했다고 9일 밝혔다. 정도..."
-  },
-  {
    "category": "politics",
    "source": "연합뉴스",
    "title": "국힘 \"한준호 비서관, 후원금 낸 뒤 채용\"…韓측 \"전액 반환\"",
@@ -9954,20 +10066,12 @@
    "description": "(서울=연합뉴스) 박수윤 이율립 기자 = 더불어민주당 소속 재선 의원인 한준호 행정안전부 장관 후보자의 현재 보좌진 한 명이 채용 직전 한 후보..."
   },
   {
-   "category": "economy",
+   "category": "politics",
    "source": "연합뉴스",
    "title": "진보당 \"조지훈 전주시장, '선동정치' 발언 사과하라\"",
    "link": "https://www.yna.co.kr/view/AKR20261209058800055",
    "published": "2026-12-09T10:57+09:00",
    "description": "(전주=연합뉴스) 김동철 기자 = 진보당 전주시지역위원회가 9일 전주시청에서 기자회견을 열고 최한별 전주시의원(진보당)의 '노인 일자리 예산 복..."
-  },
-  {
-   "category": "economy",
-   "source": "연합뉴스",
-   "title": "충남 직업계고 지원율 113.81% '인기'…AI·반도체 열풍 영향",
-   "link": "https://www.yna.co.kr/view/AKR20261209075800063",
-   "published": "2026-12-09T10:57+09:00",
-   "description": "(홍성=연합뉴스) 김준범 기자 = 학령인구 감소에도 충남지역 직업계고등학교에 지원하는 학생이 늘고 있는 것으로 나타났다."
   },
   {
    "category": "tech",
@@ -10344,14 +10448,6 @@
    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883812&plink=RSSLINK&cooper=RSSREADER",
    "published": "2026-12-09T09:17+09:00",
    "description": "수요일 친절한 경제 한지연 기자 나와 있습니다. 한 기자, 내년부터 새로운 부동산 세제가 시행이 되면 세입자 부담은 얼마나 늘지 연구 보고서가 나왔다고요? 공시가격 30억 원이 넘는 주택의 집에 새로 전세를 드는 세입자는 연 639만 원 추가 부담을 한다는 분석입니다.가뜩이나 전셋값 많이 올랐죠.서울 아파트 평균 전셋값이 9월 기준 6억 4천만 원이 넘어서 1년 새 11% 가까이 올랐고 월세는 15% 넘게 뛰었습니다.여기에 집주인 세금까지 오르면 \"세입자한테 부담이 넘어오는 거 아니냐?\" 이런 걱정이 나오는데요.마침 국토연구원 연구"
-  },
-  {
-   "category": "politics",
-   "source": "연합뉴스",
-   "title": "정청래, '신천지의혹, 鄭지목 아니다' 金 해명에 \"소도 웃을 일\"",
-   "link": "https://www.yna.co.kr/view/AKR20261209032000001",
-   "published": "2026-12-09T09:16+09:00",
-   "description": "(서울=연합뉴스) 김정진 기자 = 더불어민주당 정청래 전 대표는 9일 '반명(반이재명)·분열주의·신천지(반·분·신) 3자 비밀연합' 의혹이 자신..."
   },
   {
    "category": "tech",
@@ -10760,46 +10856,6 @@
    "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883754&plink=RSSLINK&cooper=RSSREADER",
    "published": "2026-12-09T00:24+09:00",
    "description": "우리나라 산업계와 금융계 곳곳이 사이버 공격에 속수무책으로 당했습니다. 저희가 LG그룹을 공격한 해커들이 남긴 협박편지를 입수했는데, 회사 전산 시스템을 쓸 수 없게 됐다며 회사 경영진에게 협상을 요구한 내용입니다.첫 소식, 홍영재 테크전문기자의 보도입니다."
-  },
-  {
-   "category": "world",
-   "source": "동아일보",
-   "title": "젤렌스키 “러, 북한군 5만명 추가 확보 계획…우크라 상대 아냐”",
-   "link": "https://www.donga.com/news/Inter/article/all/20261209/135165917/1",
-   "published": "2026-12-09T00:09+09:00",
-   "description": "볼로디미르 젤렌스키 우크라이나 대통령이 8일(현지시간) 러시아가 북한군 병력 5만명을 추가로 파견받을 계획이라고 거듭 주장했다.젤렌스키 대통령은 이날 소셜미디어 엑스(X·옛 트위터)에 “러시아는 루마니아에서 선박들을 파괴했다”며 “나는 북대서양조약기구(NATO·나토) 파트너들에게 대응을 요청했지만 아무도 대응하려 하지 않았다. 그들은 ‘긴장을 고조시켜서는 안 된다’고 말했다”고 했다.이어 “우크라이나에서는 이미 전면전이 벌어지고 있다. 도대체 무슨 긴장 고조를 말하는 것인가”라고 했다.그는 “이미 레드라인은 없다. 모두 과거의 일이"
-  },
-  {
-   "category": "world",
-   "source": "동아일보",
-   "title": "트럼프, 젠슨 황 거듭 옹호…“상원의원들, 엔비디아에 큰 피해”",
-   "link": "https://www.donga.com/news/Inter/article/all/20261209/135165914/1",
-   "published": "2026-12-09T00:09+09:00",
-   "description": "도널드 트럼프 미국 대통령은 8일(현지시간) 젠슨 황 엔비디아 최고경영자(CEO)를 거듭 옹호했다.트럼프 대통령은 이날 소셜미디어 트루스소셜에 “테드 크루즈 상원의원(공화·텍사스)이 ‘혁신적인 기업인 엔비디아’에 그토록 큰 피해를 주고 있는 상원의원들에게 맞서는 모습을 보니 기쁘다”고 적었다.그러면서 “우리는 초지능(SI·인공지능) 경쟁을 벌이고 있으며 엔비디아는 아마도 세계에서 가장 중요한 기업이다(중요한 기업이었다!). 매우 슬픈 얘기다”라고 했다.크루즈 의원은 전날 미국 연예매체 TMZ와 인터뷰에서 황 CEO를 일론 머스크 테"
-  },
-  {
-   "category": "tech",
-   "source": "한국경제",
-   "title": "\"한국어로 통역해줘\" 안경에 말 걸었더니…삼성·구글 일냈다",
-   "link": "https://www.hankyung.com/article/2026120877711",
-   "published": "2026-12-09T00:08+09:00",
-   "description": ""
-  },
-  {
-   "category": "world",
-   "source": "동아일보",
-   "title": "“기억 안 난다”는 젠슨 황…엔비디아 주가 하락 어디까지",
-   "link": "https://www.donga.com/news/Inter/article/all/20261209/135165901/1",
-   "published": "2026-12-09T00:07+09:00",
-   "description": "젠슨 황 엔비디아 최고경영자(CEO)의 미국 의회 청문회 발언이 투자자들의 신뢰를 떨어뜨릴 수 있다는 분석이 나왔다. 경영진의 신뢰도 하락과 규제 불확실성이 맞물리면서 엔비디아 주가가 80달러까지 떨어질 수 있다는 전망도 잇따랐다.7일(현지시간) 미국 금융투자정보 전문매체 바차트에 따르면 롭 이스비츠 투자전략가는 기고문을 통해 “황 CEO가 최근 미 의회 청문회에서 핵심 사안에 대해 기억나지 않는다는 답변을 반복한 점에 주목해야 한다”고 밝혔다.황 CEO는 지난 1일과 3일 미 하원과 상원에서 중국으로의 반도체 밀반출 의혹과 싱가포"
-  },
-  {
-   "category": "world",
-   "source": "한국경제",
-   "title": "홀로그램으로 만나는 최애…뉴욕 홀린 K팬덤의 힘",
-   "link": "https://www.hankyung.com/article/202612097778i",
-   "published": "2026-12-09T00:02+09:00",
-   "description": ""
   }
  ]
 }
